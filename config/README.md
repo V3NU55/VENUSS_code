@@ -15,6 +15,8 @@ VENUSS_BASE = Path("/path/to/your/VENUSS")
 # Original dataset locations - UPDATE THESE PATHS FOR YOUR SETUP
 COVLA_DATASET_PATH = Path("/path/to/your/CoVLA-Dataset")
 HSD_DATASET_PATH = Path("/path/to/your/HSD/FINALDATA")
+WAYMO_DATASET_PATH = Path("/path/to/your/Waymo-Open-Dataset")
+NUSCENES_DATASET_PATH = Path("/path/to/your/NuScenes")
 ```
 
 ### 2. Verify Configuration
@@ -39,6 +41,18 @@ Name: Honda Scenes Dataset
 Input base: /path/to/your/HSD/FINALDATA
 Output base: /path/to/your/VENUSS/datasets/hsd
 Valid input paths: True
+
+=== WAYMO Configuration ===
+Name: Waymo Open Dataset
+Input base: /path/to/your/Waymo-Open-Dataset
+Output base: /path/to/your/VENUSS/datasets/waymo
+Valid input paths: True
+
+=== NUSCENES Configuration ===
+Name: NuScenes
+Input base: /path/to/your/NuScenes
+Output base: /path/to/your/VENUSS/datasets/nuscenes
+Valid input paths: True
 ```
 
 ### 3. Dataset Requirements
@@ -59,6 +73,22 @@ HSD/FINALDATA/
 └── [video_name].mp4     # Video files (if available)
 ```
 
+#### Waymo Open Dataset Structure:
+```
+Waymo-Open-Dataset/
+├── images/              # Camera image files
+├── labels/              # 2D/3D label files
+└── segments/            # Driving segment data
+```
+
+#### NuScenes Dataset Structure:
+```
+NuScenes/
+├── samples/             # Keyframe sensor data
+├── sweeps/              # Non-keyframe sensor data
+└── v1.0-trainval/       # Annotation JSON files
+```
+
 ## Usage
 
 All VENUSS scripts support the `--dataset` parameter:
@@ -69,11 +99,19 @@ python scripts/extract_phrases.py --dataset covla
 
 # Process Honda Scenes dataset
 python scripts/extract_scenarios.py --dataset hsd
+
+# Process Waymo Open Dataset
+python scripts/extract_scenarios.py --dataset waymo
+
+# Process NuScenes dataset
+python scripts/extract_scenarios.py --dataset nuscenes
 ```
 
 Outputs will be automatically organized in:
 - `datasets/covla/` for CoVLA
 - `datasets/hsd/` for Honda Scenes
+- `datasets/waymo/` for Waymo Open Dataset
+- `datasets/nuscenes/` for NuScenes
 
 ## Configuration Examples
 

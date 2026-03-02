@@ -1,6 +1,6 @@
 # VENUSS Multi-Dataset Evaluation System
 
-**Vision-Language Model Evaluation across CoVLA and Honda Scenes Datasets**
+**Vision-Language Model Evaluation across CoVLA, Honda Scenes, Waymo, and NuScenes Datasets**
 
 This evaluation system provides comprehensive VLM testing capabilities across multiple datasets, demonstrating the generalizability of the VENUSS framework.
 
@@ -28,7 +28,9 @@ evaluation/
 ├── analysis.py              # Results analysis tools
 └── results/                 # Generated evaluation data
     ├── covla/               # CoVLA results
-    └── hsd/                 # Honda Scenes results
+    ├── hsd/                 # Honda Scenes results
+    ├── waymo/               # Waymo Open Dataset results
+    └── nuscenes/            # NuScenes results
 ```
 
 ## Quick Start
@@ -58,6 +60,8 @@ python main.py --phases
 # Show dataset info
 python main.py --dataset covla --info
 python main.py --dataset hsd --info
+python main.py --dataset waymo --info
+python main.py --dataset nuscenes --info
 ```
 
 ### 3. Run Evaluations
@@ -66,6 +70,8 @@ python main.py --dataset hsd --info
 # Run baseline cross-dataset validation
 python main.py --model gpt-4o --dataset covla --phase baseline-cross-dataset
 python main.py --model gpt-4o --dataset hsd --phase baseline-cross-dataset
+python main.py --model gpt-4o --dataset waymo --phase baseline-cross-dataset
+python main.py --model gpt-4o --dataset nuscenes --phase baseline-cross-dataset
 
 # Run systematic phases
 python main.py --model claude-3-opus --dataset covla --phase resolution-optimization
@@ -115,7 +121,7 @@ python main.py --model gpt-4o --dataset covla --status
 ## Key Features
 
 ### Multi-Dataset Support
-- **Unified Interface**: Single system handles both CoVLA and Honda Scenes
+- **Unified Interface**: Single system handles CoVLA, Honda Scenes, Waymo, and NuScenes
 - **Dataset-Specific Questions**: Behavioral vs environmental evaluation sets
 - **Portable Configuration**: Works across different machines/users
 
@@ -143,10 +149,14 @@ python main.py --model gpt-4o --dataset covla --status
 # 1. Baseline validation across datasets
 python main.py --model gpt-4o --dataset covla --phase baseline-cross-dataset --auto-confirm
 python main.py --model gpt-4o --dataset hsd --phase baseline-cross-dataset --auto-confirm
+python main.py --model gpt-4o --dataset waymo --phase baseline-cross-dataset --auto-confirm
+python main.py --model gpt-4o --dataset nuscenes --phase baseline-cross-dataset --auto-confirm
 
 # 2. Dataset-specific optimization
 python main.py --model gpt-4o --dataset covla --phase dataset-specific --auto-confirm
 python main.py --model gpt-4o --dataset hsd --phase dataset-specific --auto-confirm
+python main.py --model gpt-4o --dataset waymo --phase dataset-specific --auto-confirm
+python main.py --model gpt-4o --dataset nuscenes --phase dataset-specific --auto-confirm
 
 # 3. Generate comparative analysis
 python analysis.py --results-dir results --output-dir analysis_output
@@ -154,6 +164,8 @@ python analysis.py --results-dir results --output-dir analysis_output
 # 4. Check cross-dataset performance
 python main.py --model gpt-4o --dataset covla --status
 python main.py --model gpt-4o --dataset hsd --status
+python main.py --model gpt-4o --dataset waymo --status
+python main.py --model gpt-4o --dataset nuscenes --status
 ```
 
 ### Custom Configuration Testing

@@ -34,7 +34,7 @@ By comparing 25+ VLMs across 2,600+ scenarios, our analysis reveals:
 - Configuration optimization: Systematic testing of input arrangements
 
 ### Proven Generalizability
-- Multiple dataset support: Framework validated across different driving datasets
+- Multiple dataset support: Framework validated across 4 driving datasets (CoVLA, Honda Scenes, Waymo, NuScenes)
 - Consistent methodology: Same evaluation protocol across datasets
 - Cross-dataset analysis: Performance comparison capabilities
 
@@ -71,6 +71,10 @@ python evaluation/main.py --model gpt-4o-mini --dataset covla --phase baseline-c
 
 # Full evaluation run
 python evaluation/main.py --model gpt-4o --dataset covla --phase comprehensive-evaluation
+
+# Evaluate on Waymo or NuScenes
+python evaluation/main.py --model gpt-4o --dataset waymo --phase baseline-cross-dataset
+python evaluation/main.py --model gpt-4o --dataset nuscenes --phase baseline-cross-dataset
 
 # Generate analysis report
 python evaluation/analysis.py --results-dir evaluation/results --output-dir analysis_output
@@ -115,7 +119,7 @@ python evaluation/main.py --model gpt-4o --dataset covla --phase temporal-interv
 
 ## Framework Extensibility - Adding a New Dataset
 
-The VENUSS pipeline is designed for extensibility. To integrate a new dataset, you only need to modify the following three files:
+The VENUSS pipeline is designed for extensibility. We currently support 4 datasets (CoVLA, Honda Scenes, Waymo, NuScenes). To integrate a new dataset, you only need to modify the following three files:
 
 | File | Purpose |
 |------|---------|
@@ -188,6 +192,10 @@ VENUSS/
 ├── scripts/                  # High-level utilities
 ├── utils/                    # Core framework utilities
 └── datasets/                 # Generated evaluation datasets
+    ├── covla/                # CoVLA dataset outputs
+    ├── hsd/                  # Honda Scenes dataset outputs
+    ├── waymo/                # Waymo Open Dataset outputs
+    └── nuscenes/             # NuScenes dataset outputs
 ```
 
 ## Documentation

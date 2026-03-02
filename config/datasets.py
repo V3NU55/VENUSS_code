@@ -16,6 +16,8 @@ VENUSS_BASE = Path("/path/to/VENUSS")
 # Original dataset locations - UPDATE THESE PATHS FOR YOUR SETUP
 COVLA_DATASET_PATH = Path("/path/to/CoVLA-Dataset")
 HSD_DATASET_PATH = Path("/path/to/HSD/FINALDATA")
+WAYMO_DATASET_PATH = Path("/path/to/Waymo-Open-Dataset")
+NUSCENES_DATASET_PATH = Path("/path/to/NuScenes")
 
 # ============================================================================
 
@@ -91,6 +93,62 @@ DATASETS = {
             'surface': ['Dry', 'Wet', 'Icy', 'Snow'],
             'ambient': ['Day', 'Dawn/Dusk', 'Night']
         }
+    },
+
+    'waymo': {
+        'name': 'Waymo Open Dataset',
+        'description': 'Waymo Open Dataset with LiDAR and camera data for autonomous driving',
+
+        # Input paths (original dataset)
+        'input_base': WAYMO_DATASET_PATH,
+        'input_images': WAYMO_DATASET_PATH / 'images',
+        'input_labels': WAYMO_DATASET_PATH / 'labels',
+        'input_segments': WAYMO_DATASET_PATH / 'segments',
+
+        # Output paths (VENUSS processed data)
+        'output_base': VENUSS_BASE / 'datasets' / 'waymo',
+        'datasets_dir': VENUSS_BASE / 'datasets' / 'waymo',
+        'collages_dir': VENUSS_BASE / 'datasets' / 'waymo' / 'collages',
+
+        # Key files
+        'unique_scenarios_file': VENUSS_BASE / 'datasets' / 'waymo' / 'unique_scenarios.json',
+        'scenario_annotations_file': VENUSS_BASE / 'datasets' / 'waymo' / 'scenario_annotations.json',
+        'scenario_analysis_file': VENUSS_BASE / 'datasets' / 'waymo' / 'scenario_analysis.csv',
+        'top_intervals_file': VENUSS_BASE / 'datasets' / 'waymo' / 'top_longest_intervals.csv',
+        'frame_metadata_file': VENUSS_BASE / 'datasets' / 'waymo' / 'frame_extraction_metadata.csv',
+
+        # Dataset-specific settings
+        'file_format': 'tfrecord',
+        'video_format': 'image_sequence',
+        'processing_type': 'lidar_camera_based'
+    },
+
+    'nuscenes': {
+        'name': 'NuScenes',
+        'description': 'NuScenes dataset with multi-sensor data for autonomous driving',
+
+        # Input paths (original dataset)
+        'input_base': NUSCENES_DATASET_PATH,
+        'input_samples': NUSCENES_DATASET_PATH / 'samples',
+        'input_sweeps': NUSCENES_DATASET_PATH / 'sweeps',
+        'input_annotations': NUSCENES_DATASET_PATH / 'v1.0-trainval',
+
+        # Output paths (VENUSS processed data)
+        'output_base': VENUSS_BASE / 'datasets' / 'nuscenes',
+        'datasets_dir': VENUSS_BASE / 'datasets' / 'nuscenes',
+        'collages_dir': VENUSS_BASE / 'datasets' / 'nuscenes' / 'collages',
+
+        # Key files
+        'unique_scenarios_file': VENUSS_BASE / 'datasets' / 'nuscenes' / 'unique_scenarios.json',
+        'scenario_annotations_file': VENUSS_BASE / 'datasets' / 'nuscenes' / 'scenario_annotations.json',
+        'scenario_analysis_file': VENUSS_BASE / 'datasets' / 'nuscenes' / 'scenario_analysis.csv',
+        'top_intervals_file': VENUSS_BASE / 'datasets' / 'nuscenes' / 'top_longest_intervals.csv',
+        'frame_metadata_file': VENUSS_BASE / 'datasets' / 'nuscenes' / 'frame_extraction_metadata.csv',
+
+        # Dataset-specific settings
+        'file_format': 'json',
+        'video_format': 'image_sequence',
+        'processing_type': 'multi_sensor_based'
     }
 }
 
@@ -127,6 +185,18 @@ def validate_input_paths(dataset_name):
     elif dataset_name == 'hsd':
         paths_to_check = [
             config['input_base']
+        ]
+    elif dataset_name == 'waymo':
+        paths_to_check = [
+            config['input_images'],
+            config['input_labels'],
+            config['input_segments']
+        ]
+    elif dataset_name == 'nuscenes':
+        paths_to_check = [
+            config['input_samples'],
+            config['input_sweeps'],
+            config['input_annotations']
         ]
 
     missing_paths = []
