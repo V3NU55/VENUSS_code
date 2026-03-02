@@ -1,0 +1,1037 @@
+file_name,scenario_id,scenario,start_timestamp,end_timestamp,frame_count
+0071f802b145f02e.jsonl,0,The ego vehicle is moving at a high speed along with the left curve.,7,367,361
+b061672cccb7fea6.jsonl,0,The ego vehicle is moving at a high speed along with the left curve.,126,480,355
+309eed296d799a3f.jsonl,0,The ego vehicle is moving at a high speed along with the left curve.,129,471,343
+fc3cef630140b512.jsonl,0,The ego vehicle is moving at a high speed along with the left curve.,22,363,342
+e61dd9db831cbd36.jsonl,0,The ego vehicle is moving at a high speed along with the left curve.,144,477,334
+dbfccbe349e6a7c6.jsonl,0,The ego vehicle is moving at a high speed along with the left curve.,99,429,331
+9b05c526528b8e68.jsonl,0,The ego vehicle is moving at a high speed along with the left curve.,24,349,326
+8a7a8d619b370f2b.jsonl,0,The ego vehicle is moving at a high speed along with the left curve.,207,531,325
+7f749b928772c2d4.jsonl,0,The ego vehicle is moving at a high speed along with the left curve.,260,573,314
+085185a4c4e7b39d.jsonl,0,The ego vehicle is moving at a high speed along with the left curve.,220,525,306
+bf02b11c5943bd2b.jsonl,1,The ego vehicle is moving at a high speed along with the right curve.,213,496,284
+cad19aeea74b4e17.jsonl,1,The ego vehicle is moving at a high speed along with the right curve.,0,260,261
+dec366cceef16b94.jsonl,1,The ego vehicle is moving at a high speed along with the right curve.,288,545,258
+e21f3bd2c5e7a53c.jsonl,1,The ego vehicle is moving at a high speed along with the right curve.,85,330,246
+fca0b5b921e9de82.jsonl,1,The ego vehicle is moving at a high speed along with the right curve.,264,495,232
+a5ccd934e96a5a1e.jsonl,1,The ego vehicle is moving at a high speed along with the right curve.,170,382,213
+2fc31a87a1b548f6.jsonl,1,The ego vehicle is moving at a high speed along with the right curve.,80,287,208
+efaf930e4da284ab.jsonl,1,The ego vehicle is moving at a high speed along with the right curve.,80,285,206
+06f2d5eba5e8401d.jsonl,1,The ego vehicle is moving at a high speed along with the right curve.,63,265,203
+c72b4e1fcee5a59a.jsonl,1,The ego vehicle is moving at a high speed along with the right curve.,32,234,203
+dd52688e38dd308d.jsonl,2,The ego vehicle is moving at a high speed and turning left.,83,333,251
+9c777ffffe4c91b5.jsonl,2,The ego vehicle is moving at a high speed and turning left.,146,346,201
+7167a3fa0213cd82.jsonl,2,The ego vehicle is moving at a high speed and turning left.,165,326,162
+edd3fd69aafd8af9.jsonl,2,The ego vehicle is moving at a high speed and turning left.,317,459,143
+57354aa12e5d163d.jsonl,2,The ego vehicle is moving at a high speed and turning left.,81,202,122
+c489d7a0bb65d10e.jsonl,2,The ego vehicle is moving at a high speed and turning left.,243,360,118
+2451e57ca382b5d2.jsonl,2,The ego vehicle is moving at a high speed and turning left.,429,535,107
+5c9090fa739401bb.jsonl,2,The ego vehicle is moving at a high speed and turning left.,494,599,106
+d5632b831d696d5a.jsonl,2,The ego vehicle is moving at a high speed and turning left.,25,127,103
+29dab05f0b3cbb6b.jsonl,2,The ego vehicle is moving at a high speed and turning left.,295,395,101
+98fdd6b6fdc91757.jsonl,3,The ego vehicle is moving at a high speed and turning right.,367,533,167
+59090ff674976364.jsonl,3,The ego vehicle is moving at a high speed and turning right.,299,456,158
+cd94297db0ec69f5.jsonl,3,The ego vehicle is moving at a high speed and turning right.,101,256,156
+0feccb603c038438.jsonl,3,The ego vehicle is moving at a high speed and turning right.,375,516,142
+d0898479e2e5aa6f.jsonl,3,The ego vehicle is moving at a high speed and turning right.,169,302,134
+4640dbd052712877.jsonl,3,The ego vehicle is moving at a high speed and turning right.,34,167,134
+d1ccef185b7134a9.jsonl,3,The ego vehicle is moving at a high speed and turning right.,34,165,132
+46e10e1d3ca56fc1.jsonl,3,The ego vehicle is moving at a high speed and turning right.,106,226,121
+a178a8f8e2e7de4e.jsonl,3,The ego vehicle is moving at a high speed and turning right.,286,405,120
+b6f0f8cbb1e3d142.jsonl,3,The ego vehicle is moving at a high speed and turning right.,367,485,119
+608a8f9c73ba85f1.jsonl,4,The ego vehicle is moving at a high speed following leading car and acceleration.,388,489,102
+3618764115743c9f.jsonl,4,The ego vehicle is moving at a high speed following leading car and acceleration.,419,518,100
+4d2dcbd7552403e6.jsonl,4,The ego vehicle is moving at a high speed following leading car and acceleration.,319,418,100
+645e0c4584952b6e.jsonl,4,The ego vehicle is moving at a high speed following leading car and acceleration.,89,181,93
+22035364f5bf245d.jsonl,4,The ego vehicle is moving at a high speed following leading car and acceleration.,483,573,91
+eee8d2f0821b1119.jsonl,4,The ego vehicle is moving at a high speed following leading car and acceleration.,415,502,88
+3669735490386b26.jsonl,4,The ego vehicle is moving at a high speed following leading car and acceleration.,13,97,85
+bea912a38c10d5ff.jsonl,4,The ego vehicle is moving at a high speed following leading car and acceleration.,413,496,84
+5d6ef7ed78d61980.jsonl,4,The ego vehicle is moving at a high speed following leading car and acceleration.,0,81,82
+2de9d7ed53c587b6.jsonl,4,The ego vehicle is moving at a high speed following leading car and acceleration.,163,237,75
+fbe48061ca5e07ed.jsonl,5,The ego vehicle is moving at a high speed following leading car with acceleration along with the left curve.,452,483,32
+d87b16c90e7002cf.jsonl,5,The ego vehicle is moving at a high speed following leading car with acceleration along with the left curve.,21,50,30
+e649851ed6561afe.jsonl,5,The ego vehicle is moving at a high speed following leading car with acceleration along with the left curve.,451,474,24
+48425a73f4ea8543.jsonl,5,The ego vehicle is moving at a high speed following leading car with acceleration along with the left curve.,263,276,14
+1affb5c23b7a7eaf.jsonl,5,The ego vehicle is moving at a high speed following leading car with acceleration along with the left curve.,292,304,13
+df0df9f13c5b534a.jsonl,5,The ego vehicle is moving at a high speed following leading car with acceleration along with the left curve.,221,233,13
+c48f58bb90a3c4d7.jsonl,5,The ego vehicle is moving at a high speed following leading car with acceleration along with the left curve.,367,378,12
+1bab040bcd7b8a22.jsonl,5,The ego vehicle is moving at a high speed following leading car with acceleration along with the left curve.,396,406,11
+1bab040bcd7b8a22.jsonl,5,The ego vehicle is moving at a high speed following leading car with acceleration along with the left curve.,385,394,10
+c48f58bb90a3c4d7.jsonl,5,The ego vehicle is moving at a high speed following leading car with acceleration along with the left curve.,380,388,9
+b79479432beb5b0d.jsonl,6,The ego vehicle is moving at a high speed following leading car with acceleration along with the right curve.,408,448,41
+a74ccf5542ccb7d6.jsonl,6,The ego vehicle is moving at a high speed following leading car with acceleration along with the right curve.,520,550,31
+c9731654e50bd068.jsonl,6,The ego vehicle is moving at a high speed following leading car with acceleration along with the right curve.,238,266,29
+046c01fde738e654.jsonl,6,The ego vehicle is moving at a high speed following leading car with acceleration along with the right curve.,192,216,25
+291a356d823484c0.jsonl,6,The ego vehicle is moving at a high speed following leading car with acceleration along with the right curve.,38,62,25
+f5a6d9abd7c5adf2.jsonl,6,The ego vehicle is moving at a high speed following leading car with acceleration along with the right curve.,15,38,24
+2451e57ca382b5d2.jsonl,6,The ego vehicle is moving at a high speed following leading car with acceleration along with the right curve.,246,264,19
+5484113973fea26d.jsonl,6,The ego vehicle is moving at a high speed following leading car with acceleration along with the right curve.,192,207,16
+8b1316f334f9f70b.jsonl,6,The ego vehicle is moving at a high speed following leading car with acceleration along with the right curve.,292,305,14
+ead1a86b5c6c4934.jsonl,6,The ego vehicle is moving at a high speed following leading car with acceleration along with the right curve.,61,73,13
+8879fbde7dca1251.jsonl,7,The ego vehicle is moving at a high speed following leading car with acceleration and turning left.,110,151,42
+11eb6055a1204679.jsonl,7,The ego vehicle is moving at a high speed following leading car with acceleration and turning left.,482,523,42
+e649851ed6561afe.jsonl,7,The ego vehicle is moving at a high speed following leading car with acceleration and turning left.,221,259,39
+7c3215ccf949d8bf.jsonl,7,The ego vehicle is moving at a high speed following leading car with acceleration and turning left.,202,236,35
+a80f795952e7f0e2.jsonl,7,The ego vehicle is moving at a high speed following leading car with acceleration and turning left.,83,117,35
+58ef22ccee7fdc28.jsonl,7,The ego vehicle is moving at a high speed following leading car with acceleration and turning left.,152,182,31
+3ba0a7dea899092f.jsonl,7,The ego vehicle is moving at a high speed following leading car with acceleration and turning left.,488,517,30
+72fcd2ce39435ee8.jsonl,7,The ego vehicle is moving at a high speed following leading car with acceleration and turning left.,17,42,26
+421ced756c208743.jsonl,7,The ego vehicle is moving at a high speed following leading car with acceleration and turning left.,446,470,25
+7faf5c22e5a568a1.jsonl,7,The ego vehicle is moving at a high speed following leading car with acceleration and turning left.,254,278,25
+4b919325398d9bdb.jsonl,8,The ego vehicle is moving at a high speed following leading car with acceleration and turning right.,35,92,58
+9153fd5accb2bb28.jsonl,8,The ego vehicle is moving at a high speed following leading car with acceleration and turning right.,281,338,58
+7350f37185986fdb.jsonl,8,The ego vehicle is moving at a high speed following leading car with acceleration and turning right.,129,169,41
+7d779b621cb8f50e.jsonl,8,The ego vehicle is moving at a high speed following leading car with acceleration and turning right.,4,42,39
+4c039493f5e23ef4.jsonl,8,The ego vehicle is moving at a high speed following leading car with acceleration and turning right.,490,527,38
+2073e3e4044cb3d1.jsonl,8,The ego vehicle is moving at a high speed following leading car with acceleration and turning right.,451,485,35
+b4f904922cb0cd7d.jsonl,8,The ego vehicle is moving at a high speed following leading car with acceleration and turning right.,346,380,35
+696024ba4c96a799.jsonl,8,The ego vehicle is moving at a high speed following leading car with acceleration and turning right.,423,454,32
+204080b167690e9f.jsonl,8,The ego vehicle is moving at a high speed following leading car with acceleration and turning right.,31,62,32
+8509c5a9be85e12c.jsonl,8,The ego vehicle is moving at a high speed following leading car with acceleration and turning right.,520,550,31
+3770ee51ce1ced4e.jsonl,9,The ego vehicle is moving at a high speed following leading car with deceleration along with the left curve.,334,427,94
+6906fb03f04bb553.jsonl,9,The ego vehicle is moving at a high speed following leading car with deceleration along with the left curve.,510,560,51
+4e8463fad090e823.jsonl,9,The ego vehicle is moving at a high speed following leading car with deceleration along with the left curve.,79,121,43
+3381b61c8a82802b.jsonl,9,The ego vehicle is moving at a high speed following leading car with deceleration along with the left curve.,210,244,35
+a6c83da21a28a682.jsonl,9,The ego vehicle is moving at a high speed following leading car with deceleration along with the left curve.,49,81,33
+a6c83da21a28a682.jsonl,9,The ego vehicle is moving at a high speed following leading car with deceleration along with the left curve.,96,128,33
+9bf750590d338720.jsonl,9,The ego vehicle is moving at a high speed following leading car with deceleration along with the left curve.,200,231,32
+c2c921b8e2a6a50c.jsonl,9,The ego vehicle is moving at a high speed following leading car with deceleration along with the left curve.,94,123,30
+4a24d51e47a3fd76.jsonl,9,The ego vehicle is moving at a high speed following leading car with deceleration along with the left curve.,455,484,30
+3381b61c8a82802b.jsonl,9,The ego vehicle is moving at a high speed following leading car with deceleration along with the left curve.,279,305,27
+d27f8179b6a2a643.jsonl,10,The ego vehicle is moving at a high speed following leading car with deceleration along with the right curve.,516,599,84
+d06a8c9c8c4a8cb4.jsonl,10,The ego vehicle is moving at a high speed following leading car with deceleration along with the right curve.,539,574,36
+5484113973fea26d.jsonl,10,The ego vehicle is moving at a high speed following leading car with deceleration along with the right curve.,42,75,34
+9240d703c67c04b6.jsonl,10,The ego vehicle is moving at a high speed following leading car with deceleration along with the right curve.,85,115,31
+e6d833253e844888.jsonl,10,The ego vehicle is moving at a high speed following leading car with deceleration along with the right curve.,255,285,31
+08514a612f6b5f1d.jsonl,10,The ego vehicle is moving at a high speed following leading car with deceleration along with the right curve.,27,54,28
+d6758fd019b6e77c.jsonl,10,The ego vehicle is moving at a high speed following leading car with deceleration along with the right curve.,296,316,21
+bda55d4c8e44b0fd.jsonl,10,The ego vehicle is moving at a high speed following leading car with deceleration along with the right curve.,511,530,20
+6e7d55d1843902e5.jsonl,10,The ego vehicle is moving at a high speed following leading car with deceleration along with the right curve.,484,501,18
+9240d703c67c04b6.jsonl,10,The ego vehicle is moving at a high speed following leading car with deceleration along with the right curve.,41,57,17
+6323c463058ad9f8.jsonl,11,The ego vehicle is moving at a high speed following leading car with deceleration and turning left.,545,595,51
+cca9fa36dd735fb3.jsonl,11,The ego vehicle is moving at a high speed following leading car with deceleration and turning left.,49,95,47
+1185239f05f96c54.jsonl,11,The ego vehicle is moving at a high speed following leading car with deceleration and turning left.,394,438,45
+f284c39017c2fce7.jsonl,11,The ego vehicle is moving at a high speed following leading car with deceleration and turning left.,470,511,42
+701d18efacd08814.jsonl,11,The ego vehicle is moving at a high speed following leading car with deceleration and turning left.,384,424,41
+6323c463058ad9f8.jsonl,11,The ego vehicle is moving at a high speed following leading car with deceleration and turning left.,306,346,41
+19a58bb303c24f46.jsonl,11,The ego vehicle is moving at a high speed following leading car with deceleration and turning left.,138,176,39
+9e542a5e8ff41910.jsonl,11,The ego vehicle is moving at a high speed following leading car with deceleration and turning left.,367,405,39
+eb4a5b6561b80fc1.jsonl,11,The ego vehicle is moving at a high speed following leading car with deceleration and turning left.,6,43,38
+ae2abe290b9bf2f5.jsonl,11,The ego vehicle is moving at a high speed following leading car with deceleration and turning left.,291,326,36
+b63e215fe9aacb6c.jsonl,12,The ego vehicle is moving at a high speed following leading car with deceleration and turning right.,85,150,66
+68da50f6051948f9.jsonl,12,The ego vehicle is moving at a high speed following leading car with deceleration and turning right.,359,421,63
+65bafc514305953f.jsonl,12,The ego vehicle is moving at a high speed following leading car with deceleration and turning right.,526,587,62
+4d96b5297a3af94f.jsonl,12,The ego vehicle is moving at a high speed following leading car with deceleration and turning right.,379,436,58
+4395b223c01acf85.jsonl,12,The ego vehicle is moving at a high speed following leading car with deceleration and turning right.,175,231,57
+1f5de8c6fc7c2de1.jsonl,12,The ego vehicle is moving at a high speed following leading car with deceleration and turning right.,159,214,56
+249cbf601f586617.jsonl,12,The ego vehicle is moving at a high speed following leading car with deceleration and turning right.,215,266,52
+2245573913215d60.jsonl,12,The ego vehicle is moving at a high speed following leading car with deceleration and turning right.,438,482,45
+562e3b5dc259ec88.jsonl,12,The ego vehicle is moving at a high speed following leading car with deceleration and turning right.,136,178,43
+ed5a85211f0a2ba5.jsonl,12,The ego vehicle is moving at a high speed following leading car with deceleration and turning right.,281,323,43
+a3d0f9f085111866.jsonl,13,The ego vehicle is moving at a high speed with acceleration along with the left curve.,444,547,104
+e95d5b1bd9d640f2.jsonl,13,The ego vehicle is moving at a high speed with acceleration along with the left curve.,366,423,58
+fcc1be04f58f1739.jsonl,13,The ego vehicle is moving at a high speed with acceleration along with the left curve.,225,272,48
+a36476d017c99b3d.jsonl,13,The ego vehicle is moving at a high speed with acceleration along with the left curve.,8,51,44
+dc7472b4cfe5de1e.jsonl,13,The ego vehicle is moving at a high speed with acceleration along with the left curve.,496,533,38
+54455a91737ffb54.jsonl,13,The ego vehicle is moving at a high speed with acceleration along with the left curve.,38,73,36
+f613b495630a2175.jsonl,13,The ego vehicle is moving at a high speed with acceleration along with the left curve.,158,193,36
+dc7472b4cfe5de1e.jsonl,13,The ego vehicle is moving at a high speed with acceleration along with the left curve.,21,55,35
+aaecc7f5c5f4688a.jsonl,13,The ego vehicle is moving at a high speed with acceleration along with the left curve.,334,368,35
+92497f33fbe5561a.jsonl,13,The ego vehicle is moving at a high speed with acceleration along with the left curve.,302,335,34
+442af5f184aa0e7e.jsonl,14,The ego vehicle is moving at a high speed with acceleration along with the right curve.,364,420,57
+8219db41b8b00d57.jsonl,14,The ego vehicle is moving at a high speed with acceleration along with the right curve.,158,205,48
+3839703c46d6c75a.jsonl,14,The ego vehicle is moving at a high speed with acceleration along with the right curve.,103,135,33
+4dd7b027522f82a1.jsonl,14,The ego vehicle is moving at a high speed with acceleration along with the right curve.,0,28,29
+37263811ad251d7b.jsonl,14,The ego vehicle is moving at a high speed with acceleration along with the right curve.,33,61,29
+ad9a1070df98baf3.jsonl,14,The ego vehicle is moving at a high speed with acceleration along with the right curve.,312,336,25
+b90a03fef8845572.jsonl,14,The ego vehicle is moving at a high speed with acceleration along with the right curve.,335,358,24
+2eee0cf7d73d71ca.jsonl,14,The ego vehicle is moving at a high speed with acceleration along with the right curve.,135,157,23
+b91876c70bd9662e.jsonl,14,The ego vehicle is moving at a high speed with acceleration along with the right curve.,118,139,22
+cf40e8ebc330f6fc.jsonl,14,The ego vehicle is moving at a high speed with acceleration along with the right curve.,42,63,22
+9642ce56b0b6ea2c.jsonl,15,The ego vehicle is moving at a high speed with acceleration and turning left.,290,353,64
+c21e2860872dfa25.jsonl,15,The ego vehicle is moving at a high speed with acceleration and turning left.,269,320,52
+f910eeab951e982d.jsonl,15,The ego vehicle is moving at a high speed with acceleration and turning left.,542,588,47
+0a9633d92f1b92fb.jsonl,15,The ego vehicle is moving at a high speed with acceleration and turning left.,10,55,46
+56a9f0d5ecf80336.jsonl,15,The ego vehicle is moving at a high speed with acceleration and turning left.,2,45,44
+b99b5dad28352e35.jsonl,15,The ego vehicle is moving at a high speed with acceleration and turning left.,342,384,43
+8351e66f30b89d64.jsonl,15,The ego vehicle is moving at a high speed with acceleration and turning left.,74,112,39
+728844786bf91a77.jsonl,15,The ego vehicle is moving at a high speed with acceleration and turning left.,172,210,39
+a4772ca497b41f48.jsonl,15,The ego vehicle is moving at a high speed with acceleration and turning left.,95,128,34
+0ed6b118754c9e91.jsonl,15,The ego vehicle is moving at a high speed with acceleration and turning left.,47,77,31
+fc13d9151a520728.jsonl,16,The ego vehicle is moving at a high speed with acceleration and turning right.,223,292,70
+f01747e15da36149.jsonl,16,The ego vehicle is moving at a high speed with acceleration and turning right.,432,487,56
+2838c3721e0eef17.jsonl,16,The ego vehicle is moving at a high speed with acceleration and turning right.,97,150,54
+65a0ef778997c87b.jsonl,16,The ego vehicle is moving at a high speed with acceleration and turning right.,547,599,53
+991637a38b1eea18.jsonl,16,The ego vehicle is moving at a high speed with acceleration and turning right.,306,355,50
+d6b71ed023fae347.jsonl,16,The ego vehicle is moving at a high speed with acceleration and turning right.,488,535,48
+4e86bd9d81e22dd2.jsonl,16,The ego vehicle is moving at a high speed with acceleration and turning right.,401,446,46
+85866e8c049dfb11.jsonl,16,The ego vehicle is moving at a high speed with acceleration and turning right.,376,420,45
+6adf8bb159913a32.jsonl,16,The ego vehicle is moving at a high speed with acceleration and turning right.,206,248,43
+e87946547ee933a5.jsonl,16,The ego vehicle is moving at a high speed with acceleration and turning right.,116,155,40
+8219db41b8b00d57.jsonl,17,The ego vehicle is moving at a high speed with deceleration along with the left curve.,378,487,110
+4259b08355dbf28d.jsonl,17,The ego vehicle is moving at a high speed with deceleration along with the left curve.,476,583,108
+eebb04c479d871af.jsonl,17,The ego vehicle is moving at a high speed with deceleration along with the left curve.,365,463,99
+e95d5b1bd9d640f2.jsonl,17,The ego vehicle is moving at a high speed with deceleration along with the left curve.,233,326,94
+db0ec7e4eaf22927.jsonl,17,The ego vehicle is moving at a high speed with deceleration along with the left curve.,233,324,92
+dc7472b4cfe5de1e.jsonl,17,The ego vehicle is moving at a high speed with deceleration along with the left curve.,229,304,76
+1a2b169112193cde.jsonl,17,The ego vehicle is moving at a high speed with deceleration along with the left curve.,243,315,73
+054d9c5e5df7e37a.jsonl,17,The ego vehicle is moving at a high speed with deceleration along with the left curve.,201,269,69
+932737c3b5ee5a75.jsonl,17,The ego vehicle is moving at a high speed with deceleration along with the left curve.,398,461,64
+5ae97db33cfea55f.jsonl,17,The ego vehicle is moving at a high speed with deceleration along with the left curve.,233,292,60
+57a610a9fd638602.jsonl,18,The ego vehicle is moving at a high speed with deceleration along with the right curve.,301,388,88
+e4965aa2e2c3eb76.jsonl,18,The ego vehicle is moving at a high speed with deceleration along with the right curve.,369,449,81
+b902cc570a9230bb.jsonl,18,The ego vehicle is moving at a high speed with deceleration along with the right curve.,120,194,75
+0654d529e1a2e2f4.jsonl,18,The ego vehicle is moving at a high speed with deceleration along with the right curve.,100,155,56
+e320cb65b3d20386.jsonl,18,The ego vehicle is moving at a high speed with deceleration along with the right curve.,46,98,53
+095b704c1489d566.jsonl,18,The ego vehicle is moving at a high speed with deceleration along with the right curve.,246,298,53
+257f93f40b37c7ce.jsonl,18,The ego vehicle is moving at a high speed with deceleration along with the right curve.,505,557,53
+dec7277b7a2ca50d.jsonl,18,The ego vehicle is moving at a high speed with deceleration along with the right curve.,0,49,50
+5d57e90df4fbb102.jsonl,18,The ego vehicle is moving at a high speed with deceleration along with the right curve.,12,59,48
+a5659a1c65a68073.jsonl,18,The ego vehicle is moving at a high speed with deceleration along with the right curve.,51,97,47
+6288675d2db671bc.jsonl,19,The ego vehicle is moving at a high speed with deceleration and turning left.,9,80,72
+c8430b2e56e3c9e0.jsonl,19,The ego vehicle is moving at a high speed with deceleration and turning left.,523,590,68
+561856d02261ab82.jsonl,19,The ego vehicle is moving at a high speed with deceleration and turning left.,168,233,66
+96e185dd9971d97a.jsonl,19,The ego vehicle is moving at a high speed with deceleration and turning left.,87,150,64
+f4f0069af2bc89ce.jsonl,19,The ego vehicle is moving at a high speed with deceleration and turning left.,470,529,60
+26782e134f95fd41.jsonl,19,The ego vehicle is moving at a high speed with deceleration and turning left.,497,552,56
+5e2df466feff2a0c.jsonl,19,The ego vehicle is moving at a high speed with deceleration and turning left.,454,508,55
+bd86c318f76afdf9.jsonl,19,The ego vehicle is moving at a high speed with deceleration and turning left.,54,107,54
+293331015255a6e7.jsonl,19,The ego vehicle is moving at a high speed with deceleration and turning left.,197,248,52
+45ca7fc90e8067f8.jsonl,19,The ego vehicle is moving at a high speed with deceleration and turning left.,239,287,49
+766abe960ba5c5e6.jsonl,20,The ego vehicle is moving at a high speed with deceleration and turning right.,253,338,86
+319aa452487b45b6.jsonl,20,The ego vehicle is moving at a high speed with deceleration and turning right.,434,512,79
+a589c0f104753486.jsonl,20,The ego vehicle is moving at a high speed with deceleration and turning right.,61,132,72
+dded755bfba37599.jsonl,20,The ego vehicle is moving at a high speed with deceleration and turning right.,518,586,69
+3fea3f94921480cc.jsonl,20,The ego vehicle is moving at a high speed with deceleration and turning right.,188,255,68
+49c902453ce33757.jsonl,20,The ego vehicle is moving at a high speed with deceleration and turning right.,508,571,64
+5069b0676c534226.jsonl,20,The ego vehicle is moving at a high speed with deceleration and turning right.,469,527,59
+b7f462889d6e09f6.jsonl,20,The ego vehicle is moving at a high speed with deceleration and turning right.,338,392,55
+194a4994c403fef8.jsonl,20,The ego vehicle is moving at a high speed with deceleration and turning right.,48,101,54
+50bddf20c700f12c.jsonl,20,The ego vehicle is moving at a high speed with deceleration and turning right.,0,53,54
+6ace8a20a41da255.jsonl,21,The ego vehicle is moving at a moderate speed along with the left curve.,122,514,393
+e510cee5849aea7f.jsonl,21,The ego vehicle is moving at a moderate speed along with the left curve.,0,336,337
+ca86d597189a8569.jsonl,21,The ego vehicle is moving at a moderate speed along with the left curve.,0,302,303
+426cf366476ff6a1.jsonl,21,The ego vehicle is moving at a moderate speed along with the left curve.,183,482,300
+d5027c2350b346c7.jsonl,21,The ego vehicle is moving at a moderate speed along with the left curve.,312,595,284
+806a6a97ddf0dd1c.jsonl,21,The ego vehicle is moving at a moderate speed along with the left curve.,124,407,284
+9d199ad9bcd59577.jsonl,21,The ego vehicle is moving at a moderate speed along with the left curve.,173,420,248
+2029b173d2d9ae57.jsonl,21,The ego vehicle is moving at a moderate speed along with the left curve.,0,237,238
+e1b71425e68fb720.jsonl,21,The ego vehicle is moving at a moderate speed along with the left curve.,41,264,224
+d8d0db9f4a987c93.jsonl,21,The ego vehicle is moving at a moderate speed along with the left curve.,380,599,220
+79ebfb132a98c540.jsonl,22,The ego vehicle is moving at a moderate speed along with the right curve.,105,416,312
+0283bad312ef1d30.jsonl,22,The ego vehicle is moving at a moderate speed along with the right curve.,52,268,217
+884bcdfe175094ed.jsonl,22,The ego vehicle is moving at a moderate speed along with the right curve.,91,279,189
+84b144eeeb8ab90b.jsonl,22,The ego vehicle is moving at a moderate speed along with the right curve.,155,343,189
+425bd342088ee783.jsonl,22,The ego vehicle is moving at a moderate speed along with the right curve.,131,318,188
+e6a53270b8d38bf5.jsonl,22,The ego vehicle is moving at a moderate speed along with the right curve.,413,599,187
+29cc1bceee2fc6dc.jsonl,22,The ego vehicle is moving at a moderate speed along with the right curve.,326,502,177
+7d9ec4b8d3a1619a.jsonl,22,The ego vehicle is moving at a moderate speed along with the right curve.,398,571,174
+2c8ab19c450aac4b.jsonl,22,The ego vehicle is moving at a moderate speed along with the right curve.,391,563,173
+6d34fb3c238e1271.jsonl,22,The ego vehicle is moving at a moderate speed along with the right curve.,249,412,164
+8592e823b4d0fb11.jsonl,23,The ego vehicle is moving at a moderate speed and turning left.,14,242,229
+15ae8533957cadfd.jsonl,23,The ego vehicle is moving at a moderate speed and turning left.,171,362,192
+c462e00ea2bdb7de.jsonl,23,The ego vehicle is moving at a moderate speed and turning left.,399,570,172
+4770a6288cead7f5.jsonl,23,The ego vehicle is moving at a moderate speed and turning left.,0,167,168
+82366500b0cc2826.jsonl,23,The ego vehicle is moving at a moderate speed and turning left.,319,486,168
+61332ca2d78e9de0.jsonl,23,The ego vehicle is moving at a moderate speed and turning left.,172,337,166
+17af3adf404e2283.jsonl,23,The ego vehicle is moving at a moderate speed and turning left.,252,415,164
+ef5ad7e2f0c413dc.jsonl,23,The ego vehicle is moving at a moderate speed and turning left.,227,389,163
+66cb645141cb3bf0.jsonl,23,The ego vehicle is moving at a moderate speed and turning left.,272,431,160
+cb3ee0356da16029.jsonl,23,The ego vehicle is moving at a moderate speed and turning left.,444,599,156
+26965ab41713f877.jsonl,24,The ego vehicle is moving at a moderate speed and turning right.,81,302,222
+231c9f06bd581537.jsonl,24,The ego vehicle is moving at a moderate speed and turning right.,316,527,212
+3bacc217b7223c7d.jsonl,24,The ego vehicle is moving at a moderate speed and turning right.,0,208,209
+d4e3be03f432251a.jsonl,24,The ego vehicle is moving at a moderate speed and turning right.,288,495,208
+ebe1f2f3344d306b.jsonl,24,The ego vehicle is moving at a moderate speed and turning right.,288,491,204
+6e6c7d9f8e762496.jsonl,24,The ego vehicle is moving at a moderate speed and turning right.,235,429,195
+13abb28419ef3d5f.jsonl,24,The ego vehicle is moving at a moderate speed and turning right.,40,228,189
+4856bf76f719c713.jsonl,24,The ego vehicle is moving at a moderate speed and turning right.,308,496,189
+a0556408356c9791.jsonl,24,The ego vehicle is moving at a moderate speed and turning right.,65,247,183
+654d9437dc2987cf.jsonl,24,The ego vehicle is moving at a moderate speed and turning right.,362,540,179
+9b2e6a268fc5e839.jsonl,25,The ego vehicle is moving at a moderate speed following leading car and acceleration.,474,553,80
+68e942b2079f605e.jsonl,25,The ego vehicle is moving at a moderate speed following leading car and acceleration.,337,416,80
+a0a942f2ce555497.jsonl,25,The ego vehicle is moving at a moderate speed following leading car and acceleration.,488,552,65
+dfc7bd0b992ae7b2.jsonl,25,The ego vehicle is moving at a moderate speed following leading car and acceleration.,240,303,64
+c4b5ee2c2fe9fe1d.jsonl,25,The ego vehicle is moving at a moderate speed following leading car and acceleration.,254,312,59
+2cc85adf2f7fb40b.jsonl,25,The ego vehicle is moving at a moderate speed following leading car and acceleration.,473,530,58
+cb78afa82205142f.jsonl,25,The ego vehicle is moving at a moderate speed following leading car and acceleration.,250,305,56
+2be19bf409103aff.jsonl,25,The ego vehicle is moving at a moderate speed following leading car and acceleration.,158,212,55
+f440d59c371b0921.jsonl,25,The ego vehicle is moving at a moderate speed following leading car and acceleration.,388,441,54
+34457f003f8509bd.jsonl,25,The ego vehicle is moving at a moderate speed following leading car and acceleration.,469,520,52
+eb5a9ebeb59b727b.jsonl,26,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the left curve.,136,197,62
+1d88b71ba31afb69.jsonl,26,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the left curve.,130,182,53
+b7ca12863ac1e19d.jsonl,26,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the left curve.,221,267,47
+ee3e57b5b7157117.jsonl,26,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the left curve.,281,321,41
+03782d47f7149709.jsonl,26,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the left curve.,203,237,35
+311f6db8364bb6c1.jsonl,26,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the left curve.,74,101,28
+cd9554e1acfb4967.jsonl,26,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the left curve.,32,54,23
+8814cc9fc381c948.jsonl,26,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the left curve.,177,198,22
+a0556408356c9791.jsonl,26,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the left curve.,323,342,20
+318d2b7d37766f8a.jsonl,26,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the left curve.,125,143,19
+11004ae85c8b4871.jsonl,27,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the right curve.,395,443,49
+b47ef30b3ccd6833.jsonl,27,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the right curve.,220,257,38
+a4129708869310d9.jsonl,27,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the right curve.,381,416,36
+03782d47f7149709.jsonl,27,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the right curve.,563,595,33
+dcca0a3c388468ed.jsonl,27,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the right curve.,519,551,33
+b2f4f81d5d5b4055.jsonl,27,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the right curve.,310,340,31
+53586b33fc4e9572.jsonl,27,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the right curve.,458,487,30
+e158cc815610a405.jsonl,27,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the right curve.,0,28,29
+71a9158c09727048.jsonl,27,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the right curve.,283,311,29
+730807691ce10b1a.jsonl,27,The ego vehicle is moving at a moderate speed following leading car with acceleration along with the right curve.,436,463,28
+df4e655b6a0b3989.jsonl,28,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning left.,14,118,105
+da7ff48c1fc110a0.jsonl,28,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning left.,342,435,94
+92ea85c520b4a724.jsonl,28,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning left.,199,284,86
+4315253d281fec3e.jsonl,28,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning left.,112,194,83
+975990ee37051e5e.jsonl,28,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning left.,425,505,81
+0863f515f21e975b.jsonl,28,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning left.,116,190,75
+dc84686a7d75c6c5.jsonl,28,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning left.,502,568,67
+deed273e56afd01e.jsonl,28,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning left.,22,87,66
+b1d6353af7430244.jsonl,28,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning left.,296,359,64
+5278b34b4833d056.jsonl,28,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning left.,74,136,63
+4faf346eea2034a3.jsonl,29,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning right.,135,245,111
+11a9b5622afcf445.jsonl,29,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning right.,407,515,109
+f145c76f709b1ca8.jsonl,29,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning right.,418,520,103
+11ffb6558710887f.jsonl,29,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning right.,5,106,102
+1f006aa0d4bbe311.jsonl,29,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning right.,456,548,93
+1c97119e894126f3.jsonl,29,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning right.,505,595,91
+c15937f1346c55da.jsonl,29,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning right.,32,121,90
+2b8644f19e9d3a45.jsonl,29,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning right.,501,583,83
+28c47f1b9812cf30.jsonl,29,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning right.,373,455,83
+bfdb93f11914eb9f.jsonl,29,The ego vehicle is moving at a moderate speed following leading car with acceleration and turning right.,293,374,82
+6621a21d452b0207.jsonl,30,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the left curve.,55,130,76
+2c04b38e68ef42a2.jsonl,30,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the left curve.,321,362,42
+e9e48d1dcedf05ab.jsonl,30,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the left curve.,111,151,41
+4627623e3b7b166c.jsonl,30,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the left curve.,90,127,38
+41e8a50cff7be318.jsonl,30,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the left curve.,167,202,36
+7f1d0e200ee6bb1f.jsonl,30,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the left curve.,565,599,35
+8f6962cbcd4f5885.jsonl,30,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the left curve.,393,425,33
+c7dbd3ff10f3ef64.jsonl,30,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the left curve.,101,131,31
+79563c819aa5bd84.jsonl,30,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the left curve.,52,80,29
+72e91499c1ffb299.jsonl,30,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the left curve.,569,594,26
+1dd30fd0273de182.jsonl,31,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the right curve.,349,406,58
+58512c9b1b80fb99.jsonl,31,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the right curve.,450,498,49
+6c7aed09d0e8c448.jsonl,31,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the right curve.,0,32,33
+04774822ecd0fffe.jsonl,31,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the right curve.,394,421,28
+c7dbd3ff10f3ef64.jsonl,31,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the right curve.,332,356,25
+ddb315cf166ec0bc.jsonl,31,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the right curve.,171,195,25
+290ed2ee43c4f157.jsonl,31,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the right curve.,335,356,22
+007ca7f5301da699.jsonl,31,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the right curve.,111,132,22
+e158cc815610a405.jsonl,31,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the right curve.,199,219,21
+510a811162961083.jsonl,31,The ego vehicle is moving at a moderate speed following leading car with deceleration along with the right curve.,38,57,20
+d2815d9d71e0f8f5.jsonl,32,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning left.,337,463,127
+734d4af1745b0aa4.jsonl,32,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning left.,47,170,124
+f5a1c7579c9fadbe.jsonl,32,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning left.,440,560,121
+5ed2715f1163c79a.jsonl,32,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning left.,444,564,121
+9f9e7884ff8ddfe6.jsonl,32,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning left.,346,465,120
+51ac5f02957130f5.jsonl,32,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning left.,331,441,111
+df521c7e15ddeae9.jsonl,32,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning left.,409,513,105
+82c686d5d078389e.jsonl,32,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning left.,458,560,103
+79d66ef68a162119.jsonl,32,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning left.,191,293,103
+ae799e3c5bc15d08.jsonl,32,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning left.,46,146,101
+244d1ee9a3d6c570.jsonl,33,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning right.,163,322,160
+4f0e149a48b11e05.jsonl,33,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning right.,45,194,150
+26c4f61c55012a15.jsonl,33,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning right.,39,176,138
+7261fdbeb86f50ed.jsonl,33,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning right.,45,179,135
+d45a15adc1c75e67.jsonl,33,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning right.,119,252,134
+df15a0b573bbd3fb.jsonl,33,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning right.,167,300,134
+39ba58b56ce155a1.jsonl,33,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning right.,95,227,133
+4395b223c01acf85.jsonl,33,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning right.,243,372,130
+e484c352d410ce3f.jsonl,33,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning right.,60,188,129
+4bbfbb4a27ff66af.jsonl,33,The ego vehicle is moving at a moderate speed following leading car with deceleration and turning right.,206,332,127
+694dc7eb9e1ac9c7.jsonl,34,The ego vehicle is moving at a moderate speed with acceleration along with the left curve.,309,389,81
+db1e9baf1fa71cf4.jsonl,34,The ego vehicle is moving at a moderate speed with acceleration along with the left curve.,64,139,76
+cddeeb0865d96c30.jsonl,34,The ego vehicle is moving at a moderate speed with acceleration along with the left curve.,187,261,75
+0a7f851478603188.jsonl,34,The ego vehicle is moving at a moderate speed with acceleration along with the left curve.,189,262,74
+e960cfdba990e77a.jsonl,34,The ego vehicle is moving at a moderate speed with acceleration along with the left curve.,479,543,65
+1deff0e6dc82efc1.jsonl,34,The ego vehicle is moving at a moderate speed with acceleration along with the left curve.,402,458,57
+319fd030d544f02a.jsonl,34,The ego vehicle is moving at a moderate speed with acceleration along with the left curve.,219,270,52
+c4b808be18436dae.jsonl,34,The ego vehicle is moving at a moderate speed with acceleration along with the left curve.,368,418,51
+69580bb0ea4483df.jsonl,34,The ego vehicle is moving at a moderate speed with acceleration along with the left curve.,420,470,51
+97aa4f5670e9634a.jsonl,34,The ego vehicle is moving at a moderate speed with acceleration along with the left curve.,505,554,50
+442af5f184aa0e7e.jsonl,35,The ego vehicle is moving at a moderate speed with acceleration along with the right curve.,269,363,95
+081c699327ad8b74.jsonl,35,The ego vehicle is moving at a moderate speed with acceleration along with the right curve.,302,378,77
+1ecddc4db524c7eb.jsonl,35,The ego vehicle is moving at a moderate speed with acceleration along with the right curve.,74,143,70
+2dc8ca706a42ad6e.jsonl,35,The ego vehicle is moving at a moderate speed with acceleration along with the right curve.,482,548,67
+80e66a0be7b6a73e.jsonl,35,The ego vehicle is moving at a moderate speed with acceleration along with the right curve.,488,554,67
+1c564d60d6bd0945.jsonl,35,The ego vehicle is moving at a moderate speed with acceleration along with the right curve.,15,78,64
+dc3cc7e7edde752a.jsonl,35,The ego vehicle is moving at a moderate speed with acceleration along with the right curve.,64,124,61
+262c148943490e57.jsonl,35,The ego vehicle is moving at a moderate speed with acceleration along with the right curve.,99,156,58
+dddd706ab218c376.jsonl,35,The ego vehicle is moving at a moderate speed with acceleration along with the right curve.,275,331,57
+0c03e03b9e4db3fb.jsonl,35,The ego vehicle is moving at a moderate speed with acceleration along with the right curve.,494,549,56
+100c70a7f8fbdbf0.jsonl,36,The ego vehicle is moving at a moderate speed with acceleration and turning left.,453,575,123
+1430c1ee9b8351a9.jsonl,36,The ego vehicle is moving at a moderate speed with acceleration and turning left.,52,164,113
+c990698cb9277ec2.jsonl,36,The ego vehicle is moving at a moderate speed with acceleration and turning left.,304,411,108
+221c04c5f0024c35.jsonl,36,The ego vehicle is moving at a moderate speed with acceleration and turning left.,415,519,105
+66bae7f62d16799d.jsonl,36,The ego vehicle is moving at a moderate speed with acceleration and turning left.,82,186,105
+42048113547960f1.jsonl,36,The ego vehicle is moving at a moderate speed with acceleration and turning left.,383,479,97
+78e174ff809926aa.jsonl,36,The ego vehicle is moving at a moderate speed with acceleration and turning left.,186,281,96
+bee10269aaf9cd03.jsonl,36,The ego vehicle is moving at a moderate speed with acceleration and turning left.,372,464,93
+4172c2bf735a87a2.jsonl,36,The ego vehicle is moving at a moderate speed with acceleration and turning left.,149,240,92
+4050885d6de2e6c2.jsonl,36,The ego vehicle is moving at a moderate speed with acceleration and turning left.,273,364,92
+cf79a5a3cbeef5c6.jsonl,37,The ego vehicle is moving at a moderate speed with acceleration and turning right.,332,485,154
+fdd8aba7dbc839ce.jsonl,37,The ego vehicle is moving at a moderate speed with acceleration and turning right.,469,599,131
+f7cd4bb763328f61.jsonl,37,The ego vehicle is moving at a moderate speed with acceleration and turning right.,274,404,131
+e8dbdd57727c9196.jsonl,37,The ego vehicle is moving at a moderate speed with acceleration and turning right.,344,469,126
+bcb95ed42f22bd7e.jsonl,37,The ego vehicle is moving at a moderate speed with acceleration and turning right.,174,296,123
+29ebd32240be7ce3.jsonl,37,The ego vehicle is moving at a moderate speed with acceleration and turning right.,116,233,118
+b54a2e95cb2bb678.jsonl,37,The ego vehicle is moving at a moderate speed with acceleration and turning right.,348,462,115
+a165e23f883ec4f3.jsonl,37,The ego vehicle is moving at a moderate speed with acceleration and turning right.,89,197,109
+56ec644def77af98.jsonl,37,The ego vehicle is moving at a moderate speed with acceleration and turning right.,52,159,108
+8eb3a0b38d9108bc.jsonl,37,The ego vehicle is moving at a moderate speed with acceleration and turning right.,154,259,106
+ca1db1bedd2f93d8.jsonl,38,The ego vehicle is moving at a moderate speed with deceleration along with the left curve.,187,281,95
+93c6e788abb6e83d.jsonl,38,The ego vehicle is moving at a moderate speed with deceleration along with the left curve.,151,241,91
+34351add5a6721eb.jsonl,38,The ego vehicle is moving at a moderate speed with deceleration along with the left curve.,123,207,85
+d2e06e13bf795d6d.jsonl,38,The ego vehicle is moving at a moderate speed with deceleration along with the left curve.,52,129,78
+5789d987e2f5f108.jsonl,38,The ego vehicle is moving at a moderate speed with deceleration along with the left curve.,62,138,77
+41c1ec6d70c7e05a.jsonl,38,The ego vehicle is moving at a moderate speed with deceleration along with the left curve.,91,163,73
+2c8789a8a8decdbc.jsonl,38,The ego vehicle is moving at a moderate speed with deceleration along with the left curve.,340,409,70
+fcf296aedd4588cb.jsonl,38,The ego vehicle is moving at a moderate speed with deceleration along with the left curve.,216,284,69
+77bf5c1a873f1564.jsonl,38,The ego vehicle is moving at a moderate speed with deceleration along with the left curve.,56,124,69
+972dc5fc2c2f3afe.jsonl,38,The ego vehicle is moving at a moderate speed with deceleration along with the left curve.,0,68,69
+ea179165ca097f91.jsonl,39,The ego vehicle is moving at a moderate speed with deceleration along with the right curve.,259,338,80
+9f46fb0ac92d89e8.jsonl,39,The ego vehicle is moving at a moderate speed with deceleration along with the right curve.,169,242,74
+b3d7127ef3f9ed38.jsonl,39,The ego vehicle is moving at a moderate speed with deceleration along with the right curve.,421,491,71
+24a9f3a7c1aeab48.jsonl,39,The ego vehicle is moving at a moderate speed with deceleration along with the right curve.,67,136,70
+0b72244a6bb3d6c9.jsonl,39,The ego vehicle is moving at a moderate speed with deceleration along with the right curve.,326,395,70
+e7079c37d65bb0b7.jsonl,39,The ego vehicle is moving at a moderate speed with deceleration along with the right curve.,468,537,70
+d4cfbc9c7a466fa0.jsonl,39,The ego vehicle is moving at a moderate speed with deceleration along with the right curve.,8,76,69
+b468d0201b2398ce.jsonl,39,The ego vehicle is moving at a moderate speed with deceleration along with the right curve.,436,502,67
+b59c9cb696461be5.jsonl,39,The ego vehicle is moving at a moderate speed with deceleration along with the right curve.,329,394,66
+884bcdfe175094ed.jsonl,39,The ego vehicle is moving at a moderate speed with deceleration along with the right curve.,430,491,62
+728230b9815f7f92.jsonl,40,The ego vehicle is moving at a moderate speed with deceleration and turning left.,461,595,135
+22a4fcaede1c50af.jsonl,40,The ego vehicle is moving at a moderate speed with deceleration and turning left.,36,168,133
+9ff6afcc6250c39c.jsonl,40,The ego vehicle is moving at a moderate speed with deceleration and turning left.,0,129,130
+c91355141dc470a5.jsonl,40,The ego vehicle is moving at a moderate speed with deceleration and turning left.,350,472,123
+046b66bb2f9c5859.jsonl,40,The ego vehicle is moving at a moderate speed with deceleration and turning left.,366,486,121
+9bf26335520294a6.jsonl,40,The ego vehicle is moving at a moderate speed with deceleration and turning left.,21,140,120
+167d4564d619d707.jsonl,40,The ego vehicle is moving at a moderate speed with deceleration and turning left.,430,548,119
+e193d613767fbd4d.jsonl,40,The ego vehicle is moving at a moderate speed with deceleration and turning left.,113,227,115
+f27c0eb62508d6b6.jsonl,40,The ego vehicle is moving at a moderate speed with deceleration and turning left.,485,599,115
+96a5b9363c796a99.jsonl,40,The ego vehicle is moving at a moderate speed with deceleration and turning left.,22,132,111
+f994ec81750435e8.jsonl,41,The ego vehicle is moving at a moderate speed with deceleration and turning right.,157,309,153
+114266528829dc0c.jsonl,41,The ego vehicle is moving at a moderate speed with deceleration and turning right.,54,191,138
+4d9d839e9abc0d14.jsonl,41,The ego vehicle is moving at a moderate speed with deceleration and turning right.,81,206,126
+8c2cbf9a5568a7b7.jsonl,41,The ego vehicle is moving at a moderate speed with deceleration and turning right.,225,350,126
+f152359b45b62c7c.jsonl,41,The ego vehicle is moving at a moderate speed with deceleration and turning right.,397,522,126
+4a7ba3104c39a0b4.jsonl,41,The ego vehicle is moving at a moderate speed with deceleration and turning right.,140,257,118
+6b51a0d83055f6b9.jsonl,41,The ego vehicle is moving at a moderate speed with deceleration and turning right.,21,136,116
+ea07122577b2991d.jsonl,41,The ego vehicle is moving at a moderate speed with deceleration and turning right.,59,172,114
+198069a6b8a0b1a9.jsonl,41,The ego vehicle is moving at a moderate speed with deceleration and turning right.,11,124,114
+7ed586bcf8604355.jsonl,41,The ego vehicle is moving at a moderate speed with deceleration and turning right.,45,156,112
+e40b97497ec4a6e8.jsonl,42,The ego vehicle is moving at a very high speed along with the left curve.,417,523,107
+c819662d2e33dcb7.jsonl,42,The ego vehicle is moving at a very high speed along with the left curve.,197,264,68
+80e77c634a83f7d3.jsonl,42,The ego vehicle is moving at a very high speed along with the left curve.,9,69,61
+80e77c634a83f7d3.jsonl,42,The ego vehicle is moving at a very high speed along with the left curve.,245,299,55
+5b553a7687fb1cbc.jsonl,42,The ego vehicle is moving at a very high speed along with the left curve.,465,518,54
+adbbf915f6c3b0dc.jsonl,42,The ego vehicle is moving at a very high speed along with the left curve.,256,296,41
+48c20aa43cf874eb.jsonl,42,The ego vehicle is moving at a very high speed along with the left curve.,118,154,37
+2622805f4f686d40.jsonl,42,The ego vehicle is moving at a very high speed along with the left curve.,327,363,37
+c102a362af35c50f.jsonl,42,The ego vehicle is moving at a very high speed along with the left curve.,3,37,35
+ab45a37f40baae6f.jsonl,42,The ego vehicle is moving at a very high speed along with the left curve.,546,575,30
+48c20aa43cf874eb.jsonl,43,The ego vehicle is moving at a very high speed along with the right curve.,155,280,126
+df07b5f54a4e4da5.jsonl,43,The ego vehicle is moving at a very high speed along with the right curve.,369,467,99
+cc721890c33a7a8e.jsonl,43,The ego vehicle is moving at a very high speed along with the right curve.,281,335,55
+6d38233204e6e25f.jsonl,43,The ego vehicle is moving at a very high speed along with the right curve.,205,259,55
+6e0e0bdda27393bf.jsonl,43,The ego vehicle is moving at a very high speed along with the right curve.,230,284,55
+b31f30a9e4f9778b.jsonl,43,The ego vehicle is moving at a very high speed along with the right curve.,86,128,43
+80e77c634a83f7d3.jsonl,43,The ego vehicle is moving at a very high speed along with the right curve.,372,414,43
+336a153057007414.jsonl,43,The ego vehicle is moving at a very high speed along with the right curve.,295,337,43
+20c36e08efffd135.jsonl,43,The ego vehicle is moving at a very high speed along with the right curve.,558,599,42
+4ea02c1dd2352a94.jsonl,43,The ego vehicle is moving at a very high speed along with the right curve.,334,373,40
+c2fff478932046e3.jsonl,44,The ego vehicle is moving at a very high speed and turning left.,25,161,137
+f4725ea8ac9329ca.jsonl,44,The ego vehicle is moving at a very high speed and turning left.,393,516,124
+44650bfb38cadf3f.jsonl,44,The ego vehicle is moving at a very high speed and turning left.,202,316,115
+527c12a51722bbd4.jsonl,44,The ego vehicle is moving at a very high speed and turning left.,431,543,113
+7f73dca837fc137d.jsonl,44,The ego vehicle is moving at a very high speed and turning left.,490,595,106
+0a93cf2ea5908d2e.jsonl,44,The ego vehicle is moving at a very high speed and turning left.,390,494,105
+80e02642d131a9ca.jsonl,44,The ego vehicle is moving at a very high speed and turning left.,253,356,104
+eb1f2e0513bff2f3.jsonl,44,The ego vehicle is moving at a very high speed and turning left.,144,246,103
+893681d5bd552247.jsonl,44,The ego vehicle is moving at a very high speed and turning left.,379,477,99
+82ba244bd2e0a531.jsonl,44,The ego vehicle is moving at a very high speed and turning left.,357,453,97
+b77739b3e39f5a30.jsonl,45,The ego vehicle is moving at a very high speed and turning right.,469,592,124
+de188554295721c1.jsonl,45,The ego vehicle is moving at a very high speed and turning right.,0,107,108
+e9721d5ad5d787f5.jsonl,45,The ego vehicle is moving at a very high speed and turning right.,427,530,104
+489982593afb9b61.jsonl,45,The ego vehicle is moving at a very high speed and turning right.,508,599,92
+0f413ba4051681a9.jsonl,45,The ego vehicle is moving at a very high speed and turning right.,17,101,85
+35a7ff10f79648aa.jsonl,45,The ego vehicle is moving at a very high speed and turning right.,107,190,84
+b4113ad99a990e13.jsonl,45,The ego vehicle is moving at a very high speed and turning right.,308,391,84
+4bfd8c897e4d89c8.jsonl,45,The ego vehicle is moving at a very high speed and turning right.,138,220,83
+cd53ff39f6fad655.jsonl,45,The ego vehicle is moving at a very high speed and turning right.,49,131,83
+924a306c73a6d4f5.jsonl,45,The ego vehicle is moving at a very high speed and turning right.,398,478,81
+02a0ad25338120b7.jsonl,46,The ego vehicle is moving at a very high speed following leading car and acceleration.,302,395,94
+538b7e67b244a7c6.jsonl,46,The ego vehicle is moving at a very high speed following leading car and acceleration.,441,525,85
+25baa33ac0bf7a06.jsonl,46,The ego vehicle is moving at a very high speed following leading car and acceleration.,435,508,74
+63e84bb16e2c3e7c.jsonl,46,The ego vehicle is moving at a very high speed following leading car and acceleration.,109,177,69
+622a65996a64ce40.jsonl,46,The ego vehicle is moving at a very high speed following leading car and acceleration.,132,198,67
+d100d126a91e9e96.jsonl,46,The ego vehicle is moving at a very high speed following leading car and acceleration.,28,92,65
+0b83397d8635c020.jsonl,46,The ego vehicle is moving at a very high speed following leading car and acceleration.,242,302,61
+2749c439ec7185a2.jsonl,46,The ego vehicle is moving at a very high speed following leading car and acceleration.,115,174,60
+89e044c94fe172f1.jsonl,46,The ego vehicle is moving at a very high speed following leading car and acceleration.,520,579,60
+cc8953fba6925417.jsonl,46,The ego vehicle is moving at a very high speed following leading car and acceleration.,340,396,57
+11cf2c8e7a195b31.jsonl,47,The ego vehicle is moving at a very high speed following leading car with acceleration along with the left curve.,168,168,1
+11cf2c8e7a195b31.jsonl,47,The ego vehicle is moving at a very high speed following leading car with acceleration along with the left curve.,170,170,1
+6e0e0bdda27393bf.jsonl,48,The ego vehicle is moving at a very high speed following leading car with acceleration and turning left.,387,407,21
+6235259686b83905.jsonl,48,The ego vehicle is moving at a very high speed following leading car with acceleration and turning left.,387,390,4
+18d974177153c182.jsonl,48,The ego vehicle is moving at a very high speed following leading car with acceleration and turning left.,148,151,4
+0a175531364e00cb.jsonl,48,The ego vehicle is moving at a very high speed following leading car with acceleration and turning left.,476,477,2
+b8b35a7c32851c22.jsonl,48,The ego vehicle is moving at a very high speed following leading car with acceleration and turning left.,190,190,1
+31c5c57ca7e010df.jsonl,49,The ego vehicle is moving at a very high speed following leading car with acceleration and turning right.,406,435,30
+8826eefd98cc6b16.jsonl,49,The ego vehicle is moving at a very high speed following leading car with acceleration and turning right.,278,305,28
+4d063ff4100db804.jsonl,49,The ego vehicle is moving at a very high speed following leading car with acceleration and turning right.,392,417,26
+e08f80d5940eb985.jsonl,49,The ego vehicle is moving at a very high speed following leading car with acceleration and turning right.,67,90,24
+2838c3721e0eef17.jsonl,49,The ego vehicle is moving at a very high speed following leading car with acceleration and turning right.,157,176,20
+c2c921b8e2a6a50c.jsonl,49,The ego vehicle is moving at a very high speed following leading car with acceleration and turning right.,453,472,20
+b91e5938470651b2.jsonl,49,The ego vehicle is moving at a very high speed following leading car with acceleration and turning right.,584,599,16
+b566cb7dfc9cd1f4.jsonl,49,The ego vehicle is moving at a very high speed following leading car with acceleration and turning right.,140,154,15
+dcc4c1730f057c51.jsonl,49,The ego vehicle is moving at a very high speed following leading car with acceleration and turning right.,69,83,15
+815e1149d34fa77b.jsonl,49,The ego vehicle is moving at a very high speed following leading car with acceleration and turning right.,7,21,15
+d27f8179b6a2a643.jsonl,50,The ego vehicle is moving at a very high speed following leading car with deceleration along with the left curve.,350,378,29
+3381b61c8a82802b.jsonl,50,The ego vehicle is moving at a very high speed following leading car with deceleration along with the left curve.,161,184,24
+d27f8179b6a2a643.jsonl,50,The ego vehicle is moving at a very high speed following leading car with deceleration along with the left curve.,380,397,18
+eacb94b8392257d2.jsonl,50,The ego vehicle is moving at a very high speed following leading car with deceleration along with the left curve.,285,301,17
+3381b61c8a82802b.jsonl,50,The ego vehicle is moving at a very high speed following leading car with deceleration along with the left curve.,192,198,7
+3381b61c8a82802b.jsonl,50,The ego vehicle is moving at a very high speed following leading car with deceleration along with the left curve.,189,189,1
+4e8463fad090e823.jsonl,50,The ego vehicle is moving at a very high speed following leading car with deceleration along with the left curve.,78,78,1
+002acaed5f237d2d.jsonl,51,The ego vehicle is moving at a very high speed following leading car with deceleration and turning left.,0,25,26
+e213a2b8a6c3a1db.jsonl,51,The ego vehicle is moving at a very high speed following leading car with deceleration and turning left.,272,295,24
+85bde1c85ed7b8b1.jsonl,51,The ego vehicle is moving at a very high speed following leading car with deceleration and turning left.,456,476,21
+12945e0022d7362c.jsonl,51,The ego vehicle is moving at a very high speed following leading car with deceleration and turning left.,445,461,17
+9e542a5e8ff41910.jsonl,51,The ego vehicle is moving at a very high speed following leading car with deceleration and turning left.,320,336,17
+f784aaa2686d8598.jsonl,51,The ego vehicle is moving at a very high speed following leading car with deceleration and turning left.,30,45,16
+5a6e86bc57e03d98.jsonl,51,The ego vehicle is moving at a very high speed following leading car with deceleration and turning left.,458,470,13
+c79513eba2c4051b.jsonl,51,The ego vehicle is moving at a very high speed following leading car with deceleration and turning left.,560,571,12
+f780d98156aea08a.jsonl,51,The ego vehicle is moving at a very high speed following leading car with deceleration and turning left.,466,473,8
+dc06d32470410d2b.jsonl,51,The ego vehicle is moving at a very high speed following leading car with deceleration and turning left.,414,420,7
+0f413ba4051681a9.jsonl,52,The ego vehicle is moving at a very high speed following leading car with deceleration and turning right.,541,585,45
+731ea98364e08fc0.jsonl,52,The ego vehicle is moving at a very high speed following leading car with deceleration and turning right.,24,35,12
+8b56d8281d2db654.jsonl,52,The ego vehicle is moving at a very high speed following leading car with deceleration and turning right.,504,510,7
+3a1fa5a87fb4a66b.jsonl,52,The ego vehicle is moving at a very high speed following leading car with deceleration and turning right.,536,541,6
+0f413ba4051681a9.jsonl,52,The ego vehicle is moving at a very high speed following leading car with deceleration and turning right.,591,594,4
+8b56d8281d2db654.jsonl,52,The ego vehicle is moving at a very high speed following leading car with deceleration and turning right.,499,501,3
+3ad7185e81fb8db7.jsonl,52,The ego vehicle is moving at a very high speed following leading car with deceleration and turning right.,598,599,2
+934e1ba0cd5267e6.jsonl,52,The ego vehicle is moving at a very high speed following leading car with deceleration and turning right.,0,1,2
+934e1ba0cd5267e6.jsonl,52,The ego vehicle is moving at a very high speed following leading car with deceleration and turning right.,10,11,2
+0f413ba4051681a9.jsonl,52,The ego vehicle is moving at a very high speed following leading car with deceleration and turning right.,531,531,1
+48c9cd9e72995e71.jsonl,53,The ego vehicle is moving at a very high speed with acceleration along with the left curve.,490,561,72
+06042403687cc9c7.jsonl,53,The ego vehicle is moving at a very high speed with acceleration along with the left curve.,551,562,12
+4ea02c1dd2352a94.jsonl,53,The ego vehicle is moving at a very high speed with acceleration along with the left curve.,400,402,3
+3c40a7be7e74bfbf.jsonl,53,The ego vehicle is moving at a very high speed with acceleration along with the left curve.,512,513,2
+3c40a7be7e74bfbf.jsonl,53,The ego vehicle is moving at a very high speed with acceleration along with the left curve.,518,518,1
+3c40a7be7e74bfbf.jsonl,53,The ego vehicle is moving at a very high speed with acceleration along with the left curve.,521,521,1
+df07b5f54a4e4da5.jsonl,54,The ego vehicle is moving at a very high speed with acceleration along with the right curve.,516,589,74
+df07b5f54a4e4da5.jsonl,54,The ego vehicle is moving at a very high speed with acceleration along with the right curve.,336,368,33
+06042403687cc9c7.jsonl,54,The ego vehicle is moving at a very high speed with acceleration along with the right curve.,531,550,20
+3c40a7be7e74bfbf.jsonl,54,The ego vehicle is moving at a very high speed with acceleration along with the right curve.,497,504,8
+3c40a7be7e74bfbf.jsonl,54,The ego vehicle is moving at a very high speed with acceleration along with the right curve.,506,506,1
+3bcad36aaba61209.jsonl,55,The ego vehicle is moving at a very high speed with acceleration and turning left.,5,19,15
+df07b5f54a4e4da5.jsonl,55,The ego vehicle is moving at a very high speed with acceleration and turning left.,331,335,5
+29fa23c72966a1cd.jsonl,55,The ego vehicle is moving at a very high speed with acceleration and turning left.,515,515,1
+0a175531364e00cb.jsonl,55,The ego vehicle is moving at a very high speed with acceleration and turning left.,478,478,1
+08514a612f6b5f1d.jsonl,55,The ego vehicle is moving at a very high speed with acceleration and turning left.,415,415,1
+a1ae48383252703c.jsonl,56,The ego vehicle is moving at a very high speed with acceleration and turning right.,464,511,48
+a36476d017c99b3d.jsonl,56,The ego vehicle is moving at a very high speed with acceleration and turning right.,151,190,40
+8e4fd3ef09cd58d2.jsonl,56,The ego vehicle is moving at a very high speed with acceleration and turning right.,540,577,38
+f0f3ee693b0de33f.jsonl,56,The ego vehicle is moving at a very high speed with acceleration and turning right.,401,438,38
+6e82ba028e358b56.jsonl,56,The ego vehicle is moving at a very high speed with acceleration and turning right.,126,162,37
+4fd15637a8a0c66d.jsonl,56,The ego vehicle is moving at a very high speed with acceleration and turning right.,401,434,34
+d9b29d0de4151eaf.jsonl,56,The ego vehicle is moving at a very high speed with acceleration and turning right.,411,444,34
+54455a91737ffb54.jsonl,56,The ego vehicle is moving at a very high speed with acceleration and turning right.,194,226,33
+121aa82c2447adb8.jsonl,56,The ego vehicle is moving at a very high speed with acceleration and turning right.,9,40,32
+f10e21c7bde357f4.jsonl,56,The ego vehicle is moving at a very high speed with acceleration and turning right.,575,599,25
+442af5f184aa0e7e.jsonl,57,The ego vehicle is moving at a very high speed with deceleration along with the left curve.,18,21,4
+d27f8179b6a2a643.jsonl,57,The ego vehicle is moving at a very high speed with deceleration along with the left curve.,398,399,2
+d27f8179b6a2a643.jsonl,57,The ego vehicle is moving at a very high speed with deceleration along with the left curve.,379,379,1
+b31f30a9e4f9778b.jsonl,58,The ego vehicle is moving at a very high speed with deceleration along with the right curve.,190,194,5
+b31f30a9e4f9778b.jsonl,58,The ego vehicle is moving at a very high speed with deceleration along with the right curve.,198,202,5
+b31f30a9e4f9778b.jsonl,58,The ego vehicle is moving at a very high speed with deceleration along with the right curve.,196,196,1
+8d211c08c15fd9a0.jsonl,59,The ego vehicle is moving at a very high speed with deceleration and turning left.,463,498,36
+d6996168677867b2.jsonl,59,The ego vehicle is moving at a very high speed with deceleration and turning left.,495,522,28
+ff0c04df79822bdb.jsonl,59,The ego vehicle is moving at a very high speed with deceleration and turning left.,189,214,26
+d199a81bcaf39f24.jsonl,59,The ego vehicle is moving at a very high speed with deceleration and turning left.,372,393,22
+46c74d26749eb819.jsonl,59,The ego vehicle is moving at a very high speed with deceleration and turning left.,104,124,21
+20f290299b88d5ab.jsonl,59,The ego vehicle is moving at a very high speed with deceleration and turning left.,0,18,19
+9e542a5e8ff41910.jsonl,59,The ego vehicle is moving at a very high speed with deceleration and turning left.,304,319,16
+3524aa67b969a337.jsonl,59,The ego vehicle is moving at a very high speed with deceleration and turning left.,234,246,13
+12945e0022d7362c.jsonl,59,The ego vehicle is moving at a very high speed with deceleration and turning left.,420,431,12
+5a6e86bc57e03d98.jsonl,59,The ego vehicle is moving at a very high speed with deceleration and turning left.,447,457,11
+30ff5c35ed16ad1d.jsonl,60,The ego vehicle is moving at a very high speed with deceleration and turning right.,488,511,24
+3a1fa5a87fb4a66b.jsonl,60,The ego vehicle is moving at a very high speed with deceleration and turning right.,542,556,15
+764d4c53b3fa10fe.jsonl,60,The ego vehicle is moving at a very high speed with deceleration and turning right.,336,345,10
+30ff5c35ed16ad1d.jsonl,60,The ego vehicle is moving at a very high speed with deceleration and turning right.,533,539,7
+934e1ba0cd5267e6.jsonl,60,The ego vehicle is moving at a very high speed with deceleration and turning right.,2,7,6
+8b56d8281d2db654.jsonl,60,The ego vehicle is moving at a very high speed with deceleration and turning right.,493,498,6
+ae4b0749e3605149.jsonl,60,The ego vehicle is moving at a very high speed with deceleration and turning right.,346,347,2
+30ff5c35ed16ad1d.jsonl,60,The ego vehicle is moving at a very high speed with deceleration and turning right.,526,527,2
+8b56d8281d2db654.jsonl,60,The ego vehicle is moving at a very high speed with deceleration and turning right.,502,503,2
+30ff5c35ed16ad1d.jsonl,60,The ego vehicle is moving at a very high speed with deceleration and turning right.,530,530,1
+8fda3d2824e220fe.jsonl,61,The ego vehicle is moving slowly along with the left curve.,240,367,128
+7a8b9e2eb4bdd4b5.jsonl,61,The ego vehicle is moving slowly along with the left curve.,346,451,106
+136b711da79ce69c.jsonl,61,The ego vehicle is moving slowly along with the left curve.,218,318,101
+9b8f87d200a47cdb.jsonl,61,The ego vehicle is moving slowly along with the left curve.,192,291,100
+f21fc2e356b07bd1.jsonl,61,The ego vehicle is moving slowly along with the left curve.,479,577,99
+b3e3f1b9663296b0.jsonl,61,The ego vehicle is moving slowly along with the left curve.,447,541,95
+4e068c96a787eb82.jsonl,61,The ego vehicle is moving slowly along with the left curve.,185,273,89
+7e187e0c8e7a42be.jsonl,61,The ego vehicle is moving slowly along with the left curve.,293,379,87
+70d1f6bc0b62eeb3.jsonl,61,The ego vehicle is moving slowly along with the left curve.,173,259,87
+73b3812749838970.jsonl,61,The ego vehicle is moving slowly along with the left curve.,27,111,85
+864565e29a8ef2d2.jsonl,62,The ego vehicle is moving slowly along with the right curve.,284,404,121
+722ac3bcf2d49a64.jsonl,62,The ego vehicle is moving slowly along with the right curve.,483,599,117
+646b4043bbaf4fc2.jsonl,62,The ego vehicle is moving slowly along with the right curve.,487,595,109
+b73cb22e006be3e6.jsonl,62,The ego vehicle is moving slowly along with the right curve.,23,131,109
+5fd69ed54248163b.jsonl,62,The ego vehicle is moving slowly along with the right curve.,342,446,105
+6a0c7e089283a87a.jsonl,62,The ego vehicle is moving slowly along with the right curve.,30,134,105
+5b1d147100b186eb.jsonl,62,The ego vehicle is moving slowly along with the right curve.,158,261,104
+f4d32f9d912b5b54.jsonl,62,The ego vehicle is moving slowly along with the right curve.,314,413,100
+e828ce5a7c1a3e10.jsonl,62,The ego vehicle is moving slowly along with the right curve.,95,193,99
+b4bdd9fd963248dc.jsonl,62,The ego vehicle is moving slowly along with the right curve.,444,540,97
+c41911db096309f3.jsonl,63,The ego vehicle is moving slowly and turning left.,0,315,316
+1f436926e797c642.jsonl,63,The ego vehicle is moving slowly and turning left.,197,499,303
+de3c5000cea39a72.jsonl,63,The ego vehicle is moving slowly and turning left.,344,599,256
+975990ee37051e5e.jsonl,63,The ego vehicle is moving slowly and turning left.,191,409,219
+1d2c2d24ecc0a6d9.jsonl,63,The ego vehicle is moving slowly and turning left.,58,245,188
+d145df188077ef16.jsonl,63,The ego vehicle is moving slowly and turning left.,320,499,180
+8c99dc11b4eaefaf.jsonl,63,The ego vehicle is moving slowly and turning left.,0,163,164
+21d090029e40d0ef.jsonl,63,The ego vehicle is moving slowly and turning left.,427,588,162
+e8b57328e15655cd.jsonl,63,The ego vehicle is moving slowly and turning left.,24,183,160
+ae36a4f68b944d84.jsonl,63,The ego vehicle is moving slowly and turning left.,0,159,160
+d1a2a93334984ce1.jsonl,64,The ego vehicle is moving slowly and turning right.,323,561,239
+c50123f3d4ead9b2.jsonl,64,The ego vehicle is moving slowly and turning right.,362,599,238
+859fd7682131a948.jsonl,64,The ego vehicle is moving slowly and turning right.,356,582,227
+c236c95fff3d5269.jsonl,64,The ego vehicle is moving slowly and turning right.,260,474,215
+6a48b8ee307fe683.jsonl,64,The ego vehicle is moving slowly and turning right.,117,327,211
+30378fd700ce7b9c.jsonl,64,The ego vehicle is moving slowly and turning right.,347,537,191
+aa008ae64665c865.jsonl,64,The ego vehicle is moving slowly and turning right.,0,176,177
+8cc48e257b681602.jsonl,64,The ego vehicle is moving slowly and turning right.,59,232,174
+f3bef211dda9d5f7.jsonl,64,The ego vehicle is moving slowly and turning right.,273,445,173
+aaae6d9d877f1fc4.jsonl,64,The ego vehicle is moving slowly and turning right.,144,314,171
+446a3abe2b28806d.jsonl,65,The ego vehicle is moving slowly following leading car and acceleration.,513,560,48
+e76b1f8e1c1aaa65.jsonl,65,The ego vehicle is moving slowly following leading car and acceleration.,283,321,39
+05070ea944adb158.jsonl,65,The ego vehicle is moving slowly following leading car and acceleration.,4,35,32
+bf1841fefca58dda.jsonl,65,The ego vehicle is moving slowly following leading car and acceleration.,43,72,30
+342f17b7ea1f1db1.jsonl,65,The ego vehicle is moving slowly following leading car and acceleration.,458,487,30
+eb5b1cb7773ff311.jsonl,65,The ego vehicle is moving slowly following leading car and acceleration.,455,482,28
+bf1841fefca58dda.jsonl,65,The ego vehicle is moving slowly following leading car and acceleration.,254,281,28
+737a48a58b235f03.jsonl,65,The ego vehicle is moving slowly following leading car and acceleration.,131,157,27
+a573971fbcde530e.jsonl,65,The ego vehicle is moving slowly following leading car and acceleration.,166,192,27
+e1e5203e83ebd7fe.jsonl,65,The ego vehicle is moving slowly following leading car and acceleration.,15,40,26
+6d34fb3c238e1271.jsonl,66,The ego vehicle is moving slowly following leading car with acceleration along with the left curve.,96,139,44
+9b8f87d200a47cdb.jsonl,66,The ego vehicle is moving slowly following leading car with acceleration along with the left curve.,162,191,30
+8fad05ed31c609a8.jsonl,66,The ego vehicle is moving slowly following leading car with acceleration along with the left curve.,34,58,25
+95dfc3b658c526ff.jsonl,66,The ego vehicle is moving slowly following leading car with acceleration along with the left curve.,478,500,23
+dbe7a66cd2d24213.jsonl,66,The ego vehicle is moving slowly following leading car with acceleration along with the left curve.,199,221,23
+2f541633a6aba29c.jsonl,66,The ego vehicle is moving slowly following leading car with acceleration along with the left curve.,80,96,17
+776fe9c63f51e09d.jsonl,66,The ego vehicle is moving slowly following leading car with acceleration along with the left curve.,362,377,16
+cbb9b1e21734a75f.jsonl,66,The ego vehicle is moving slowly following leading car with acceleration along with the left curve.,217,231,15
+64f78745cda51a9a.jsonl,66,The ego vehicle is moving slowly following leading car with acceleration along with the left curve.,145,158,14
+482d421d3782a3a5.jsonl,66,The ego vehicle is moving slowly following leading car with acceleration along with the left curve.,471,484,14
+18d93f7c569f908d.jsonl,67,The ego vehicle is moving slowly following leading car with acceleration along with the right curve.,32,67,36
+b72796ac29abfc0d.jsonl,67,The ego vehicle is moving slowly following leading car with acceleration along with the right curve.,99,130,32
+85be2a22b5604e29.jsonl,67,The ego vehicle is moving slowly following leading car with acceleration along with the right curve.,121,147,27
+341a688656705b1a.jsonl,67,The ego vehicle is moving slowly following leading car with acceleration along with the right curve.,340,366,27
+0c5ec9d37dbf0bf6.jsonl,67,The ego vehicle is moving slowly following leading car with acceleration along with the right curve.,353,378,26
+ae63d49c2aae1f64.jsonl,67,The ego vehicle is moving slowly following leading car with acceleration along with the right curve.,251,275,25
+921fd95dd426244f.jsonl,67,The ego vehicle is moving slowly following leading car with acceleration along with the right curve.,194,216,23
+dd1e36fc5ddfbefd.jsonl,67,The ego vehicle is moving slowly following leading car with acceleration along with the right curve.,367,388,22
+9216688693e0cc6f.jsonl,67,The ego vehicle is moving slowly following leading car with acceleration along with the right curve.,277,298,22
+37d778e61c0002f3.jsonl,67,The ego vehicle is moving slowly following leading car with acceleration along with the right curve.,4,24,21
+77486cae6c2adca5.jsonl,68,The ego vehicle is moving slowly following leading car with acceleration and turning left.,363,419,57
+a05fe79b371f7f9e.jsonl,68,The ego vehicle is moving slowly following leading car with acceleration and turning left.,318,369,52
+28a17a4635e37378.jsonl,68,The ego vehicle is moving slowly following leading car with acceleration and turning left.,505,554,50
+ed793ea46ac8ab03.jsonl,68,The ego vehicle is moving slowly following leading car with acceleration and turning left.,497,543,47
+567a28a15464ff71.jsonl,68,The ego vehicle is moving slowly following leading car with acceleration and turning left.,19,64,46
+0863f515f21e975b.jsonl,68,The ego vehicle is moving slowly following leading car with acceleration and turning left.,70,115,46
+733f1529f4080cd6.jsonl,68,The ego vehicle is moving slowly following leading car with acceleration and turning left.,6,51,46
+46889cccdc321cab.jsonl,68,The ego vehicle is moving slowly following leading car with acceleration and turning left.,168,210,43
+e6366aa983489eeb.jsonl,68,The ego vehicle is moving slowly following leading car with acceleration and turning left.,258,300,43
+67632b70f88331f2.jsonl,68,The ego vehicle is moving slowly following leading car with acceleration and turning left.,451,492,42
+15065b195f00ad5f.jsonl,69,The ego vehicle is moving slowly following leading car with acceleration and turning right.,202,258,57
+3bacc217b7223c7d.jsonl,69,The ego vehicle is moving slowly following leading car with acceleration and turning right.,368,423,56
+4e6eedd083274c84.jsonl,69,The ego vehicle is moving slowly following leading car with acceleration and turning right.,152,203,52
+f1fca095f2c065ee.jsonl,69,The ego vehicle is moving slowly following leading car with acceleration and turning right.,429,480,52
+2718e90a1107cb52.jsonl,69,The ego vehicle is moving slowly following leading car with acceleration and turning right.,50,100,51
+41a1e00b1af3530a.jsonl,69,The ego vehicle is moving slowly following leading car with acceleration and turning right.,128,177,50
+c0db1acafde6e2cd.jsonl,69,The ego vehicle is moving slowly following leading car with acceleration and turning right.,17,65,49
+ee5632df2c944d7b.jsonl,69,The ego vehicle is moving slowly following leading car with acceleration and turning right.,311,359,49
+014f4440a8f75f0a.jsonl,69,The ego vehicle is moving slowly following leading car with acceleration and turning right.,12,59,48
+ba0122e4a2a537b7.jsonl,69,The ego vehicle is moving slowly following leading car with acceleration and turning right.,106,153,48
+fe4546e567956e6b.jsonl,70,The ego vehicle is moving slowly following leading car with deceleration along with the left curve.,274,323,50
+9ba6edf1251d7de0.jsonl,70,The ego vehicle is moving slowly following leading car with deceleration along with the left curve.,369,415,47
+706c0f475601e0b4.jsonl,70,The ego vehicle is moving slowly following leading car with deceleration along with the left curve.,282,328,47
+28a17a4635e37378.jsonl,70,The ego vehicle is moving slowly following leading car with deceleration along with the left curve.,168,213,46
+c10f691ba620583c.jsonl,70,The ego vehicle is moving slowly following leading car with deceleration along with the left curve.,544,588,45
+7d346e0f7f07439d.jsonl,70,The ego vehicle is moving slowly following leading car with deceleration along with the left curve.,471,515,45
+1d88b71ba31afb69.jsonl,70,The ego vehicle is moving slowly following leading car with deceleration along with the left curve.,246,290,45
+7a21ae76543f0c46.jsonl,70,The ego vehicle is moving slowly following leading car with deceleration along with the left curve.,189,232,44
+bee4e80141bb77a6.jsonl,70,The ego vehicle is moving slowly following leading car with deceleration along with the left curve.,12,54,43
+f7b0299e16356ef8.jsonl,70,The ego vehicle is moving slowly following leading car with deceleration along with the left curve.,254,296,43
+3eebcf2244cc5390.jsonl,71,The ego vehicle is moving slowly following leading car with deceleration along with the right curve.,196,250,55
+b7544d4e9a870af3.jsonl,71,The ego vehicle is moving slowly following leading car with deceleration along with the right curve.,29,80,52
+0a02c536b95d7508.jsonl,71,The ego vehicle is moving slowly following leading car with deceleration along with the right curve.,517,561,45
+538e6b3ec13688a6.jsonl,71,The ego vehicle is moving slowly following leading car with deceleration along with the right curve.,321,365,45
+247e87274d1e211c.jsonl,71,The ego vehicle is moving slowly following leading car with deceleration along with the right curve.,322,365,44
+e9aa1f3ef2e810ef.jsonl,71,The ego vehicle is moving slowly following leading car with deceleration along with the right curve.,221,264,44
+fed4dfbd80c6b5bf.jsonl,71,The ego vehicle is moving slowly following leading car with deceleration along with the right curve.,196,238,43
+49b91384070e0eb6.jsonl,71,The ego vehicle is moving slowly following leading car with deceleration along with the right curve.,269,311,43
+bb2089c690a6c2e5.jsonl,71,The ego vehicle is moving slowly following leading car with deceleration along with the right curve.,558,599,42
+9c4990d315ace1f0.jsonl,71,The ego vehicle is moving slowly following leading car with deceleration along with the right curve.,107,148,42
+238be55514d7c215.jsonl,72,The ego vehicle is moving slowly following leading car with deceleration and turning left.,243,297,55
+6b56a5f10039e3d6.jsonl,72,The ego vehicle is moving slowly following leading car with deceleration and turning left.,258,311,54
+a48ce9b4b59fab5b.jsonl,72,The ego vehicle is moving slowly following leading car with deceleration and turning left.,477,530,54
+b76ce40de3ea7e62.jsonl,72,The ego vehicle is moving slowly following leading car with deceleration and turning left.,342,394,53
+dd957dd088c8053a.jsonl,72,The ego vehicle is moving slowly following leading car with deceleration and turning left.,372,424,53
+a4a5c66a14578803.jsonl,72,The ego vehicle is moving slowly following leading car with deceleration and turning left.,362,413,52
+019d19f9da117838.jsonl,72,The ego vehicle is moving slowly following leading car with deceleration and turning left.,105,154,50
+8ff9d1694d46cb41.jsonl,72,The ego vehicle is moving slowly following leading car with deceleration and turning left.,388,437,50
+3957409330624f26.jsonl,72,The ego vehicle is moving slowly following leading car with deceleration and turning left.,352,400,49
+ed793ea46ac8ab03.jsonl,72,The ego vehicle is moving slowly following leading car with deceleration and turning left.,278,326,49
+f991fdc2426535d1.jsonl,73,The ego vehicle is moving slowly following leading car with deceleration and turning right.,212,277,66
+c4aa45323a531593.jsonl,73,The ego vehicle is moving slowly following leading car with deceleration and turning right.,423,483,61
+9d4cedddaa54cce9.jsonl,73,The ego vehicle is moving slowly following leading car with deceleration and turning right.,187,245,59
+b121505e8c4ef5e4.jsonl,73,The ego vehicle is moving slowly following leading car with deceleration and turning right.,60,118,59
+727bc979b4e91136.jsonl,73,The ego vehicle is moving slowly following leading car with deceleration and turning right.,324,379,56
+098808ad480e8269.jsonl,73,The ego vehicle is moving slowly following leading car with deceleration and turning right.,190,245,56
+4f0e149a48b11e05.jsonl,73,The ego vehicle is moving slowly following leading car with deceleration and turning right.,195,249,55
+df15a0b573bbd3fb.jsonl,73,The ego vehicle is moving slowly following leading car with deceleration and turning right.,301,354,54
+8c0e6245b22c2a69.jsonl,73,The ego vehicle is moving slowly following leading car with deceleration and turning right.,27,79,53
+fb0cb236acbbba77.jsonl,73,The ego vehicle is moving slowly following leading car with deceleration and turning right.,70,122,53
+26593c59be61a1f4.jsonl,74,The ego vehicle is moving slowly with acceleration along with the left curve.,0,46,47
+64f4579d77e6977a.jsonl,74,The ego vehicle is moving slowly with acceleration along with the left curve.,186,228,43
+bee29df298f69279.jsonl,74,The ego vehicle is moving slowly with acceleration along with the left curve.,240,282,43
+994e0b0d8d25792f.jsonl,74,The ego vehicle is moving slowly with acceleration along with the left curve.,65,107,43
+ed9519cf9211210a.jsonl,74,The ego vehicle is moving slowly with acceleration along with the left curve.,550,591,42
+df5c8f816ac8a7d3.jsonl,74,The ego vehicle is moving slowly with acceleration along with the left curve.,138,176,39
+d5bc31213b959e0a.jsonl,74,The ego vehicle is moving slowly with acceleration along with the left curve.,541,578,38
+d3bed8aa2aca601b.jsonl,74,The ego vehicle is moving slowly with acceleration along with the left curve.,18,54,37
+768866180f9c9483.jsonl,74,The ego vehicle is moving slowly with acceleration along with the left curve.,227,263,37
+c2b737095be15ffc.jsonl,74,The ego vehicle is moving slowly with acceleration along with the left curve.,189,224,36
+71dd1f1a9b276a51.jsonl,75,The ego vehicle is moving slowly with acceleration along with the right curve.,373,434,62
+ac89d6dda2559117.jsonl,75,The ego vehicle is moving slowly with acceleration along with the right curve.,288,341,54
+32420298b9eb4da9.jsonl,75,The ego vehicle is moving slowly with acceleration along with the right curve.,215,264,50
+043aec65b170dcaf.jsonl,75,The ego vehicle is moving slowly with acceleration along with the right curve.,112,159,48
+b56900f191e4925a.jsonl,75,The ego vehicle is moving slowly with acceleration along with the right curve.,2,49,48
+fd61b1e5e66e11de.jsonl,75,The ego vehicle is moving slowly with acceleration along with the right curve.,3,48,46
+a18cca83e1df1dde.jsonl,75,The ego vehicle is moving slowly with acceleration along with the right curve.,321,362,42
+057296a282823435.jsonl,75,The ego vehicle is moving slowly with acceleration along with the right curve.,128,169,42
+04774822ecd0fffe.jsonl,75,The ego vehicle is moving slowly with acceleration along with the right curve.,252,289,38
+1f522c3b6ce31f00.jsonl,75,The ego vehicle is moving slowly with acceleration along with the right curve.,60,97,38
+fad5d9dd6c322adf.jsonl,76,The ego vehicle is moving slowly with acceleration and turning left.,301,355,55
+2d8fa3e72cf1051c.jsonl,76,The ego vehicle is moving slowly with acceleration and turning left.,27,79,53
+ce7b042536d078e8.jsonl,76,The ego vehicle is moving slowly with acceleration and turning left.,484,533,50
+6e4c7b26faec9e33.jsonl,76,The ego vehicle is moving slowly with acceleration and turning left.,195,244,50
+206ddf3e1cd4914a.jsonl,76,The ego vehicle is moving slowly with acceleration and turning left.,434,483,50
+6228ec9538844298.jsonl,76,The ego vehicle is moving slowly with acceleration and turning left.,257,306,50
+59c034f0832abdb2.jsonl,76,The ego vehicle is moving slowly with acceleration and turning left.,235,283,49
+74a2c45a64db6c2f.jsonl,76,The ego vehicle is moving slowly with acceleration and turning left.,530,578,49
+5cd335a1fc770228.jsonl,76,The ego vehicle is moving slowly with acceleration and turning left.,174,221,48
+18b87df58ee39468.jsonl,76,The ego vehicle is moving slowly with acceleration and turning left.,67,113,47
+d51afcbffdc18131.jsonl,77,The ego vehicle is moving slowly with acceleration and turning right.,386,444,59
+271c666a3978e9a9.jsonl,77,The ego vehicle is moving slowly with acceleration and turning right.,287,340,54
+767ed5875f10e333.jsonl,77,The ego vehicle is moving slowly with acceleration and turning right.,488,541,54
+340f95772d69835f.jsonl,77,The ego vehicle is moving slowly with acceleration and turning right.,406,458,53
+19daca0bca64c259.jsonl,77,The ego vehicle is moving slowly with acceleration and turning right.,1,52,52
+764df258458c18a7.jsonl,77,The ego vehicle is moving slowly with acceleration and turning right.,462,512,51
+bb61e62aa46b43e2.jsonl,77,The ego vehicle is moving slowly with acceleration and turning right.,116,165,50
+7547ab9316d5271f.jsonl,77,The ego vehicle is moving slowly with acceleration and turning right.,154,202,49
+5bd8026bfb8e59ff.jsonl,77,The ego vehicle is moving slowly with acceleration and turning right.,389,437,49
+e4217908506c67df.jsonl,77,The ego vehicle is moving slowly with acceleration and turning right.,280,328,49
+c690140b8b8fd7d6.jsonl,78,The ego vehicle is moving slowly with deceleration along with the left curve.,477,526,50
+094b3c5599909255.jsonl,78,The ego vehicle is moving slowly with deceleration along with the left curve.,329,377,49
+1c443264c39ecb0b.jsonl,78,The ego vehicle is moving slowly with deceleration along with the left curve.,306,351,46
+eb51ac0d5a1d898b.jsonl,78,The ego vehicle is moving slowly with deceleration along with the left curve.,506,548,43
+282d23619c193579.jsonl,78,The ego vehicle is moving slowly with deceleration along with the left curve.,242,283,42
+a8d60cb6ad3fb880.jsonl,78,The ego vehicle is moving slowly with deceleration along with the left curve.,416,456,41
+c2100931fc018e40.jsonl,78,The ego vehicle is moving slowly with deceleration along with the left curve.,540,580,41
+706c0f475601e0b4.jsonl,78,The ego vehicle is moving slowly with deceleration along with the left curve.,454,494,41
+286aeed308807ff3.jsonl,78,The ego vehicle is moving slowly with deceleration along with the left curve.,353,392,40
+868ba7e7ac4d658c.jsonl,78,The ego vehicle is moving slowly with deceleration along with the left curve.,529,567,39
+d73e54c92b4c63bc.jsonl,79,The ego vehicle is moving slowly with deceleration along with the right curve.,505,557,53
+3af8e52dec0e44e2.jsonl,79,The ego vehicle is moving slowly with deceleration along with the right curve.,435,483,49
+d00292ab2b44c78d.jsonl,79,The ego vehicle is moving slowly with deceleration along with the right curve.,26,73,48
+7e66afc6ba8bebe0.jsonl,79,The ego vehicle is moving slowly with deceleration along with the right curve.,137,183,47
+fbefaaed9ae21503.jsonl,79,The ego vehicle is moving slowly with deceleration along with the right curve.,349,393,45
+a771b4158b109e48.jsonl,79,The ego vehicle is moving slowly with deceleration along with the right curve.,130,173,44
+59a0cc3ba0dae4ff.jsonl,79,The ego vehicle is moving slowly with deceleration along with the right curve.,531,574,44
+30f27151cb82d9ef.jsonl,79,The ego vehicle is moving slowly with deceleration along with the right curve.,233,276,44
+93b47ffd1e949d6c.jsonl,79,The ego vehicle is moving slowly with deceleration along with the right curve.,37,79,43
+41e4b2f33f17156c.jsonl,79,The ego vehicle is moving slowly with deceleration along with the right curve.,542,584,43
+7f0648578a25c4a1.jsonl,80,The ego vehicle is moving slowly with deceleration and turning left.,320,392,73
+18b87df58ee39468.jsonl,80,The ego vehicle is moving slowly with deceleration and turning left.,207,273,67
+aaa66a868b6a09a4.jsonl,80,The ego vehicle is moving slowly with deceleration and turning left.,38,98,61
+0e80761fa82b11f0.jsonl,80,The ego vehicle is moving slowly with deceleration and turning left.,540,599,60
+9ef3a618c8179e14.jsonl,80,The ego vehicle is moving slowly with deceleration and turning left.,294,353,60
+6228ec9538844298.jsonl,80,The ego vehicle is moving slowly with deceleration and turning left.,187,244,58
+4741feb62ffb9296.jsonl,80,The ego vehicle is moving slowly with deceleration and turning left.,382,438,57
+fe174e21f4220dc3.jsonl,80,The ego vehicle is moving slowly with deceleration and turning left.,31,87,57
+3681908f90fbae90.jsonl,80,The ego vehicle is moving slowly with deceleration and turning left.,375,430,56
+a3ae48959b935860.jsonl,80,The ego vehicle is moving slowly with deceleration and turning left.,431,486,56
+9db5d5c947e5bc64.jsonl,81,The ego vehicle is moving slowly with deceleration and turning right.,149,217,69
+4bbe66c11963df60.jsonl,81,The ego vehicle is moving slowly with deceleration and turning right.,67,134,68
+07f584f5223361c8.jsonl,81,The ego vehicle is moving slowly with deceleration and turning right.,285,351,67
+e472284895e278aa.jsonl,81,The ego vehicle is moving slowly with deceleration and turning right.,121,186,66
+7852db9df08c5ace.jsonl,81,The ego vehicle is moving slowly with deceleration and turning right.,506,569,64
+2f3d09df30d4c3f5.jsonl,81,The ego vehicle is moving slowly with deceleration and turning right.,393,456,64
+ddc304827b277dbc.jsonl,81,The ego vehicle is moving slowly with deceleration and turning right.,60,122,63
+50d099498f98d145.jsonl,81,The ego vehicle is moving slowly with deceleration and turning right.,340,402,63
+6265c427ea4aeb30.jsonl,81,The ego vehicle is moving slowly with deceleration and turning right.,105,166,62
+186a7f4835c21058.jsonl,81,The ego vehicle is moving slowly with deceleration and turning right.,157,216,60
+7355e76d00989995.jsonl,82,The ego vehicle is moving straight at a high speed following leading car with acceleration.,182,367,186
+efe71971e24a6659.jsonl,82,The ego vehicle is moving straight at a high speed following leading car with acceleration.,234,400,167
+d806d354c9602c21.jsonl,82,The ego vehicle is moving straight at a high speed following leading car with acceleration.,95,251,157
+c7e010a5c04a63ef.jsonl,82,The ego vehicle is moving straight at a high speed following leading car with acceleration.,391,526,136
+334c9a7db98921ab.jsonl,82,The ego vehicle is moving straight at a high speed following leading car with acceleration.,183,315,133
+b82fb90c742c3fd3.jsonl,82,The ego vehicle is moving straight at a high speed following leading car with acceleration.,141,270,130
+440b637c228bd273.jsonl,82,The ego vehicle is moving straight at a high speed following leading car with acceleration.,249,369,121
+3b71a740ab009f05.jsonl,82,The ego vehicle is moving straight at a high speed following leading car with acceleration.,461,579,119
+de0827da5e19b970.jsonl,82,The ego vehicle is moving straight at a high speed following leading car with acceleration.,282,393,112
+ee3e57b5b7157117.jsonl,82,The ego vehicle is moving straight at a high speed following leading car with acceleration.,413,522,110
+764d4c53b3fa10fe.jsonl,83,The ego vehicle is moving straight at a high speed following leading car with deceleration.,427,599,173
+32336ee4b73dfee5.jsonl,83,The ego vehicle is moving straight at a high speed following leading car with deceleration.,381,516,136
+69ede0b05a1ab964.jsonl,83,The ego vehicle is moving straight at a high speed following leading car with deceleration.,0,129,130
+ec9293ddbae1ca0f.jsonl,83,The ego vehicle is moving straight at a high speed following leading car with deceleration.,477,599,123
+12945e0022d7362c.jsonl,83,The ego vehicle is moving straight at a high speed following leading car with deceleration.,477,599,123
+ce42fe2f47d5582c.jsonl,83,The ego vehicle is moving straight at a high speed following leading car with deceleration.,272,389,118
+8c73385bdfb424d3.jsonl,83,The ego vehicle is moving straight at a high speed following leading car with deceleration.,344,459,116
+d0f5416b9ad3e88f.jsonl,83,The ego vehicle is moving straight at a high speed following leading car with deceleration.,323,435,113
+e42573e0bd8eb437.jsonl,83,The ego vehicle is moving straight at a high speed following leading car with deceleration.,223,332,110
+b05089aee9f934f8.jsonl,83,The ego vehicle is moving straight at a high speed following leading car with deceleration.,153,257,105
+b213431d5dbb6ada.jsonl,84,The ego vehicle is moving straight at a high speed with acceleration.,80,243,164
+cddeeb0865d96c30.jsonl,84,The ego vehicle is moving straight at a high speed with acceleration.,320,475,156
+63ab8f9c8a285572.jsonl,84,The ego vehicle is moving straight at a high speed with acceleration.,183,336,154
+c1fbd10f80245b7f.jsonl,84,The ego vehicle is moving straight at a high speed with acceleration.,354,505,152
+686e4ce668324ed2.jsonl,84,The ego vehicle is moving straight at a high speed with acceleration.,211,357,147
+0a7f851478603188.jsonl,84,The ego vehicle is moving straight at a high speed with acceleration.,268,411,144
+d9194fa2a391e959.jsonl,84,The ego vehicle is moving straight at a high speed with acceleration.,168,309,142
+41dc3df7d77ce7a9.jsonl,84,The ego vehicle is moving straight at a high speed with acceleration.,135,275,141
+a6ddcd98861a17dd.jsonl,84,The ego vehicle is moving straight at a high speed with acceleration.,302,441,140
+e2dc2c498ebe4c92.jsonl,84,The ego vehicle is moving straight at a high speed with acceleration.,330,468,139
+9401f0509edff3df.jsonl,85,The ego vehicle is moving straight at a high speed with deceleration.,228,358,131
+b18089253becb3a8.jsonl,85,The ego vehicle is moving straight at a high speed with deceleration.,396,503,108
+f844af51a7404f6f.jsonl,85,The ego vehicle is moving straight at a high speed with deceleration.,402,504,103
+f7950c90e32e2c75.jsonl,85,The ego vehicle is moving straight at a high speed with deceleration.,431,533,103
+166b786de7d58017.jsonl,85,The ego vehicle is moving straight at a high speed with deceleration.,110,211,102
+a414d599a154e622.jsonl,85,The ego vehicle is moving straight at a high speed with deceleration.,240,339,100
+1507d95a3d52b6d7.jsonl,85,The ego vehicle is moving straight at a high speed with deceleration.,337,434,98
+530c3ee8ca441e8d.jsonl,85,The ego vehicle is moving straight at a high speed with deceleration.,226,323,98
+054d9c5e5df7e37a.jsonl,85,The ego vehicle is moving straight at a high speed with deceleration.,104,200,97
+25175c4810321360.jsonl,85,The ego vehicle is moving straight at a high speed with deceleration.,501,596,96
+4ba3ee0acb4bdf9b.jsonl,86,The ego vehicle is moving straight at a high speed.,0,599,600
+799ecb3cd4159b94.jsonl,86,The ego vehicle is moving straight at a high speed.,0,599,600
+ce9b5955799c8201.jsonl,86,The ego vehicle is moving straight at a high speed.,0,599,600
+d8959845d198c2cc.jsonl,86,The ego vehicle is moving straight at a high speed.,0,599,600
+69abe0933d01c856.jsonl,86,The ego vehicle is moving straight at a high speed.,0,599,600
+48a302343613c748.jsonl,86,The ego vehicle is moving straight at a high speed.,0,599,600
+8afb625816ffd8c0.jsonl,86,The ego vehicle is moving straight at a high speed.,0,599,600
+7170b2de12668c29.jsonl,86,The ego vehicle is moving straight at a high speed.,0,599,600
+fae3a89f995b04ce.jsonl,86,The ego vehicle is moving straight at a high speed.,0,599,600
+522be6577d0bcf57.jsonl,86,The ego vehicle is moving straight at a high speed.,0,599,600
+15c9c706f5681219.jsonl,87,The ego vehicle is moving straight at a moderate speed following leading car with acceleration.,306,488,183
+9216688693e0cc6f.jsonl,87,The ego vehicle is moving straight at a moderate speed following leading car with acceleration.,357,532,176
+ad0a02e23608e556.jsonl,87,The ego vehicle is moving straight at a moderate speed following leading car with acceleration.,360,527,168
+6b4692f20dce821b.jsonl,87,The ego vehicle is moving straight at a moderate speed following leading car with acceleration.,200,363,164
+7ffe145c2a87585e.jsonl,87,The ego vehicle is moving straight at a moderate speed following leading car with acceleration.,205,368,164
+c64bc28d2ab4338f.jsonl,87,The ego vehicle is moving straight at a moderate speed following leading car with acceleration.,321,482,162
+fde2cacb2284698d.jsonl,87,The ego vehicle is moving straight at a moderate speed following leading car with acceleration.,100,256,157
+e536f99a8a99bbb4.jsonl,87,The ego vehicle is moving straight at a moderate speed following leading car with acceleration.,44,198,155
+a21014c5cba9dd3d.jsonl,87,The ego vehicle is moving straight at a moderate speed following leading car with acceleration.,85,237,153
+51d874eb52d46d45.jsonl,87,The ego vehicle is moving straight at a moderate speed following leading car with acceleration.,105,256,152
+b50ee7e9e4aa92d3.jsonl,88,The ego vehicle is moving straight at a moderate speed following leading car with deceleration.,119,367,249
+f4c70fe0abcc2643.jsonl,88,The ego vehicle is moving straight at a moderate speed following leading car with deceleration.,247,426,180
+df83ea732179ff93.jsonl,88,The ego vehicle is moving straight at a moderate speed following leading car with deceleration.,177,356,180
+a60163437fb7b24e.jsonl,88,The ego vehicle is moving straight at a moderate speed following leading car with deceleration.,386,564,179
+474e3a0168ddff25.jsonl,88,The ego vehicle is moving straight at a moderate speed following leading car with deceleration.,251,421,171
+3376a1f79eca9bbd.jsonl,88,The ego vehicle is moving straight at a moderate speed following leading car with deceleration.,99,267,169
+8285bd315272804f.jsonl,88,The ego vehicle is moving straight at a moderate speed following leading car with deceleration.,279,446,168
+8ffa3a7e430595f8.jsonl,88,The ego vehicle is moving straight at a moderate speed following leading car with deceleration.,425,591,167
+6f5ea5ff4e9c0c05.jsonl,88,The ego vehicle is moving straight at a moderate speed following leading car with deceleration.,330,489,160
+edc40a3893e6b198.jsonl,88,The ego vehicle is moving straight at a moderate speed following leading car with deceleration.,78,236,159
+902c8db410c25382.jsonl,89,The ego vehicle is moving straight at a moderate speed with acceleration.,87,270,184
+ad65e71db5db1708.jsonl,89,The ego vehicle is moving straight at a moderate speed with acceleration.,8,188,181
+c3ee523a894a8b27.jsonl,89,The ego vehicle is moving straight at a moderate speed with acceleration.,298,470,173
+cdd1be68a04a1ec2.jsonl,89,The ego vehicle is moving straight at a moderate speed with acceleration.,375,544,170
+d741fe011825b0c1.jsonl,89,The ego vehicle is moving straight at a moderate speed with acceleration.,174,342,169
+8db66907f149fc6b.jsonl,89,The ego vehicle is moving straight at a moderate speed with acceleration.,436,599,164
+f81c80282cf263b1.jsonl,89,The ego vehicle is moving straight at a moderate speed with acceleration.,238,401,164
+5f7ae2784fd1dc85.jsonl,89,The ego vehicle is moving straight at a moderate speed with acceleration.,450,599,150
+3302b79cc39fc693.jsonl,89,The ego vehicle is moving straight at a moderate speed with acceleration.,432,581,150
+529e08ba950fe86e.jsonl,89,The ego vehicle is moving straight at a moderate speed with acceleration.,376,524,149
+ab2e87b4163ea238.jsonl,90,The ego vehicle is moving straight at a moderate speed with deceleration.,15,161,147
+2785843f70f67e53.jsonl,90,The ego vehicle is moving straight at a moderate speed with deceleration.,383,528,146
+e3a4ed78f45c4585.jsonl,90,The ego vehicle is moving straight at a moderate speed with deceleration.,383,522,140
+bfe0557854b298f2.jsonl,90,The ego vehicle is moving straight at a moderate speed with deceleration.,385,524,140
+0ea0f7b97217e632.jsonl,90,The ego vehicle is moving straight at a moderate speed with deceleration.,0,137,138
+0764a56c6859fdaa.jsonl,90,The ego vehicle is moving straight at a moderate speed with deceleration.,159,296,138
+3f0403574de2628d.jsonl,90,The ego vehicle is moving straight at a moderate speed with deceleration.,109,245,137
+29db1208b8888c7e.jsonl,90,The ego vehicle is moving straight at a moderate speed with deceleration.,59,194,136
+fe01243ba33990c3.jsonl,90,The ego vehicle is moving straight at a moderate speed with deceleration.,143,278,136
+8c4991d1bd56a97d.jsonl,90,The ego vehicle is moving straight at a moderate speed with deceleration.,154,289,136
+1ce1c4214c992fe8.jsonl,91,The ego vehicle is moving straight at a moderate speed.,0,599,600
+50a928afa781cfe3.jsonl,91,The ego vehicle is moving straight at a moderate speed.,0,599,600
+12ee4d8576aa6b7d.jsonl,91,The ego vehicle is moving straight at a moderate speed.,0,599,600
+8477f1432953a2f9.jsonl,91,The ego vehicle is moving straight at a moderate speed.,0,599,600
+d01b492e3b22883a.jsonl,91,The ego vehicle is moving straight at a moderate speed.,0,589,590
+39eba4f8d929ebf4.jsonl,91,The ego vehicle is moving straight at a moderate speed.,0,578,579
+9af4e22ec54cea23.jsonl,91,The ego vehicle is moving straight at a moderate speed.,29,599,571
+3eae671e3ad4c76f.jsonl,91,The ego vehicle is moving straight at a moderate speed.,0,570,571
+c0df1a223c430f2b.jsonl,91,The ego vehicle is moving straight at a moderate speed.,0,560,561
+7c8bf7c45c586477.jsonl,91,The ego vehicle is moving straight at a moderate speed.,49,599,551
+fefcf7a8b388ce47.jsonl,92,The ego vehicle is moving straight at a very high speed following leading car with acceleration.,499,599,101
+9b98720b20cf113c.jsonl,92,The ego vehicle is moving straight at a very high speed following leading car with acceleration.,435,527,93
+a47bbace8f0581c6.jsonl,92,The ego vehicle is moving straight at a very high speed following leading car with acceleration.,149,238,90
+85539f41553b1dd5.jsonl,92,The ego vehicle is moving straight at a very high speed following leading car with acceleration.,217,303,87
+29213a6e04ee2030.jsonl,92,The ego vehicle is moving straight at a very high speed following leading car with acceleration.,508,587,80
+c43b1d0f465e84de.jsonl,92,The ego vehicle is moving straight at a very high speed following leading car with acceleration.,470,546,77
+b0b78587be385b31.jsonl,92,The ego vehicle is moving straight at a very high speed following leading car with acceleration.,462,535,74
+9be8f72e8e906c2a.jsonl,92,The ego vehicle is moving straight at a very high speed following leading car with acceleration.,369,439,71
+c2c921b8e2a6a50c.jsonl,92,The ego vehicle is moving straight at a very high speed following leading car with acceleration.,473,541,69
+50751f33b077fc50.jsonl,92,The ego vehicle is moving straight at a very high speed following leading car with acceleration.,416,482,67
+df07b5f54a4e4da5.jsonl,93,The ego vehicle is moving straight at a very high speed following leading car with deceleration.,0,144,145
+6e0e0bdda27393bf.jsonl,93,The ego vehicle is moving straight at a very high speed following leading car with deceleration.,509,599,91
+b8e318f630a5dff5.jsonl,93,The ego vehicle is moving straight at a very high speed following leading car with deceleration.,102,168,67
+953cc6dcf14724a7.jsonl,93,The ego vehicle is moving straight at a very high speed following leading car with deceleration.,472,530,59
+20c36e08efffd135.jsonl,93,The ego vehicle is moving straight at a very high speed following leading car with deceleration.,18,74,57
+32e16c3ce10d04bb.jsonl,93,The ego vehicle is moving straight at a very high speed following leading car with deceleration.,402,456,55
+5952f3bcc5e90979.jsonl,93,The ego vehicle is moving straight at a very high speed following leading car with deceleration.,228,281,54
+e106f84b3721ae1c.jsonl,93,The ego vehicle is moving straight at a very high speed following leading car with deceleration.,546,599,54
+7d4bf47c852657d3.jsonl,93,The ego vehicle is moving straight at a very high speed following leading car with deceleration.,226,274,49
+3381b61c8a82802b.jsonl,93,The ego vehicle is moving straight at a very high speed following leading car with deceleration.,115,160,46
+0a93cf2ea5908d2e.jsonl,94,The ego vehicle is moving straight at a very high speed with acceleration.,46,134,89
+3f77e54cad20c6c4.jsonl,94,The ego vehicle is moving straight at a very high speed with acceleration.,511,599,89
+ae4b0749e3605149.jsonl,94,The ego vehicle is moving straight at a very high speed with acceleration.,473,558,86
+29fa23c72966a1cd.jsonl,94,The ego vehicle is moving straight at a very high speed with acceleration.,516,599,84
+8013c93d27998b27.jsonl,94,The ego vehicle is moving straight at a very high speed with acceleration.,443,525,83
+662d21d83f37a5aa.jsonl,94,The ego vehicle is moving straight at a very high speed with acceleration.,363,444,82
+b32800f3cc442cf5.jsonl,94,The ego vehicle is moving straight at a very high speed with acceleration.,54,131,78
+a586dd34b0d30169.jsonl,94,The ego vehicle is moving straight at a very high speed with acceleration.,307,382,76
+1472d1b314caba61.jsonl,94,The ego vehicle is moving straight at a very high speed with acceleration.,441,515,75
+4fd15637a8a0c66d.jsonl,94,The ego vehicle is moving straight at a very high speed with acceleration.,435,505,71
+18238920cea6fc55.jsonl,95,The ego vehicle is moving straight at a very high speed with deceleration.,70,174,105
+c16df4a9b9978004.jsonl,95,The ego vehicle is moving straight at a very high speed with deceleration.,32,92,61
+3d7bdc7ab18fbe48.jsonl,95,The ego vehicle is moving straight at a very high speed with deceleration.,240,296,57
+dd2c31c210c75b5c.jsonl,95,The ego vehicle is moving straight at a very high speed with deceleration.,105,157,53
+30ff5c35ed16ad1d.jsonl,95,The ego vehicle is moving straight at a very high speed with deceleration.,540,590,51
+442af5f184aa0e7e.jsonl,95,The ego vehicle is moving straight at a very high speed with deceleration.,22,69,48
+c869b7acd1be48f9.jsonl,95,The ego vehicle is moving straight at a very high speed with deceleration.,64,108,45
+6fc2a1a5ecf67e54.jsonl,95,The ego vehicle is moving straight at a very high speed with deceleration.,28,72,45
+5f3d81cc1507e3ac.jsonl,95,The ego vehicle is moving straight at a very high speed with deceleration.,317,358,42
+942e4a48f064c6dc.jsonl,95,The ego vehicle is moving straight at a very high speed with deceleration.,269,309,41
+107e2d40b6a58a67.jsonl,96,The ego vehicle is moving straight at a very high speed.,0,599,600
+e9376f4a5aae85c8.jsonl,96,The ego vehicle is moving straight at a very high speed.,0,599,600
+20dcd7832f3a74e7.jsonl,96,The ego vehicle is moving straight at a very high speed.,0,599,600
+f156f1279790b37b.jsonl,96,The ego vehicle is moving straight at a very high speed.,0,599,600
+d5e39221eacd884a.jsonl,96,The ego vehicle is moving straight at a very high speed.,0,599,600
+4f786970e98ae778.jsonl,96,The ego vehicle is moving straight at a very high speed.,0,599,600
+7c756cbec7e0b538.jsonl,96,The ego vehicle is moving straight at a very high speed.,0,599,600
+10fd35f8a1085f20.jsonl,96,The ego vehicle is moving straight at a very high speed.,0,599,600
+126b0a313343959d.jsonl,96,The ego vehicle is moving straight at a very high speed.,0,599,600
+4e02af492e058ebf.jsonl,96,The ego vehicle is moving straight at a very high speed.,0,599,600
+8f51fa899903f430.jsonl,97,The ego vehicle is moving straight slowly following leading car with acceleration.,223,294,72
+21b44a209e91a4b5.jsonl,97,The ego vehicle is moving straight slowly following leading car with acceleration.,0,63,64
+047ae89401ad5317.jsonl,97,The ego vehicle is moving straight slowly following leading car with acceleration.,365,425,61
+396bb86bdc340e75.jsonl,97,The ego vehicle is moving straight slowly following leading car with acceleration.,161,219,59
+629ad0f1c0cee917.jsonl,97,The ego vehicle is moving straight slowly following leading car with acceleration.,88,145,58
+de72912d8bbba7fb.jsonl,97,The ego vehicle is moving straight slowly following leading car with acceleration.,383,440,58
+d2f7fd6bba2677bb.jsonl,97,The ego vehicle is moving straight slowly following leading car with acceleration.,295,352,58
+c5b7684de3020fd3.jsonl,97,The ego vehicle is moving straight slowly following leading car with acceleration.,197,252,56
+7d0e76786e8159eb.jsonl,97,The ego vehicle is moving straight slowly following leading car with acceleration.,122,177,56
+493e43eff279e2c6.jsonl,97,The ego vehicle is moving straight slowly following leading car with acceleration.,276,331,56
+80122da8f485f633.jsonl,98,The ego vehicle is moving straight slowly following leading car with deceleration.,106,178,73
+a573971fbcde530e.jsonl,98,The ego vehicle is moving straight slowly following leading car with deceleration.,63,126,64
+f2621edaa1aff8aa.jsonl,98,The ego vehicle is moving straight slowly following leading car with deceleration.,201,264,64
+449312e7cb6ac710.jsonl,98,The ego vehicle is moving straight slowly following leading car with deceleration.,360,419,60
+3b6738a8153c75b4.jsonl,98,The ego vehicle is moving straight slowly following leading car with deceleration.,304,361,58
+979828fe128a20a4.jsonl,98,The ego vehicle is moving straight slowly following leading car with deceleration.,543,599,57
+f0e05ee391087178.jsonl,98,The ego vehicle is moving straight slowly following leading car with deceleration.,17,72,56
+0223d67f234dc44b.jsonl,98,The ego vehicle is moving straight slowly following leading car with deceleration.,328,382,55
+d36427de3b2c6252.jsonl,98,The ego vehicle is moving straight slowly following leading car with deceleration.,519,573,55
+5aade0d029114a66.jsonl,98,The ego vehicle is moving straight slowly following leading car with deceleration.,536,589,54
+13614f2c793b1322.jsonl,99,The ego vehicle is moving straight slowly with acceleration.,64,125,62
+1392b762f921c1c9.jsonl,99,The ego vehicle is moving straight slowly with acceleration.,521,580,60
+107473189620ac0f.jsonl,99,The ego vehicle is moving straight slowly with acceleration.,163,219,57
+415aa57398f6de98.jsonl,99,The ego vehicle is moving straight slowly with acceleration.,470,523,54
+697281c1bcae6b60.jsonl,99,The ego vehicle is moving straight slowly with acceleration.,291,344,54
+ded25e61f747f365.jsonl,99,The ego vehicle is moving straight slowly with acceleration.,123,175,53
+6e3cc1b4ff755061.jsonl,99,The ego vehicle is moving straight slowly with acceleration.,195,247,53
+8a95dab8e7b453a0.jsonl,99,The ego vehicle is moving straight slowly with acceleration.,68,119,52
+6bd68f9938cc3233.jsonl,99,The ego vehicle is moving straight slowly with acceleration.,495,544,50
+f4d32f9d912b5b54.jsonl,99,The ego vehicle is moving straight slowly with acceleration.,87,136,50
+1712c6858f6ed351.jsonl,100,The ego vehicle is moving straight slowly with deceleration.,58,128,71
+8f9b225da3186fc2.jsonl,100,The ego vehicle is moving straight slowly with deceleration.,314,374,61
+9c867e5421e2ea70.jsonl,100,The ego vehicle is moving straight slowly with deceleration.,240,300,61
+d707b730558791ad.jsonl,100,The ego vehicle is moving straight slowly with deceleration.,183,240,58
+6e5f2bf5c34aaeda.jsonl,100,The ego vehicle is moving straight slowly with deceleration.,543,599,57
+38ce8e5b92a9d084.jsonl,100,The ego vehicle is moving straight slowly with deceleration.,422,476,55
+56aea1086d10b90f.jsonl,100,The ego vehicle is moving straight slowly with deceleration.,118,172,55
+15ba661488406033.jsonl,100,The ego vehicle is moving straight slowly with deceleration.,390,442,53
+c51e378f74ff5cce.jsonl,100,The ego vehicle is moving straight slowly with deceleration.,224,275,52
+961188f1a9c3afaa.jsonl,100,The ego vehicle is moving straight slowly with deceleration.,279,330,52
+6db3f4d60a07b182.jsonl,101,The ego vehicle is moving straight slowly.,31,599,569
+f0a969bb40bc2a80.jsonl,101,The ego vehicle is moving straight slowly.,32,580,549
+88b1b5d8497d80de.jsonl,101,The ego vehicle is moving straight slowly.,71,518,448
+a636351c5f2f06bf.jsonl,101,The ego vehicle is moving straight slowly.,171,599,429
+53dd212e35f03d61.jsonl,101,The ego vehicle is moving straight slowly.,174,599,426
+1712c6858f6ed351.jsonl,101,The ego vehicle is moving straight slowly.,176,599,424
+f683a0fc821ec62b.jsonl,101,The ego vehicle is moving straight slowly.,180,599,420
+257b896133a3db0c.jsonl,101,The ego vehicle is moving straight slowly.,115,529,415
+ef7e7d23aa878001.jsonl,101,The ego vehicle is moving straight slowly.,0,379,380
+e8fa336eaa465c8b.jsonl,101,The ego vehicle is moving straight slowly.,148,508,361
+300a66243d6bcad1.jsonl,102,The ego vehicle is stopping because the traffic light is red.,120,599,480
+92109b1b6bac7741.jsonl,102,The ego vehicle is stopping because the traffic light is red.,123,599,477
+3ff73c7c0f3014b9.jsonl,102,The ego vehicle is stopping because the traffic light is red.,44,514,471
+9984a376c5fca084.jsonl,102,The ego vehicle is stopping because the traffic light is red.,134,599,466
+83b5c5c4569b4c97.jsonl,102,The ego vehicle is stopping because the traffic light is red.,79,540,462
+4bd570f54b300700.jsonl,102,The ego vehicle is stopping because the traffic light is red.,139,599,461
+f3ba9aa37e728773.jsonl,102,The ego vehicle is stopping because the traffic light is red.,0,451,452
+b463a6f7ce1790c4.jsonl,102,The ego vehicle is stopping because the traffic light is red.,173,599,427
+c082ce9d46c73a64.jsonl,102,The ego vehicle is stopping because the traffic light is red.,0,419,420
+98c7b7fb2a2c5589.jsonl,102,The ego vehicle is stopping because the traffic light is red.,181,599,419
+3da8bebe8a59c047.jsonl,103,The ego vehicle is stopping.,0,599,600
+850de69bd506d493.jsonl,103,The ego vehicle is stopping.,33,599,567
+473bd1ecb2b9ae57.jsonl,103,The ego vehicle is stopping.,48,599,552
+756417198dfce082.jsonl,103,The ego vehicle is stopping.,79,599,521
+fe60b72f99bfbcbf.jsonl,103,The ego vehicle is stopping.,0,505,506
+b13da9a14dd0e126.jsonl,103,The ego vehicle is stopping.,87,584,498
+6fb51e89002274d0.jsonl,103,The ego vehicle is stopping.,104,599,496
+e75ac1175d72e76a.jsonl,103,The ego vehicle is stopping.,107,599,493
+ccaeefd6f0390e8c.jsonl,103,The ego vehicle is stopping.,112,599,488
+289275c98853fa27.jsonl,103,The ego vehicle is stopping.,0,483,484
+0ff8fc470df4fc39.jsonl,104,The ego vehicle is waiting to turn left because the traffic light is red.,157,599,443
+3b04ed8a6062faea.jsonl,104,The ego vehicle is waiting to turn left because the traffic light is red.,0,431,432
+7a8be496dc4a85c7.jsonl,104,The ego vehicle is waiting to turn left because the traffic light is red.,0,414,415
+8405c50daba7f258.jsonl,104,The ego vehicle is waiting to turn left because the traffic light is red.,186,599,414
+08c11d26ded94c03.jsonl,104,The ego vehicle is waiting to turn left because the traffic light is red.,190,599,410
+7ce6db845a806519.jsonl,104,The ego vehicle is waiting to turn left because the traffic light is red.,0,404,405
+8d6f11e4fc4e64db.jsonl,104,The ego vehicle is waiting to turn left because the traffic light is red.,83,479,397
+0d9160449e0248b5.jsonl,104,The ego vehicle is waiting to turn left because the traffic light is red.,0,386,387
+d55e864f9504c141.jsonl,104,The ego vehicle is waiting to turn left because the traffic light is red.,213,599,387
+84a3461b1a7e5042.jsonl,104,The ego vehicle is waiting to turn left because the traffic light is red.,0,376,377
+b3761143ce645e7e.jsonl,105,The ego vehicle is waiting to turn left.,78,546,469
+cccae2e8f9cf3767.jsonl,105,The ego vehicle is waiting to turn left.,143,599,457
+019d19f9da117838.jsonl,105,The ego vehicle is waiting to turn left.,155,599,445
+a7329bfe1b4cc09d.jsonl,105,The ego vehicle is waiting to turn left.,0,435,436
+4b9487f52e5d49ee.jsonl,105,The ego vehicle is waiting to turn left.,87,519,433
+8465e7beb8692e18.jsonl,105,The ego vehicle is waiting to turn left.,0,427,428
+8aa411592e3053bb.jsonl,105,The ego vehicle is waiting to turn left.,174,599,426
+c47216273f52b200.jsonl,105,The ego vehicle is waiting to turn left.,119,544,426
+b46c92babd77901c.jsonl,105,The ego vehicle is waiting to turn left.,0,414,415
+22a4fcaede1c50af.jsonl,105,The ego vehicle is waiting to turn left.,202,599,398
+5f234a08536659d1.jsonl,106,The ego vehicle is waiting to turn right because the traffic light is red.,103,599,497
+70d9d8c494a16c48.jsonl,106,The ego vehicle is waiting to turn right because the traffic light is red.,140,599,460
+59f931b6b0942177.jsonl,106,The ego vehicle is waiting to turn right because the traffic light is red.,132,590,459
+dc4b31a0be52bece.jsonl,106,The ego vehicle is waiting to turn right because the traffic light is red.,145,599,455
+dbb09361949fac2f.jsonl,106,The ego vehicle is waiting to turn right because the traffic light is red.,0,432,433
+f67fc6e8c19ddd4b.jsonl,106,The ego vehicle is waiting to turn right because the traffic light is red.,174,599,426
+9a1c9ba9c1d22c69.jsonl,106,The ego vehicle is waiting to turn right because the traffic light is red.,177,599,423
+12971bd1de99a9f1.jsonl,106,The ego vehicle is waiting to turn right because the traffic light is red.,190,599,410
+1e9ccbcad58f7c19.jsonl,106,The ego vehicle is waiting to turn right because the traffic light is red.,198,599,402
+f187a256bb10977c.jsonl,106,The ego vehicle is waiting to turn right because the traffic light is red.,0,395,396
+a5f9735c2779cd89.jsonl,107,The ego vehicle is waiting to turn right.,11,591,581
+b28c8f7b99e6a85b.jsonl,107,The ego vehicle is waiting to turn right.,59,586,528
+0adf1fed2327ff7b.jsonl,107,The ego vehicle is waiting to turn right.,119,599,481
+7480d1ee9971f790.jsonl,107,The ego vehicle is waiting to turn right.,128,599,472
+7b2f1e670b9015fd.jsonl,107,The ego vehicle is waiting to turn right.,128,599,472
+d1a30e40449e1b92.jsonl,107,The ego vehicle is waiting to turn right.,144,599,456
+ddfad6f172b75af0.jsonl,107,The ego vehicle is waiting to turn right.,155,599,445
+642ff2c388103201.jsonl,107,The ego vehicle is waiting to turn right.,168,599,432
+242f18972cb68159.jsonl,107,The ego vehicle is waiting to turn right.,0,428,429
+9ea95cd7e628deda.jsonl,107,The ego vehicle is waiting to turn right.,15,438,424

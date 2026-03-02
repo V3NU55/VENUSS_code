@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Environment
+.env
+*.env
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results and data (users generate their own)
+evaluation/results/**/*.csv
+evaluation/results/**/*.json
+human_evaluation/results/**/*.csv
+human_evaluation/results/**/*.json
+
+# Temporary files
+*.tmp
+*.bak
+
+# Binaries
+*.deb

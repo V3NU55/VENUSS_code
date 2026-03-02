@@ -1,0 +1,201 @@
+{% extends "base.html" %}
+
+{% block title %}VENUSS Human Evaluation - Completed{% endblock %}
+
+{% block content %}
+<style>
+    .completion-container {
+        text-align: center;
+        max-width: 600px;
+        margin: 40px auto;
+        background: white;
+        border-radius: 15px;
+        padding: 40px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .success-icon {
+        font-size: 4em;
+        color: #4CAF50;
+        margin-bottom: 20px;
+    }
+
+    .completion-title {
+        font-size: 2em;
+        color: #333;
+        margin-bottom: 20px;
+        font-weight: 300;
+    }
+
+    .completion-message {
+        font-size: 1.1em;
+        color: #666;
+        line-height: 1.6;
+        margin: 20px 0;
+    }
+
+    .completion-stats {
+        background: #f8f9fa;
+        border-radius: 10px;
+        padding: 25px;
+        margin: 30px 0;
+        text-align: left;
+    }
+
+    .completion-stats h3 {
+        margin-top: 0;
+        color: #333;
+        text-align: center;
+    }
+
+    .stat-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    .stat-item:last-child {
+        border-bottom: none;
+    }
+
+    .stat-label {
+        font-weight: 500;
+        color: #555;
+    }
+
+    .stat-value {
+        font-weight: bold;
+        color: #333;
+    }
+
+    .dataset-badge {
+        display: inline-block;
+        padding: 8px 16px;
+        border-radius: 20px;
+        font-weight: bold;
+        margin: 10px 0;
+    }
+
+    .next-steps {
+        background: #e3f2fd;
+        border-radius: 10px;
+        padding: 20px;
+        margin: 30px 0;
+        text-align: left;
+    }
+
+    .next-steps h4 {
+        margin-top: 0;
+        color: #1976D2;
+    }
+
+    .next-steps ul {
+        margin-bottom: 0;
+        color: #333;
+    }
+
+    .action-buttons {
+        margin: 30px 0;
+    }
+
+    .action-buttons .btn {
+        margin: 0 10px;
+    }
+
+    .thank-you {
+        font-style: italic;
+        color: #666;
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 1px solid #eee;
+    }
+</style>
+
+<div class="completion-container">
+    <div class="success-icon">✅</div>
+
+    <h2 class="completion-title">Evaluation Completed!</h2>
+
+    <div class="completion-message">
+        Thank you for completing the human evaluation for the
+        <span class="dataset-badge {% if dataset == 'covla' %}dataset-covla{% else %}dataset-hsd{% endif %}">
+            {% if dataset == 'covla' %}
+                CoVLA - Behavioral Dynamics
+            {% elif dataset == 'hsd' %}
+                Honda Scenes - Environmental Classification
+            {% endif %}
+        </span>
+        dataset.
+    </div>
+
+    <div class="completion-stats">
+        <h3>Your Contribution</h3>
+        <div class="stat-item">
+            <span class="stat-label">Evaluator ID:</span>
+            <span class="stat-value">{{ evaluator_id }}</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-label">Dataset:</span>
+            <span class="stat-value">
+                {% if dataset == 'covla' %}
+                    CoVLA (Behavioral Dynamics)
+                {% elif dataset == 'hsd' %}
+                    Honda Scenes (Environmental Classification)
+                {% endif %}
+            </span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-label">Question Categories:</span>
+            <span class="stat-value">7 per scenario</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-label">Resolution Levels:</span>
+            <span class="stat-value">Progressive evaluation</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-label">Evaluation Type:</span>
+            <span class="stat-value">
+                {% if dataset == 'covla' %}
+                    Vehicle behavior and dynamics
+                {% elif dataset == 'hsd' %}
+                    Environmental context classification
+                {% endif %}
+            </span>
+        </div>
+    </div>
+
+    <div class="completion-message">
+        Your responses have been successfully recorded and will contribute to establishing
+        human performance baselines for comparison with Vision-Language Models in the
+        VENUSS framework.
+    </div>
+
+    <div class="next-steps">
+        <h4>What happens next:</h4>
+        <ul>
+            <li>Your evaluation data will be analyzed alongside other human participants</li>
+            <li>Results will establish human performance baselines for VLM comparison</li>
+            <li>Data contributes to understanding VLM capabilities vs human performance</li>
+            <li>Findings support research on autonomous driving AI systems</li>
+        </ul>
+    </div>
+
+    <div class="action-buttons">
+        <a href="{{ url_for('index') }}" class="btn">
+            {% if dataset == 'covla' %}
+                Evaluate Honda Scenes Dataset
+            {% else %}
+                Evaluate CoVLA Dataset
+            {% endif %}
+        </a>
+        <a href="{{ url_for('stats') }}" class="btn btn-secondary">View Statistics</a>
+    </div>
+
+    <div class="thank-you">
+        Your participation in the VENUSS human evaluation is greatly appreciated
+        and contributes valuable data to autonomous driving research.
+    </div>
+</div>
+{% endblock %}

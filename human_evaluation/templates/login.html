@@ -1,0 +1,205 @@
+{% extends "base.html" %}
+
+{% block title %}VENUSS Human Evaluation - Login{% endblock %}
+
+{% block content %}
+<style>
+    .login-container {
+        max-width: 500px;
+        margin: 40px auto;
+        background: white;
+        border-radius: 15px;
+        padding: 40px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        text-align: center;
+    }
+
+    .dataset-info {
+        background: #f8f9fa;
+        border-radius: 10px;
+        padding: 20px;
+        margin: 20px 0;
+        text-align: left;
+    }
+
+    .dataset-info h3 {
+        margin-top: 0;
+        color: #333;
+    }
+
+    .form-group {
+        margin: 25px 0;
+        text-align: left;
+    }
+
+    .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 500;
+        color: #333;
+    }
+
+    .form-group input {
+        width: 100%;
+        padding: 12px 15px;
+        border: 2px solid #ddd;
+        border-radius: 8px;
+        font-size: 16px;
+        transition: border-color 0.3s ease;
+        box-sizing: border-box;
+    }
+
+    .form-group input:focus {
+        outline: none;
+        border-color: #667eea;
+        box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+
+    .instructions {
+        background: #e3f2fd;
+        border-left: 4px solid #2196F3;
+        padding: 15px;
+        margin: 20px 0;
+        border-radius: 5px;
+        text-align: left;
+    }
+
+    .instructions h4 {
+        margin-top: 0;
+        color: #1976D2;
+    }
+
+    .instructions ul {
+        margin-bottom: 0;
+        color: #333;
+    }
+
+    .back-link {
+        margin-top: 20px;
+    }
+
+    .back-link a {
+        color: #667eea;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+    .back-link a:hover {
+        text-decoration: underline;
+    }
+
+    .mode-option:hover {
+        border-color: #667eea !important;
+        background-color: #f8f9ff;
+    }
+
+    .mode-option input[type="radio"]:checked + div {
+        color: #667eea;
+    }
+
+    .mode-option:has(input[type="radio"]:checked) {
+        border-color: #667eea !important;
+        background-color: #f0f3ff;
+        box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+</style>
+
+<div class="login-container">
+    <div class="instructions">
+        <h4>Evaluation Instructions:</h4>
+        <ul>
+            <li>You will be shown sequential driving scenes (as GIFs or grid collages)</li>
+            <li>Answer all questions based on what you observe</li>
+            <li>Select "None of the above / Do not apply" if unclear</li>
+            <li>100 scenarios per dataset</li>
+            <li>Sessions are automatically saved and can be resumed</li>
+        </ul>
+    </div>
+
+    <form method="POST" action="{{ url_for('start_evaluation') }}">
+        <input type="hidden" name="dataset" value="{{ dataset }}">
+
+        <div class="form-group">
+            <label for="evaluator_id">Evaluator ID:</label>
+            <input type="text"
+                   id="evaluator_id"
+                   name="evaluator_id"
+                   placeholder="Enter your unique evaluator ID"
+                   required
+                   maxlength="50"
+                   pattern="[a-zA-Z0-9_-]+"
+                   title="Only letters, numbers, underscores, and hyphens allowed">
+        </div>
+
+        <div class="form-group">
+            <label style="margin-bottom: 12px;">Presentation Mode:</label>
+            <div style="display: flex; flex-direction: column; gap: 12px;">
+                <label style="display: flex; align-items: center; padding: 12px; border: 2px solid #ddd; border-radius: 8px; cursor: pointer; transition: all 0.3s ease;" class="mode-option">
+                    <input type="radio" name="presentation_mode" value="video" checked style="margin-right: 12px; cursor: pointer;">
+                    <div style="text-align: left;">
+                        <strong>Full Videos</strong>
+                        <div style="font-size: 13px; color: #666; margin-top: 4px;">
+                            Complete video segments: highest quality with full temporal information
+                        </div>
+                    </div>
+                </label>
+                <label style="display: flex; align-items: center; padding: 12px; border: 2px solid #ddd; border-radius: 8px; cursor: pointer; transition: all 0.3s ease;" class="mode-option">
+                    <input type="radio" name="presentation_mode" value="gif" style="margin-right: 12px; cursor: pointer;">
+                    <div style="text-align: left;">
+                        <strong>Animated GIFs</strong>
+                        <div style="font-size: 13px; color: #666; margin-top: 4px;">
+                            Fixed configuration: smooth animated sequences with temporal flow
+                        </div>
+                    </div>
+                </label>
+                <label style="display: flex; align-items: center; padding: 12px; border: 2px solid #ddd; border-radius: 8px; cursor: pointer; transition: all 0.3s ease;" class="mode-option">
+                    <input type="radio" name="presentation_mode" value="collage" style="margin-right: 12px; cursor: pointer;">
+                    <div style="text-align: left;">
+                        <strong>Grid Collages</strong>
+                        <div style="font-size: 13px; color: #666; margin-top: 4px;">
+                            Progressive resolution: view scenarios from low to high detail
+                        </div>
+                    </div>
+                </label>
+            </div>
+        </div>
+
+        <button type="submit" class="btn">Start Evaluation</button>
+    </form>
+
+    <div class="back-link">
+        <a href="{{ url_for('index') }}">← Back to Dataset Selection</a>
+    </div>
+</div>
+
+<script>
+// Load saved evaluator ID from localStorage
+const savedEvaluatorId = localStorage.getItem('evaluator_id');
+if (savedEvaluatorId) {
+    document.getElementById('evaluator_id').value = savedEvaluatorId;
+}
+
+// Auto-focus on the evaluator ID input
+document.getElementById('evaluator_id').focus();
+
+// Form validation and save evaluator ID
+document.querySelector('form').addEventListener('submit', function(e) {
+    const evaluatorId = document.getElementById('evaluator_id').value.trim();
+
+    if (!evaluatorId) {
+        e.preventDefault();
+        alert('Please enter your evaluator ID');
+        return;
+    }
+
+    if (!/^[a-zA-Z0-9_-]+$/.test(evaluatorId)) {
+        e.preventDefault();
+        alert('Evaluator ID can only contain letters, numbers, underscores, and hyphens');
+        return;
+    }
+
+    // Save evaluator ID to localStorage for next time
+    localStorage.setItem('evaluator_id', evaluatorId);
+});
+</script>
+{% endblock %}

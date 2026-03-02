@@ -1,0 +1,1394 @@
+{% extends "base.html" %}
+
+{% block title %}Human Evaluation{% endblock %}
+
+{% block content %}
+<style>
+/* Hide the header on evaluate page */
+.header {
+    display: none !important;
+}
+
+/* Check mode styles */
+.check-mode-banner {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+    color: white;
+    padding: 15px 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(238, 90, 36, 0.4);
+}
+
+.check-mode-banner .review-info {
+    font-size: 14px;
+    font-weight: normal;
+    margin-top: 5px;
+    opacity: 0.9;
+}
+
+.answer-legend {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.legend-color {
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+    border: 2px solid rgba(255,255,255,0.5);
+}
+
+.legend-user { background: #3498db; }
+.legend-correct { background: #27ae60; }
+.legend-wrong { background: #e74c3c; }
+
+/* Previous answer highlighting */
+.option-label.user-answer {
+    border: 3px solid #3498db !important;
+    background: #ebf5fb !important;
+}
+
+.option-label.correct-answer {
+    border: 3px solid #27ae60 !important;
+    background: #eafaf1 !important;
+}
+
+.option-label.user-answer.correct-answer {
+    border: 3px solid #27ae60 !important;
+    background: linear-gradient(135deg, #eafaf1 0%, #d5f4e6 100%) !important;
+}
+
+.option-label.user-answer.wrong-answer {
+    border: 3px solid #e74c3c !important;
+    background: linear-gradient(135deg, #fdedec 0%, #f5b7b1 100%) !important;
+}
+
+.answer-indicator {
+    font-size: 11px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin-left: 8px;
+}
+
+.indicator-user {
+    background: #3498db;
+    color: white;
+}
+
+.indicator-correct {
+    background: #27ae60;
+    color: white;
+}
+
+.indicator-wrong {
+    background: #e74c3c;
+    color: white;
+}
+/* Force full width by overriding any parent container constraints */
+body, html {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    overflow-x: auto !important;
+}
+
+.container, .main-container, .content-wrapper {
+    max-width: none !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.evaluation-container {
+    max-width: none !important;
+    width: 100vw !important;
+    margin: 0 !important;
+    padding: 15px !important;
+    box-sizing: border-box;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw !important;
+    margin-right: -50vw !important;
+}
+
+.image-container {
+    text-align: center;
+    margin-bottom: 20px;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.evaluation-image {
+    max-width: 100%;
+    max-height: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+/* Collage mode needs larger display */
+.evaluation-image.collage-mode {
+    max-width: 95%;
+    max-height: 400px;
+    width: auto;
+    height: auto;
+}
+
+.questions-grid {
+    display: grid;
+    {% set num_questions = questions|length %}
+    {% if num_questions <= 7 %}
+    grid-template-columns: repeat({{ num_questions }}, 1fr);  /* Single row for {{ num_questions }} questions */
+    {% elif num_questions <= 16 %}
+    grid-template-columns: repeat(8, 1fr);  /* 2x8 grid for up to 16 questions */
+    {% else %}
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));  /* Dynamic grid for many questions */
+    {% endif %}
+    gap: 15px;
+    margin: 20px 0;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.02);
+    border-radius: 15px;
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #e0e0e0;
+}
+
+.question-column {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 18px;
+    min-height: 280px;
+    border: 2px solid #e0e0e0;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.question-column:hover {
+    border-color: #ccc;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.question-column h4 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #000;
+    line-height: 1.4;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 15px;
+}
+
+.question-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.option-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    cursor: pointer;
+    padding: 12px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+    font-size: 14px;
+    border: 1px solid #e9ecef;
+}
+
+.option-label:hover {
+    background: #e3f2fd;
+    transform: translateX(3px);
+    border-color: #2196f3;
+    box-shadow: 0 2px 6px rgba(33, 150, 243, 0.2);
+}
+
+.option-label input[type="radio"] {
+    display: none; /* Hide radio button dots for cleaner UI */
+}
+
+.option-label input[type="radio"]:checked + .option-text {
+    font-weight: bold;
+    color: #1976d2;
+}
+
+.option-text {
+    color: #000;
+    line-height: 1.3;
+    flex: 1;
+    font-weight: 500;
+}
+
+.submit-container {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, #2196f3 0%, #1976d2 100%);
+    color: white;
+    border: none;
+    padding: 18px 50px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(33, 150, 243, 0.4);
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(33, 150, 243, 0.6);
+}
+
+.submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Navigation button styles */
+.nav-btn {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    border: 2px solid;
+    margin-right: 15px;
+}
+
+.nav-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.nav-btn:active {
+    transform: translateY(0);
+}
+
+/* White button variant (for GIF mode with dark background) */
+.nav-btn-white {
+    color: white;
+    border-color: rgba(255, 255, 255, 0.5);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.nav-btn-white:hover {
+    border-color: white;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Light button variant (for collage mode) */
+.nav-btn-light {
+    color: #2196F3;
+    border-color: #2196F3;
+    background: white;
+}
+
+.nav-btn-light:hover {
+    background: #e3f2fd;
+}
+
+/* Danger button variant (for logout/switch evaluator) */
+.nav-btn-danger {
+    color: #f44336;
+    border-color: #f44336;
+    background: white;
+}
+
+.nav-btn-danger:hover {
+    background: #ffebee;
+}
+
+/* Pink danger button (for GIF mode logout) */
+.nav-btn-pink {
+    color: #ffcccb;
+    border-color: rgba(255, 204, 203, 0.5);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.nav-btn-pink:hover {
+    border-color: #ffcccb;
+    background: rgba(255, 204, 203, 0.2);
+}
+
+.keyboard-shortcuts {
+    text-align: center;
+    margin-top: 20px;
+    color: #000;
+    font-size: 16px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.resolution-control {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    border: 2px solid #5568d3;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.resolution-control label {
+    color: white;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.resolution-control select {
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background: white;
+    font-size: 14px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.resolution-control select:focus {
+    outline: none;
+    border-color: #2196f3;
+    box-shadow: 0 0 5px rgba(33, 150, 243, 0.3);
+}
+
+.resolution-info {
+    color: #666;
+    font-size: 14px;
+    font-style: italic;
+}
+
+.combination-info {
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* GIF Mode Indicator */
+.gif-mode-indicator {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    border: 2px solid #5568d3;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.mode-badge {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 18px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+/* Responsive design for ultra-wide monitors */
+@media (min-width: 1920px) {
+    .questions-grid {
+        gap: 20px;
+        padding: 25px;
+    }
+    .question-column {
+        padding: 22px;
+    }
+    .question-column h4 {
+        font-size: 17px;
+    }
+    .option-text {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 1600px) {
+    .question-column h4 {
+        font-size: 15px;
+        min-height: 55px;
+    }
+    .option-text {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 1400px) {
+    .questions-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 12px;
+    }
+    {% if dataset == 'covla' %}
+    /* CoVLA: Special layout for 7th question */
+    .question-column:nth-child(5) {
+        grid-column: 1 / 2;
+    }
+    .question-column:nth-child(6) {
+        grid-column: 2 / 3;
+    }
+    .question-column:nth-child(7) {
+        grid-column: 3 / 5;
+    }
+    {% endif %}
+}
+
+@media (max-width: 1000px) {
+    .questions-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .question-column {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 600px) {
+    .questions-grid {
+        grid-template-columns: 1fr;
+    }
+    .evaluation-container {
+        padding: 10px !important;
+    }
+}
+
+/* Responsive adjustments for combination info */
+@media (max-width: 1200px) {
+    .resolution-control div {
+        flex-direction: column !important;
+        text-align: center !important;
+        gap: 10px;
+    }
+
+    .combination-info {
+        margin-top: 10px;
+    }
+}
+</style>
+
+<div class="evaluation-container">
+    {% if check_mode %}
+    <!-- Check Mode Banner -->
+    <div class="check-mode-banner">
+        ✏️ CORRECTION MODE - Editing answers from: {{ original_evaluator }}
+        <div class="review-info">
+            {% if previous_answers %}
+            Click to change answers. Changes are saved when you click "Save & Next".
+            {% else %}
+            No previous answers found for this scenario.
+            {% endif %}
+            {% if not ground_truth or not ground_truth.answer_key %}
+            <br><strong style="color: #ffeb3b;">⚠️ No ground truth available for this scenario.</strong>
+            {% endif %}
+        </div>
+        <div class="answer-legend">
+            <div class="legend-item"><div class="legend-color legend-user"></div> User Answer</div>
+            <div class="legend-item"><div class="legend-color legend-correct"></div> {{ dataset.upper() }} Ground Truth</div>
+        </div>
+    </div>
+    {% endif %}
+
+    {% if presentation_mode == 'video' %}
+    <!-- Video Mode Indicator -->
+    <div class="gif-mode-indicator" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <div style="font-size: 13px; line-height: 1.8;">
+                <div>
+                    <strong>Dataset:</strong> {{ dataset.upper() }}
+                    <span style="margin-left: 20px;"><strong>Evaluator:</strong> {{ evaluator_id }}</span>
+                    <span style="margin-left: 20px;"><strong>Progress:</strong> {{ current_image }}/{{ total_images }}</span>
+                </div>
+                <div style="margin-top: 5px;">
+                    <strong>Video:</strong> {{ eval_item.video_name }}.mp4
+                    <span style="margin-left: 20px;"><strong>Frames:</strong> {{ eval_item.start_frame }} - {{ eval_item.end_frame }}</span>
+                    {% set fps = eval_item.fps|default(25.0) %}
+                    {% set start_time = (eval_item.start_frame / fps)|round(2) %}
+                    {% set end_time = (eval_item.end_frame / fps)|round(2) %}
+                    {% set duration = ((eval_item.end_frame - eval_item.start_frame) / fps)|round(1) %}
+                    <span style="margin-left: 20px;"><strong>Time:</strong> {{ start_time }}s - {{ end_time }}s ({{ duration }}s @ {{ fps|round(1) }} fps)</span>
+                </div>
+            </div>
+            <div>
+                <a href="{{ url_for('login', dataset=dataset) }}" class="nav-btn nav-btn-white">Switch Mode</a>
+                <a href="{{ url_for('logout') }}" class="nav-btn nav-btn-pink"
+                   onclick="return confirm('Are you sure you want to logout? This will allow another evaluator to login.')">Switch Evaluator</a>
+                <a href="{{ url_for('index') }}" class="nav-btn nav-btn-white">Main Page</a>
+            </div>
+        </div>
+    </div>
+    {% elif presentation_mode == 'gif' %}
+    <!-- GIF Mode Indicator -->
+    <div class="gif-mode-indicator">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <div style="font-size: 14px;">
+                <strong>Dataset:</strong> {{ dataset.upper() }}
+                <span style="margin-left: 20px;"><strong>Evaluator:</strong> {{ evaluator_id }}</span>
+                <span style="margin-left: 20px;"><strong>Progress:</strong> {{ current_image }}/{{ total_images }}</span>
+                {% if dataset == 'hsd' %}
+                <span style="margin-left: 20px;"><strong>Clip Duration:</strong> {{ "%.1f"|format((eval_item.end_frame - eval_item.start_frame) / 25.0) }}s</span>
+                <span style="margin-left: 20px;"><strong>Frame Sampling:</strong> {{ eval_item.interval }}</span>
+                {% else %}
+                <span style="margin-left: 20px;"><strong>Grid Pattern:</strong> {{ eval_item.grid_config[0] }}x{{ eval_item.grid_config[1] }}</span>
+                <span style="margin-left: 20px;"><strong>Interval:</strong> {{ eval_item.interval }}</span>
+                <span style="margin-left: 20px;"><strong>Frames:</strong> {{ eval_item.grid_config[0] * eval_item.grid_config[1] }}</span>
+                {% endif %}
+            </div>
+            <div>
+                <a href="{{ url_for('login', dataset=dataset) }}" class="nav-btn nav-btn-white">Switch Mode</a>
+                <a href="{{ url_for('logout') }}" class="nav-btn nav-btn-pink"
+                   onclick="return confirm('Are you sure you want to logout? This will allow another evaluator to login.')">Switch Evaluator</a>
+                <a href="{{ url_for('index') }}" class="nav-btn nav-btn-white">Main Page</a>
+            </div>
+        </div>
+    </div>
+    {% else %}
+    <!-- Collage Mode Resolution Control -->
+    <div class="resolution-control">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+            <div>
+                <label><strong>Current Dataset:</strong></label>
+                <span class="current-resolution-display" style="background: #2196F3; color: white; padding: 8px 16px; border-radius: 4px; font-weight: bold; margin-left: 10px;">
+                    {{ dataset.upper() }} Dataset
+                </span>
+            </div>
+            <div class="combination-info" style="text-align: right;">
+                <strong>Grid Pattern:</strong> {{ eval_item.grid_config[0] }}x{{ eval_item.grid_config[1] }}
+                <span style="margin: 0 10px;">|</span>
+                <strong>Interval:</strong> {{ eval_item.interval }}
+                <span style="margin: 0 10px;">|</span>
+                <strong>Resolution:</strong> {{ eval_item.resolution }}
+            </div>
+        </div>
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px; padding-top: 15px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
+            <div style="color: white; font-size: 14px;">
+                <strong>Evaluator:</strong> {{ evaluator_id }}
+                <span style="margin-left: 20px;"><strong>Progress:</strong> {{ current_image }}/{{ total_images }}</span>
+                {% if eval_item.scenario %}
+                <span style="margin-left: 20px;">
+                    <strong>Scenario:</strong> {{ eval_item.scenario }}
+                </span>
+                {% endif %}
+            </div>
+            <div>
+                <a href="{{ url_for('login', dataset=dataset) }}" class="nav-btn nav-btn-white">Switch Mode</a>
+                <a href="{{ url_for('logout') }}" class="nav-btn nav-btn-pink"
+                   onclick="return confirm('Are you sure you want to logout? This will allow another evaluator to login.')">Switch Evaluator</a>
+                <a href="{{ url_for('index') }}" class="nav-btn nav-btn-white">Main Page</a>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+
+    <!-- Media display (video/image) -->
+    <div class="image-container">
+        {% if presentation_mode == 'video' %}
+        <!-- Video with optional annotation on the side -->
+        <div style="position: relative; display: flex; justify-content: center; align-items: flex-start; gap: 20px; margin: 20px 0;">
+            <!-- Optional annotation display (toggleable, on the left) -->
+            {% if ground_truth and ground_truth.scenario %}
+            <div id="annotationBox" style="display: none; position: absolute; left: 0; top: 0; background: #fff3e0; border: 2px solid #ffa726; border-radius: 10px; padding: 20px; width: 350px;">
+                <h3 style="margin: 0 0 10px 0; color: #e65100; font-size: 18px;">CoVLA Annotation:</h3>
+                <p style="font-size: 16px; line-height: 1.6; color: #333; margin: 0;">
+                    {{ ground_truth.scenario }}
+                </p>
+                <p style="margin-top: 10px; font-size: 13px; color: #666; font-style: italic;">
+                    Note: This is the original CoVLA annotation. Use it to verify or compare with what you observe.
+                </p>
+            </div>
+            {% endif %}
+
+            <!-- Video stays centered -->
+            <video controls autoplay loop muted playsinline
+                   class="evaluation-image"
+                   id="eval-video"
+                   style="width: 960px; height: 540px; max-width: none; max-height: none;"
+                   key="{{ current_image }}-{{ range(1, 1000000) | random }}">
+                <source src="{{ url_for('serve_current_image') }}?v={{ current_image }}&t={{ range(1, 1000000) | random }}" type="video/mp4">
+                Your browser does not support video playback.
+            </video>
+        </div>
+        {% else %}
+        <img src="{{ url_for('serve_current_image') }}?v={{ current_image }}&t={{ range(1, 1000000) | random }}"
+             alt="Evaluation Image"
+             class="evaluation-image {% if presentation_mode == 'collage' %}collage-mode{% endif %}"
+             id="eval-image"
+             {% if presentation_mode == 'gif' %}
+             style="width: 800px; height: 500px; max-width: none; max-height: none;"
+             {% elif presentation_mode == 'collage' %}
+             style="max-width: 95%; max-height: 400px; width: auto; height: auto;"
+             {% endif %}>
+        {% endif %}
+    </div>
+
+    <!-- Evaluation form -->
+    <form id="evaluationForm" class="evaluation-form">
+        <div class="questions-grid">
+            {% for question in questions %}
+            {% set outer_loop_index = loop.index %}
+            <div class="question-column" data-question-number="{{ loop.index }}">
+                <h4>{{ loop.index }}. {{ question.question }}</h4>
+                <div class="question-options">
+                    {% for option in question.options %}
+                    {% set option_letter = option[0] %}
+                    {% set is_user_answer = check_mode and previous_answers and previous_answers.answers.get('q' ~ outer_loop_index) == option_letter %}
+                    {% set correct_answer = ground_truth.answer_key[outer_loop_index - 1] if check_mode and ground_truth and ground_truth.answer_key else None %}
+                    {% set is_correct_answer = correct_answer == option_letter %}
+                    {% set user_was_wrong = is_user_answer and not is_correct_answer %}
+                    <label class="option-label {% if is_user_answer and is_correct_answer %}user-answer correct-answer{% elif is_user_answer and user_was_wrong %}user-answer wrong-answer{% elif is_user_answer %}user-answer{% elif is_correct_answer and check_mode %}correct-answer{% endif %}">
+                        <input type="radio"
+                               name="q{{ outer_loop_index }}_{{ question.id }}"
+                               value="{{ option_letter }}"
+                               data-question="{{ outer_loop_index }}"
+                               data-option="{{ option_letter }}"
+                               {% if not check_mode %}required{% endif %}
+                               {% if is_user_answer %}checked{% endif %}>
+                        <span class="option-text">{{ option }}
+                            {% if check_mode %}
+                                {% if is_user_answer %}
+                                    <span class="answer-indicator indicator-user">USER</span>
+                                {% endif %}
+                                {% if is_correct_answer %}
+                                    <span class="answer-indicator indicator-correct">{{ dataset.upper() }}</span>
+                                {% endif %}
+                            {% endif %}
+                        </span>
+                    </label>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endfor %}
+
+            <div class="submit-container">
+                <div style="display: flex; gap: 20px; justify-content: center; align-items: center; flex-wrap: wrap;">
+                    {% if ground_truth and ground_truth.scenario and presentation_mode == 'video' %}
+                    <button type="button" id="annotationToggle" onclick="toggleAnnotation()" disabled
+                            style="background: linear-gradient(135deg, #cfd8dc 0%, #b0bec5 100%); color: rgba(255,255,255,0.6); border: none; padding: 18px 40px; font-size: 18px; font-weight: bold; border-radius: 25px; cursor: not-allowed; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(120, 144, 156, 0.2);">
+                        Show Annotation (answer all questions first)
+                    </button>
+                    {% endif %}
+                    {% if presentation_mode == 'video' %}
+                    <button type="button" class="flag-btn" id="flagBtn" onclick="swapToAlternative()"
+                            style="background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%); color: white; border: none; padding: 18px 40px; font-size: 18px; font-weight: bold; border-radius: 25px; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(255, 152, 0, 0.4);">
+                        Skip to Alternative Scene
+                    </button>
+                    {% endif %}
+                    {% if presentation_mode == 'video' and not check_mode %}
+                    <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; font-weight: bold; color: #d32f2f; background: #ffebee; padding: 12px 20px; border-radius: 25px; border: 2px solid #d32f2f;">
+                        <input type="checkbox" id="flagProblematic" name="flag_problematic" style="width: 18px; height: 18px; cursor: pointer;">
+                        Flag as Problematic
+                    </label>
+                    {% endif %}
+                    {% if check_mode %}
+                    <button type="button" class="submit-btn" onclick="previousScenario()" style="background: linear-gradient(135deg, #607d8b 0%, #455a64 100%);">← Save & Previous</button>
+                    <button type="button" class="submit-btn" id="submitBtn" onclick="nextScenario()" style="background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%);">Save & Next →</button>
+                    {% else %}
+                    <button type="submit" class="submit-btn" id="submitBtn" disabled>Loading media...</button>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </form>
+</div>
+
+<div class="keyboard-shortcuts">
+    <p><strong>Keyboard shortcuts:</strong> Press A, B, C, D, E to select options | Numbers 1-7 to jump to questions | Arrow keys (←/→ questions, ↑/↓ options) | Tab to navigate | Enter to submit</p>
+</div>
+
+<script>
+var totalQuestions = {{ questions|length }};
+var currentHighlightedQuestion = 1;  // Track currently highlighted question for arrow key navigation
+var isCheckMode = {{ 'true' if check_mode else 'false' }};  // Check mode flag
+
+// Record page load time for evaluation timing
+const pageLoadTime = Date.now();
+
+// Resolution scaling functionality
+const resolutionScales = {
+    '160x90': 0.083,    // 160/1920 = 0.083
+    '320x180': 0.167,   // 320/1920 = 0.167
+    '480x270': 0.25,    // 480/1920 = 0.25
+    '640x360': 0.333,   // 640/1920 = 0.333
+    '960x540': 0.5,     // 960/1920 = 0.5
+    'original': 1.0     // Original size
+};
+
+function updateImageResolution() {
+    const image = document.getElementById('eval-image');
+
+    // Skip for collage mode - it uses its own fixed sizing
+    const presentationMode = '{{ presentation_mode }}';
+    if (presentationMode === 'collage') {
+        return;
+    }
+
+    // Get current resolution from template
+    const currentResolution = '{{ eval_item.resolution }}';
+    const scale = resolutionScales[currentResolution] || resolutionScales['160x90'];
+
+        // Apply scaling - calculate based on image's natural dimensions
+        image.onload = function() {
+            const scaledWidth = this.naturalWidth * scale;
+            const scaledHeight = this.naturalHeight * scale;
+            this.style.width = scaledWidth + 'px';
+            this.style.height = scaledHeight + 'px';
+            this.style.maxWidth = 'none';
+            this.style.maxHeight = 'none';
+        };
+
+        // If image is already loaded, trigger the scaling immediately
+        if (image.complete) {
+            image.onload();
+    }
+
+    console.log(`Using resolution: ${currentResolution} (scale: ${scale})`);
+}
+
+// Simple unselect functionality
+document.addEventListener('DOMContentLoaded', function() {
+    let wasChecked = false;
+    let targetRadio = null;
+
+    // Set initial resolution based on current level (only for collage mode)
+    {% if presentation_mode != 'gif' %}
+    updateImageResolution();
+    {% endif %}
+
+    // Capture state before click
+    document.addEventListener('mousedown', function(e) {
+        // Check if clicking on radio button directly
+        if (e.target.type === 'radio') {
+            wasChecked = e.target.checked;
+            targetRadio = e.target;
+        }
+        // Check if clicking on label (which contains the radio button)
+        else if (e.target.closest('.option-label')) {
+            const label = e.target.closest('.option-label');
+            const radio = label.querySelector('input[type="radio"]');
+            if (radio) {
+                wasChecked = radio.checked;
+                targetRadio = radio;
+            }
+        }
+    });
+
+    // Handle click - if it was checked before, uncheck it
+    document.addEventListener('click', function(e) {
+        let radioToHandle = null;
+
+        // Check if clicking on radio button directly
+        if (e.target.type === 'radio') {
+            radioToHandle = e.target;
+        }
+        // Check if clicking on label area
+        else if (e.target.closest('.option-label')) {
+            const label = e.target.closest('.option-label');
+            radioToHandle = label.querySelector('input[type="radio"]');
+        }
+
+        if (radioToHandle && radioToHandle === targetRadio) {
+            if (wasChecked) {
+                // Prevent the default selection and uncheck it
+                e.preventDefault();
+                radioToHandle.checked = false;
+                console.log(`Unselected: ${radioToHandle.name} = ${radioToHandle.value}`);
+            } else {
+                console.log(`Selected: ${radioToHandle.name} = ${radioToHandle.value}`);
+            }
+            updateAnsweredQuestions();
+        }
+
+        // Reset for next click
+        wasChecked = false;
+        targetRadio = null;
+    });
+});
+
+// Debug: Log radio button names on page load
+window.addEventListener('load', function() {
+    console.log('Total questions:', totalQuestions);
+    const allRadios = document.querySelectorAll('input[type="radio"]');
+    console.log('Total radio buttons found:', allRadios.length);
+
+    // Group by name to verify proper grouping
+    const radioGroups = {};
+    allRadios.forEach(radio => {
+        if (!radioGroups[radio.name]) {
+            radioGroups[radio.name] = [];
+        }
+        radioGroups[radio.name].push(radio.value);
+    });
+
+    console.log('Radio button groups:', radioGroups);
+    Object.keys(radioGroups).forEach(groupName => {
+        console.log(`Group "${groupName}": ${radioGroups[groupName].length} options`);
+    });
+
+    // Focus on first question
+    const firstInput = document.querySelector('input[type="radio"]');
+    if (firstInput) {
+        firstInput.focus();
+    }
+
+    updateAnsweredQuestions();
+});
+
+// Enable submit button when media loads
+const submitBtn = document.getElementById('submitBtn');
+
+{% if presentation_mode == 'video' %}
+// For videos, enable submit button when video is ready to play
+const video = document.getElementById('eval-video');
+if (video && submitBtn && !isCheckMode) {
+    video.load(); // Force reload of video sources
+
+    video.addEventListener('canplay', function() {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Submit Evaluation';
+        console.log('[Media Ready] Video loaded, submit button enabled');
+    }, { once: true });
+
+    video.addEventListener('error', function() {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Submit Evaluation (video error)';
+        console.error('[Media Error] Video failed to load');
+    }, { once: true });
+}
+{% else %}
+// For images/GIFs, enable submit button when image loads
+const image = document.getElementById('eval-image');
+if (image && submitBtn && !isCheckMode) {
+    if (image.complete) {
+        // Image already loaded
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Submit Evaluation';
+        console.log('[Media Ready] Image already loaded, submit button enabled');
+    } else {
+        // Wait for image to load
+        image.addEventListener('load', function() {
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Submit Evaluation';
+            console.log('[Media Ready] Image loaded, submit button enabled');
+        }, { once: true });
+
+        image.addEventListener('error', function() {
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Submit Evaluation (image error)';
+            console.error('[Media Error] Image failed to load');
+        }, { once: true });
+    }
+}
+{% endif %}
+
+// Function to update visual feedback for answered questions
+function updateAnsweredQuestions() {
+    document.querySelectorAll('.question-column').forEach((column, index) => {
+        const questionNum = index + 1;
+
+        // Debug: log what we're looking for
+        console.log(`Checking question ${questionNum} for answers`);
+
+        // Find any checked radio button for this specific question
+        const hasAnswer = document.querySelector(`input[data-question="${questionNum}"]:checked`);
+
+        console.log(`Question ${questionNum} has answer:`, hasAnswer ? hasAnswer.value : 'none');
+
+        if (hasAnswer) {
+            column.style.borderColor = '#4CAF50';
+            column.style.backgroundColor = '#f8fff8';
+            console.log(`Highlighted question ${questionNum} in green`);
+        } else {
+            column.style.borderColor = '#e0e0e0';
+            column.style.backgroundColor = '#ffffff';
+            console.log(`Reset question ${questionNum} to normal`);
+        }
+    });
+
+    // Update submit button state (skip in check mode)
+    if (isCheckMode) return;
+
+    const totalAnswered = document.querySelectorAll('input[type="radio"]:checked').length;
+    const submitBtn = document.querySelector('.submit-btn');
+
+    console.log(`Total answered: ${totalAnswered}/${totalQuestions}`);
+
+    if (totalAnswered === totalQuestions) {
+        submitBtn.style.background = 'linear-gradient(135deg, #4CAF50 0%, #45a049 100%)';
+        submitBtn.textContent = 'Submit Evaluation ✓';
+    } else {
+        submitBtn.style.background = 'linear-gradient(135deg, #2196f3 0%, #1976d2 100%)';
+        submitBtn.textContent = `Submit Evaluation (${totalAnswered}/${totalQuestions})`;
+    }
+
+    // Debug: List all checked radios
+    const allChecked = document.querySelectorAll('input[type="radio"]:checked');
+    console.log('All checked radios:');
+    allChecked.forEach(radio => {
+        console.log(`  Question ${radio.getAttribute('data-question')}: ${radio.value} (name: ${radio.name})`);
+    });
+}
+
+// Handle form submission
+document.getElementById('evaluationForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const formData = new FormData(this);
+    const answers = {};
+
+    for (let [key, value] of formData.entries()) {
+        answers[key] = value;
+    }
+
+    // Add resolution information from template
+    const currentResolution = '{{ eval_item.resolution }}';
+    answers['resolution'] = currentResolution;
+
+    // Calculate evaluation time in seconds
+    const evaluationTimeMs = Date.now() - pageLoadTime;
+    const evaluationTimeSec = (evaluationTimeMs / 1000).toFixed(2);
+    answers['evaluation_time'] = evaluationTimeSec;
+
+    console.log('Form answers:', answers);
+    console.log('Evaluation time:', evaluationTimeSec, 'seconds');
+
+    // Check if all questions are answered (count only fields starting with 'q')
+    const answeredQuestions = Object.keys(answers).filter(key => key.startsWith('q')).length;
+    if (answeredQuestions !== totalQuestions) {
+        alert(`Please answer all questions before submitting. You have answered ${answeredQuestions} out of ${totalQuestions} questions.`);
+        return;
+    }
+
+    // Submit the evaluation
+    fetch('/submit_answers', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(answers)
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.status === 'completed') {
+            window.location.href = '/evaluate';
+        } else if (data.status === 'success') {
+            window.location.href = '/evaluate';
+        } else {
+            alert('Error submitting evaluation. Please try again.');
+        }
+    })
+    .catch(error => {
+        console.error('Error:', error);
+        alert('Error submitting evaluation. Please try again.');
+    });
+});
+
+// Enhanced keyboard shortcut handling with unselect capability
+document.addEventListener('keydown', function(e) {
+    const key = e.key.toUpperCase();
+
+    // Handle letter keys for options
+    if (['A', 'B', 'C', 'D', 'E'].includes(key)) {
+        // Find currently focused question or first question
+        let currentQuestion = 1;
+        const focusedInput = document.activeElement;
+
+        if (focusedInput && focusedInput.type === 'radio') {
+            // Get question number from data attribute
+            currentQuestion = parseInt(focusedInput.getAttribute('data-question')) || 1;
+        }
+
+        console.log(`Keyboard shortcut: ${key} for question ${currentQuestion}`);
+
+        // Find the option in the current question
+        const questionInputs = document.querySelectorAll(`input[data-question="${currentQuestion}"]`);
+        console.log(`Found ${questionInputs.length} inputs for question ${currentQuestion}`);
+
+        for (let input of questionInputs) {
+            if (input.value === key) {
+                // If this option is already selected, unselect it
+                if (input.checked) {
+                    input.checked = false;
+                    console.log(`Unselected option ${key} for question ${currentQuestion}`);
+                } else {
+                    input.checked = true;
+                    console.log(`Selected option ${key} for question ${currentQuestion}`);
+
+                    // Move to next question if not the last one
+                    if (currentQuestion < totalQuestions) {
+                        const nextInput = document.querySelector(`input[data-question="${currentQuestion + 1}"]`);
+                        if (nextInput) {
+                            nextInput.focus();
+                        }
+                    }
+                }
+
+                // Update visual feedback
+                updateAnsweredQuestions();
+                break;
+            }
+        }
+        e.preventDefault();
+    }
+
+    // Handle arrow keys for navigation
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+        // Left/Right arrows: navigate between questions with wraparound
+        if (e.key === 'ArrowLeft') {
+            currentHighlightedQuestion--;
+            if (currentHighlightedQuestion < 1) {
+                currentHighlightedQuestion = totalQuestions;  // Wrap to last question
+            }
+        } else if (e.key === 'ArrowRight') {
+            currentHighlightedQuestion++;
+            if (currentHighlightedQuestion > totalQuestions) {
+                currentHighlightedQuestion = 1;  // Wrap to first question
+            }
+        }
+
+        const firstInput = document.querySelector(`input[data-question="${currentHighlightedQuestion}"]`);
+        if (firstInput) {
+            // Remove previous highlights
+            document.querySelectorAll('.question-column').forEach(col => {
+                col.style.boxShadow = '0 2px 8px rgba(0, 0, 0, 0.1)';
+            });
+
+            // Highlight the selected question
+            const column = firstInput.closest('.question-column');
+            if (column) {
+                column.style.boxShadow = '0 0 20px rgba(33, 150, 243, 0.6)';
+            }
+
+            firstInput.focus();
+            console.log(`Arrow navigated to question ${currentHighlightedQuestion}`);
+        }
+        e.preventDefault();
+    }
+
+    if (e.key === 'ArrowUp' || e.key === 'ArrowDown') {
+        // Up/Down arrows: navigate between options within current question
+        const questionInputs = Array.from(document.querySelectorAll(`input[data-question="${currentHighlightedQuestion}"]`));
+
+        if (questionInputs.length > 0) {
+            // Find currently selected option
+            let currentIndex = questionInputs.findIndex(input => input.checked);
+
+            if (e.key === 'ArrowUp') {
+                // Move up (previous option)
+                if (currentIndex > 0) {
+                    questionInputs[currentIndex].checked = false;
+                    questionInputs[currentIndex - 1].checked = true;
+                } else if (currentIndex === -1 && questionInputs.length > 0) {
+                    // If nothing selected, select last option
+                    questionInputs[questionInputs.length - 1].checked = true;
+                }
+            } else if (e.key === 'ArrowDown') {
+                // Move down (next option)
+                if (currentIndex >= 0 && currentIndex < questionInputs.length - 1) {
+                    questionInputs[currentIndex].checked = false;
+                    questionInputs[currentIndex + 1].checked = true;
+                } else if (currentIndex === -1 && questionInputs.length > 0) {
+                    // If nothing selected, select first option
+                    questionInputs[0].checked = true;
+                }
+            }
+
+            updateAnsweredQuestions();
+            console.log(`Arrow selected option in question ${currentHighlightedQuestion}`);
+        }
+        e.preventDefault();
+    }
+
+    // Handle number keys 1-7 to jump to specific questions
+    if (e.key >= '1' && e.key <= '7') {
+        const questionNum = parseInt(e.key);
+        if (questionNum <= totalQuestions) {
+            const firstInput = document.querySelector(`input[data-question="${questionNum}"]`);
+            if (firstInput) {
+                // Update the tracked highlighted question
+                currentHighlightedQuestion = questionNum;
+
+                // Remove previous highlights
+                document.querySelectorAll('.question-column').forEach(col => {
+                    col.style.boxShadow = '0 2px 8px rgba(0, 0, 0, 0.1)';
+                });
+
+                // Highlight the selected question
+                const column = firstInput.closest('.question-column');
+                if (column) {
+                    column.style.boxShadow = '0 0 20px rgba(33, 150, 243, 0.6)';
+                }
+
+                firstInput.focus();
+                console.log(`Jumped to question ${questionNum}`);
+            }
+        }
+        e.preventDefault();
+    }
+
+    // Handle Escape key to clear current question
+    if (e.key === 'Escape') {
+        const focusedInput = document.activeElement;
+        if (focusedInput && focusedInput.type === 'radio') {
+            const currentQuestion = parseInt(focusedInput.getAttribute('data-question')) || 1;
+            const questionInputs = document.querySelectorAll(`input[data-question="${currentQuestion}"]`);
+            questionInputs.forEach(input => {
+                input.checked = false;
+            });
+            console.log(`Cleared all answers for question ${currentQuestion}`);
+            updateAnsweredQuestions();
+        }
+        e.preventDefault();
+    }
+
+    // Handle Enter key for submission
+    if (e.key === 'Enter' && !e.target.matches('input[type="radio"]')) {
+        document.getElementById('evaluationForm').dispatchEvent(new Event('submit'));
+        e.preventDefault();
+    }
+});
+
+// Visual feedback for focused questions
+document.addEventListener('focusin', function(e) {
+    if (e.target.matches('input[type="radio"]')) {
+        // Remove previous highlights
+        document.querySelectorAll('.question-column').forEach(col => {
+            col.style.boxShadow = '0 2px 8px rgba(0, 0, 0, 0.1)';
+        });
+
+        // Highlight current question column
+        const column = e.target.closest('.question-column');
+        if (column) {
+            column.style.boxShadow = '0 0 20px rgba(33, 150, 243, 0.6)';
+        }
+    }
+});
+
+// Add change event listener to radio buttons for debugging
+document.addEventListener('change', function(e) {
+    if (e.target.matches('input[type="radio"]')) {
+        console.log(`Radio button changed: ${e.target.name} = ${e.target.value}`);
+
+        // Update debug display
+        const checkedRadios = document.querySelectorAll('input[type="radio"]:checked');
+        console.log(`Total selected: ${checkedRadios.length}`);
+        checkedRadios.forEach(radio => {
+            console.log(`  ${radio.name}: ${radio.value}`);
+        });
+
+        updateAnsweredQuestions();
+        checkAnnotationButtonState();
+    }
+});
+
+// Auto-select question 1 on page load
+window.addEventListener('load', function() {
+    const firstQuestion = document.querySelector('input[data-question="1"]');
+    if (firstQuestion) {
+        currentHighlightedQuestion = 1;
+        const column = firstQuestion.closest('.question-column');
+        if (column) {
+            column.style.boxShadow = '0 0 20px rgba(33, 150, 243, 0.6)';
+        }
+        firstQuestion.focus();
+        console.log('[Auto-focus] Question 1 selected on page load');
+    }
+});
+
+// Check if all questions are answered and enable annotation button
+function checkAnnotationButtonState() {
+    const annotationToggle = document.getElementById('annotationToggle');
+    if (!annotationToggle) return;
+
+    const totalQuestions = {{ questions|length }};
+    const answeredQuestions = document.querySelectorAll('input[type="radio"]:checked').length;
+
+    if (answeredQuestions === totalQuestions) {
+        // All questions answered - enable annotation button
+        annotationToggle.disabled = false;
+        annotationToggle.style.cursor = 'pointer';
+        annotationToggle.style.background = 'linear-gradient(135deg, #90a4ae 0%, #78909c 100%)';
+        annotationToggle.style.color = 'white';
+        annotationToggle.style.boxShadow = '0 4px 15px rgba(120, 144, 156, 0.3)';
+        annotationToggle.textContent = 'Show Annotation';
+    } else {
+        // Not all answered - keep disabled
+        annotationToggle.disabled = true;
+        annotationToggle.style.cursor = 'not-allowed';
+        annotationToggle.style.background = 'linear-gradient(135deg, #cfd8dc 0%, #b0bec5 100%)';
+        annotationToggle.style.color = 'rgba(255,255,255,0.6)';
+        annotationToggle.style.boxShadow = '0 4px 15px rgba(120, 144, 156, 0.2)';
+        annotationToggle.textContent = 'Show Annotation (answer all questions first)';
+    }
+}
+
+// Toggle annotation display
+var annotationVisible = false;
+function toggleAnnotation() {
+    const annotationBox = document.getElementById('annotationBox');
+    const toggleBtn = document.getElementById('annotationToggle');
+
+    if (!annotationBox || !toggleBtn) return;
+    if (toggleBtn.disabled) return; // Don't toggle if disabled
+
+    annotationVisible = !annotationVisible;
+
+    if (annotationVisible) {
+        annotationBox.style.display = 'block';
+        toggleBtn.textContent = 'Hide Annotation';
+        toggleBtn.style.background = 'linear-gradient(135deg, #78909c 0%, #607d8b 100%)';
+        console.log('Annotation shown');
+    } else {
+        annotationBox.style.display = 'none';
+        toggleBtn.textContent = 'Show Annotation';
+        toggleBtn.style.background = 'linear-gradient(135deg, #90a4ae 0%, #78909c 100%)';
+        console.log('Annotation hidden');
+    }
+}
+
+// Swap to alternative scene (video mode only)
+function swapToAlternative() {
+    if (!confirm('Skip this scene and load a different video segment from the same scenario?')) {
+        return;
+    }
+
+    console.log('[Swap Alternative] Requesting alternative scene...');
+
+    fetch('/swap_alternative', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({ swap_requested: true })
+    })
+    .then(response => response.json())
+    .then(data => {
+        console.log('[Swap Alternative] Response:', data);
+
+        if (data.status === 'swapped') {
+            alert('Loading alternative scene...');
+            window.location.reload(true);  // Force reload to show new video
+        } else if (data.status === 'no_alternatives') {
+            alert('No alternative scenes available for this scenario. Scene has been flagged and skipped.');
+            window.location.reload(true);  // Move to next evaluation
+        } else {
+            alert('Error swapping scene: ' + (data.message || 'Unknown error'));
+        }
+    })
+    .catch(error => {
+        console.error('[Swap Alternative] Error:', error);
+        alert('Error swapping scene. Please try again.');
+    });
+}
+
+// Previous scenario in check mode (saves corrected answers and goes back)
+function previousScenario() {
+    console.log('[Check Mode] Collecting answers and going to previous scenario...');
+
+    // Collect current answers from all questions
+    const answers = [];
+    for (let i = 1; i <= totalQuestions; i++) {
+        const checked = document.querySelector(`input[data-question="${i}"]:checked`);
+        if (checked) {
+            answers.push(checked.value);
+        } else {
+            answers.push(null);
+        }
+    }
+
+    console.log('[Check Mode] Current answers:', answers);
+
+    fetch('/previous_scenario', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({ check_mode: true, answers: answers })
+    })
+    .then(response => response.json())
+    .then(data => {
+        console.log('[Check Mode] Response:', data);
+
+        if (data.status === 'success') {
+            window.location.reload(true);
+        } else if (data.status === 'at_start') {
+            alert('Already at the first scenario.');
+        } else {
+            alert('Error: ' + (data.message || 'Unknown error'));
+        }
+    })
+    .catch(error => {
+        console.error('[Check Mode] Error:', error);
+        alert('Error going to previous scenario.');
+    });
+}
+
+// Next scenario in check mode (saves corrected answers)
+function nextScenario() {
+    console.log('[Check Mode] Collecting answers and advancing to next scenario...');
+
+    // Collect current answers from all questions
+    const answers = [];
+    for (let i = 1; i <= totalQuestions; i++) {
+        const checked = document.querySelector(`input[data-question="${i}"]:checked`);
+        if (checked) {
+            answers.push(checked.value);
+        } else {
+            answers.push(null);
+        }
+    }
+
+    console.log('[Check Mode] Current answers:', answers);
+
+    fetch('/next_scenario', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({ check_mode: true, answers: answers })
+    })
+    .then(response => response.json())
+    .then(data => {
+        console.log('[Check Mode] Response:', data);
+
+        if (data.status === 'success' || data.status === 'completed') {
+            window.location.reload(true);
+        } else {
+            alert('Error: ' + (data.message || 'Unknown error'));
+        }
+    })
+    .catch(error => {
+        console.error('[Check Mode] Error:', error);
+        alert('Error advancing to next scenario.');
+    });
+}
+</script>
+{% endblock %}

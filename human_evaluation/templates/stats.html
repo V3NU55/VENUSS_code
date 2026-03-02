@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+
+{% block title %}Statistics - {{ evaluator_id }}{% endblock %}
+
+{% block content %}
+<style>
+.stats-container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.stats-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.stats-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.summary-content {
+    white-space: pre-wrap;
+    font-family: monospace;
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+    line-height: 1.5;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.plots-section {
+    margin-top: 40px;
+}
+
+.plots-section h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.plots-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 20px;
+}
+
+.plot-card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.plot-card img {
+    max-width: 100%;
+    border-radius: 5px;
+}
+
+.action-buttons {
+    text-align: center;
+    margin-top: 40px;
+}
+</style>
+
+<div class="stats-container">
+    <div class="stats-header">
+        <h1 class="stats-title">Evaluation Analysis</h1>
+        <p>Dataset: {{ dataset.upper() }}</p>
+    </div>
+
+    <h3>Summary Report</h3>
+    <pre class="summary-content">{{ summary_content }}</pre>
+
+    {% if plots %}
+    <div class="plots-section">
+        <h3>Generated Plots</h3>
+        <div class="plots-grid">
+            {% for plot in plots %}
+            <div class="plot-card">
+                <a href="{{ url_for('serve_analysis_file', dataset=dataset, filename=plot) }}" target="_blank">
+                    <img src="{{ url_for('serve_analysis_file', dataset=dataset, filename=plot) }}" alt="{{ plot }}">
+                </a>
+                <p>{{ plot }}</p>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+
+    <div class="action-buttons">
+        <a href="{{ url_for('evaluate') }}" class="btn btn-primary">Back to Evaluation</a>
+        <a href="{{ url_for('logout') }}" class="btn btn-secondary">Logout</a>
+    </div>
+</div>
+{% endblock %}

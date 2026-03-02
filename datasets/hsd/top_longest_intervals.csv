@@ -1,0 +1,131 @@
+file_name,scenario_id,scenario,start_timestamp,end_timestamp,frame_count,fps
+20180405_140619_2018-04-05.json,2,Approaching Construction zone,47900,48525,626,25.0
+201805231412_2018-05-23.json,2,Approaching Construction zone,18270,18420,151,30.0
+20180409_102853_2018-04-09.json,2,Approaching Construction zone,40000,40150,151,25.0
+20180405_113845_2018-04-05.json,2,Approaching Construction zone,300,425,126,25.0
+20180423_103555_2018-04-23.json,2,Approaching Construction zone,116125,116250,126,25.0
+201806141433_2018-06-14.json,2,Approaching Construction zone,26730,26850,121,30.0
+201806141433_2018-06-14.json,2,Approaching Construction zone,48570,48690,121,30.0
+201804191441_2018-04-19.json,2,Approaching Construction zone,87180,87300,121,30.0
+201804191301_2018-04-19.json,2,Approaching Construction zone,57570,57690,121,30.0
+201804191301_2018-04-19.json,2,Approaching Construction zone,75570,75690,121,30.0
+20180416_141442_2018-04-16.json,3,Approaching Construction zone on highway road in cloudy weather on dry surface,0,194750,194751,25.0
+20160211_083101_2018-03-15.json,3,Approaching Construction zone on highway road in cloudy weather on dry surface,0,172500,172501,25.0
+20180426_103037_2018-04-26.json,3,Approaching Construction zone on highway road in cloudy weather on dry surface,0,169225,169226,25.0
+201804251037_2018-04-25.json,3,Approaching Construction zone on highway road in cloudy weather on dry surface,0,151470,151471,30.0
+20180411_100018_2018-04-11.json,3,Approaching Construction zone on highway road in cloudy weather on dry surface,0,149950,149951,25.0
+20180501_102032_2018-05-01.json,3,Approaching Construction zone on highway road in cloudy weather on dry surface,0,149250,149251,25.0
+20180501_123318_2018-05-01.json,3,Approaching Construction zone on highway road in cloudy weather on dry surface,0,145125,145126,25.0
+20180406_140821_2018-04-06.json,3,Approaching Construction zone on highway road in cloudy weather on dry surface,0,134050,134051,25.0
+20180411_100018_2018-04-11.json,3,Approaching Construction zone on highway road in cloudy weather on dry surface,12125,144325,132201,25.0
+20180423_103555_2018-04-23.json,3,Approaching Construction zone on highway road in cloudy weather on dry surface,0,129450,129451,25.0
+20180409_142119_2018-04-09.json,27,Approaching Intersection (3 way),72225,73250,1026,25.0
+201805021328_2018-05-02.json,27,Approaching Intersection (3 way),35190,35610,421,30.0
+201804191059_2018-04-19.json,27,Approaching Intersection (3 way),47940,48330,391,30.0
+201805231412_2018-05-23.json,27,Approaching Intersection (3 way),42630,42990,361,30.0
+20180411_122431_2018-04-11.json,27,Approaching Intersection (3 way),23675,24000,326,25.0
+201804191059_2018-04-19.json,27,Approaching Intersection (3 way),59580,59880,301,30.0
+201804301309_2018-04-30.json,27,Approaching Intersection (3 way),28770,29070,301,30.0
+201806141141_2018-06-14.json,27,Approaching Intersection (3 way),94500,94770,271,30.0
+20180409_142119_2018-04-09.json,27,Approaching Intersection (3 way),69975,70225,251,25.0
+201804191301_2018-04-19.json,27,Approaching Intersection (3 way),44370,44610,241,30.0
+201805231046_2018-05-23.json,80,Approaching Overhead bridge/under overpass,3930,4590,661,30.0
+20180404_104240_2018-04-04.json,80,Approaching Overhead bridge/under overpass,83675,83875,201,25.0
+20180404_104240_2018-04-04.json,80,Approaching Overhead bridge/under overpass,84525,84675,151,25.0
+201803281038_2018-03-28.json,80,Approaching Overhead bridge/under overpass,39760,39900,141,10.0
+20180411_100018_2018-04-11.json,80,Approaching Overhead bridge/under overpass,139425,139550,126,25.0
+20180411_100018_2018-04-11.json,80,Approaching Overhead bridge/under overpass,144525,144650,126,25.0
+20160211_083309_2018-03-27.json,80,Approaching Overhead bridge/under overpass,19850,19975,126,25.0
+201804301055_2018-04-30.json,80,Approaching Overhead bridge/under overpass,24870,24990,121,30.0
+201806141433_2018-06-14.json,80,Approaching Overhead bridge/under overpass,31890,32010,121,30.0
+201806141433_2018-06-14.json,80,Approaching Overhead bridge/under overpass,32220,32340,121,30.0
+20180406_140821_2018-04-06.json,81,Approaching Rail crossing,130350,130550,201,25.0
+201804301055_2018-04-30.json,81,Approaching Rail crossing,110730,110850,121,30.0
+201806141433_2018-06-14.json,81,Approaching Rail crossing,2010,2130,121,30.0
+201806141433_2018-06-14.json,81,Approaching Rail crossing,7410,7530,121,30.0
+201806141433_2018-06-14.json,81,Approaching Rail crossing,15780,15900,121,30.0
+201806141433_2018-06-14.json,81,Approaching Rail crossing,16020,16140,121,30.0
+201806141433_2018-06-14.json,81,Approaching Rail crossing,16770,16890,121,30.0
+201806141433_2018-06-14.json,81,Approaching Rail crossing,17430,17550,121,30.0
+201806141433_2018-06-14.json,81,Approaching Rail crossing,17940,18060,121,30.0
+201806141433_2018-06-14.json,81,Approaching Rail crossing,19080,19200,121,30.0
+201806141343_2018-06-14.json,403,Entering Construction zone,29970,33240,3271,30.0
+201806141343_2018-06-14.json,403,Entering Construction zone,34800,36750,1951,30.0
+201805231412_2018-05-23.json,403,Entering Construction zone,37620,39270,1651,30.0
+201805231412_2018-05-23.json,403,Entering Construction zone,18420,19590,1171,30.0
+20180501_123318_2018-05-01.json,403,Entering Construction zone,60450,61450,1001,25.0
+20180426_103037_2018-04-26.json,403,Entering Construction zone,105225,105875,651,25.0
+201805021328_2018-05-02.json,403,Entering Construction zone,29550,30150,601,30.0
+201803231027_2018-03-23.json,403,Entering Construction zone,48580,49170,591,10.0
+20180418_113138_2018-04-18.json,403,Entering Construction zone,7475,8050,576,25.0
+201803231329_2018-03-23.json,403,Entering Construction zone,15860,16420,561,10.0
+201804191059_2018-04-19.json,428,Entering Intersection (3 way),76290,81870,5581,30.0
+20180426_103037_2018-04-26.json,428,Entering Intersection (3 way),19925,24275,4351,25.0
+201804271238_2018-04-27.json,428,Entering Intersection (3 way),13800,17880,4081,30.0
+201804191441_2018-04-19.json,428,Entering Intersection (3 way),104970,109020,4051,30.0
+201804191301_2018-04-19.json,428,Entering Intersection (3 way),39480,43320,3841,30.0
+201804251037_2018-04-25.json,428,Entering Intersection (3 way),76380,80160,3781,30.0
+201804271238_2018-04-27.json,428,Entering Intersection (3 way),5880,9600,3721,30.0
+201804271023_2018-04-27.json,428,Entering Intersection (3 way),55200,58800,3601,30.0
+20160211_083101_2018-03-15.json,428,Entering Intersection (3 way),237425,241000,3576,25.0
+201805231412_2018-05-23.json,428,Entering Intersection (3 way),42990,46320,3331,30.0
+20180423_103555_2018-04-23.json,479,Entering Overhead bridge/under overpass,83000,84375,1376,25.0
+20180504_142442_2018-05-04.json,479,Entering Overhead bridge/under overpass,23300,24525,1226,25.0
+20180504_142442_2018-05-04.json,479,Entering Overhead bridge/under overpass,34975,36200,1226,25.0
+20180404_104240_2018-04-04.json,479,Entering Overhead bridge/under overpass,32350,33250,901,25.0
+20180406_140821_2018-04-06.json,479,Entering Overhead bridge/under overpass,70725,71600,876,25.0
+20160211_083101_2018-03-15.json,479,Entering Overhead bridge/under overpass,217725,218150,426,25.0
+20180423_103555_2018-04-23.json,479,Entering Overhead bridge/under overpass,71050,71475,426,25.0
+20160211_083101_2018-03-15.json,479,Entering Overhead bridge/under overpass,30050,30450,401,25.0
+20180504_142442_2018-05-04.json,479,Entering Overhead bridge/under overpass,37475,37800,326,25.0
+20180426_162120_2018-04-26.json,479,Entering Overhead bridge/under overpass,53575,53900,326,25.0
+20180501_102032_2018-05-01.json,480,Entering Rail crossing,3275,7050,3776,25.0
+201803191438_2018-03-19.json,480,Entering Rail crossing,48160,50870,2711,10.0
+201804191059_2018-04-19.json,480,Entering Rail crossing,5940,8220,2281,30.0
+20160211_083101_2018-03-15.json,480,Entering Rail crossing,2750,4950,2201,25.0
+20180409_153029_2018-04-09.json,480,Entering Rail crossing,48825,50400,1576,25.0
+20180426_103037_2018-04-26.json,480,Entering Rail crossing,16000,17450,1451,25.0
+201806141141_2018-06-14.json,480,Entering Rail crossing,48060,49350,1291,30.0
+201806141141_2018-06-14.json,480,Entering Rail crossing,54270,55500,1231,30.0
+201805231046_2018-05-23.json,480,Entering Rail crossing,5220,6450,1231,30.0
+201806141141_2018-06-14.json,480,Entering Rail crossing,41760,42930,1171,30.0
+201805231412_2018-05-23.json,483,Passing Construction zone,39270,47400,8131,30.0
+20180416_101318_2018-04-16.json,483,Passing Construction zone,58900,62500,3601,25.0
+201804251243_2018-04-25.json,483,Passing Construction zone,26010,29550,3541,30.0
+20180409_102853_2018-04-09.json,483,Passing Construction zone,44450,47875,3426,25.0
+201805231412_2018-05-23.json,483,Passing Construction zone,19590,22590,3001,30.0
+201806141343_2018-06-14.json,483,Passing Construction zone,36750,39510,2761,30.0
+201806141433_2018-06-14.json,483,Passing Construction zone,48660,50850,2191,30.0
+201804271407_2018-04-27.json,483,Passing Construction zone,46950,48930,1981,30.0
+20180423_143005_2018-04-23.json,483,Passing Construction zone,4675,6650,1976,25.0
+201806141410_2018-06-14.json,483,Passing Construction zone,4050,5880,1831,30.0
+201806141343_2018-06-14.json,508,Passing Intersection (3 way),30570,33390,2821,30.0
+201805021251_2018-05-02.json,508,Passing Intersection (3 way),30660,32340,1681,30.0
+201804271238_2018-04-27.json,508,Passing Intersection (3 way),57240,58770,1531,30.0
+201805021128_2018-05-02.json,508,Passing Intersection (3 way),10620,12150,1531,30.0
+20180409_142119_2018-04-09.json,508,Passing Intersection (3 way),3000,4475,1476,25.0
+201804301309_2018-04-30.json,508,Passing Intersection (3 way),49350,50790,1441,30.0
+201804271238_2018-04-27.json,508,Passing Intersection (3 way),12420,13680,1261,30.0
+201804271407_2018-04-27.json,508,Passing Intersection (3 way),64560,65760,1201,30.0
+20160211_083101_2018-03-15.json,508,Passing Intersection (3 way),183575,184625,1051,25.0
+20180426_103037_2018-04-26.json,508,Passing Intersection (3 way),76750,77800,1051,25.0
+201805231238_2018-05-23.json,561,Passing Overhead bridge/under overpass,7800,11040,3241,30.0
+20180404_104240_2018-04-04.json,561,Passing Overhead bridge/under overpass,102825,106050,3226,25.0
+20180426_143719_2018-04-26.json,561,Passing Overhead bridge/under overpass,83875,86450,2576,25.0
+20180416_101318_2018-04-16.json,561,Passing Overhead bridge/under overpass,51150,53200,2051,25.0
+20180404_134505_2018-04-04.json,561,Passing Overhead bridge/under overpass,41000,42850,1851,25.0
+201805231238_2018-05-23.json,561,Passing Overhead bridge/under overpass,12390,13590,1201,30.0
+20180411_100018_2018-04-11.json,561,Passing Overhead bridge/under overpass,116225,117200,976,25.0
+20180404_134505_2018-04-04.json,561,Passing Overhead bridge/under overpass,62600,63575,976,25.0
+20180411_100018_2018-04-11.json,561,Passing Overhead bridge/under overpass,61975,62900,926,25.0
+20180411_100018_2018-04-11.json,561,Passing Overhead bridge/under overpass,144750,145575,826,25.0
+20160211_083101_2018-03-15.json,562,Passing Rail crossing,4950,5125,176,25.0
+20160211_083036_2018-03-19.json,562,Passing Rail crossing,69200,69350,151,25.0
+201806141324_2018-06-14.json,562,Passing Rail crossing,1710,1860,151,30.0
+201806141410_2018-06-14.json,562,Passing Rail crossing,5160,5310,151,30.0
+201806141141_2018-06-14.json,562,Passing Rail crossing,117030,117180,151,30.0
+20180406_140821_2018-04-06.json,562,Passing Rail crossing,130425,130550,126,25.0
+20180409_153029_2018-04-09.json,562,Passing Rail crossing,50400,50525,126,25.0
+201806141433_2018-06-14.json,562,Passing Rail crossing,5550,5670,121,30.0
+201806141433_2018-06-14.json,562,Passing Rail crossing,17460,17580,121,30.0
+201806141433_2018-06-14.json,562,Passing Rail crossing,19830,19950,121,30.0

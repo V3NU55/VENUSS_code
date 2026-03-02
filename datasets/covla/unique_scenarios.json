@@ -1,0 +1,108 @@
+{"id": 0, "scenario": "The ego vehicle is moving at a high speed along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 1, "scenario": "The ego vehicle is moving at a high speed along with the right curve.", "dataset": "covla", "source": "extracted"}
+{"id": 2, "scenario": "The ego vehicle is moving at a high speed and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 3, "scenario": "The ego vehicle is moving at a high speed and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 4, "scenario": "The ego vehicle is moving at a high speed following leading car and acceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 5, "scenario": "The ego vehicle is moving at a high speed following leading car with acceleration along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 6, "scenario": "The ego vehicle is moving at a high speed following leading car with acceleration along with the right curve.", "dataset": "covla", "source": "extracted"}
+{"id": 7, "scenario": "The ego vehicle is moving at a high speed following leading car with acceleration and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 8, "scenario": "The ego vehicle is moving at a high speed following leading car with acceleration and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 9, "scenario": "The ego vehicle is moving at a high speed following leading car with deceleration along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 10, "scenario": "The ego vehicle is moving at a high speed following leading car with deceleration along with the right curve.", "dataset": "covla", "source": "extracted"}
+{"id": 11, "scenario": "The ego vehicle is moving at a high speed following leading car with deceleration and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 12, "scenario": "The ego vehicle is moving at a high speed following leading car with deceleration and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 13, "scenario": "The ego vehicle is moving at a high speed with acceleration along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 14, "scenario": "The ego vehicle is moving at a high speed with acceleration along with the right curve.", "dataset": "covla", "source": "extracted"}
+{"id": 15, "scenario": "The ego vehicle is moving at a high speed with acceleration and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 16, "scenario": "The ego vehicle is moving at a high speed with acceleration and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 17, "scenario": "The ego vehicle is moving at a high speed with deceleration along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 18, "scenario": "The ego vehicle is moving at a high speed with deceleration along with the right curve.", "dataset": "covla", "source": "extracted"}
+{"id": 19, "scenario": "The ego vehicle is moving at a high speed with deceleration and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 20, "scenario": "The ego vehicle is moving at a high speed with deceleration and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 21, "scenario": "The ego vehicle is moving at a moderate speed along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 22, "scenario": "The ego vehicle is moving at a moderate speed along with the right curve.", "dataset": "covla", "source": "extracted"}
+{"id": 23, "scenario": "The ego vehicle is moving at a moderate speed and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 24, "scenario": "The ego vehicle is moving at a moderate speed and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 25, "scenario": "The ego vehicle is moving at a moderate speed following leading car and acceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 26, "scenario": "The ego vehicle is moving at a moderate speed following leading car with acceleration along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 27, "scenario": "The ego vehicle is moving at a moderate speed following leading car with acceleration along with the right curve.", "dataset": "covla", "source": "extracted"}
+{"id": 28, "scenario": "The ego vehicle is moving at a moderate speed following leading car with acceleration and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 29, "scenario": "The ego vehicle is moving at a moderate speed following leading car with acceleration and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 30, "scenario": "The ego vehicle is moving at a moderate speed following leading car with deceleration along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 31, "scenario": "The ego vehicle is moving at a moderate speed following leading car with deceleration along with the right curve.", "dataset": "covla", "source": "extracted"}
+{"id": 32, "scenario": "The ego vehicle is moving at a moderate speed following leading car with deceleration and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 33, "scenario": "The ego vehicle is moving at a moderate speed following leading car with deceleration and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 34, "scenario": "The ego vehicle is moving at a moderate speed with acceleration along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 35, "scenario": "The ego vehicle is moving at a moderate speed with acceleration along with the right curve.", "dataset": "covla", "source": "extracted"}
+{"id": 36, "scenario": "The ego vehicle is moving at a moderate speed with acceleration and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 37, "scenario": "The ego vehicle is moving at a moderate speed with acceleration and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 38, "scenario": "The ego vehicle is moving at a moderate speed with deceleration along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 39, "scenario": "The ego vehicle is moving at a moderate speed with deceleration along with the right curve.", "dataset": "covla", "source": "extracted"}
+{"id": 40, "scenario": "The ego vehicle is moving at a moderate speed with deceleration and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 41, "scenario": "The ego vehicle is moving at a moderate speed with deceleration and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 42, "scenario": "The ego vehicle is moving at a very high speed along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 43, "scenario": "The ego vehicle is moving at a very high speed along with the right curve.", "dataset": "covla", "source": "extracted"}
+{"id": 44, "scenario": "The ego vehicle is moving at a very high speed and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 45, "scenario": "The ego vehicle is moving at a very high speed and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 46, "scenario": "The ego vehicle is moving at a very high speed following leading car and acceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 47, "scenario": "The ego vehicle is moving at a very high speed following leading car with acceleration along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 48, "scenario": "The ego vehicle is moving at a very high speed following leading car with acceleration and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 49, "scenario": "The ego vehicle is moving at a very high speed following leading car with acceleration and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 50, "scenario": "The ego vehicle is moving at a very high speed following leading car with deceleration along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 51, "scenario": "The ego vehicle is moving at a very high speed following leading car with deceleration and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 52, "scenario": "The ego vehicle is moving at a very high speed following leading car with deceleration and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 53, "scenario": "The ego vehicle is moving at a very high speed with acceleration along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 54, "scenario": "The ego vehicle is moving at a very high speed with acceleration along with the right curve.", "dataset": "covla", "source": "extracted"}
+{"id": 55, "scenario": "The ego vehicle is moving at a very high speed with acceleration and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 56, "scenario": "The ego vehicle is moving at a very high speed with acceleration and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 57, "scenario": "The ego vehicle is moving at a very high speed with deceleration along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 58, "scenario": "The ego vehicle is moving at a very high speed with deceleration along with the right curve.", "dataset": "covla", "source": "extracted"}
+{"id": 59, "scenario": "The ego vehicle is moving at a very high speed with deceleration and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 60, "scenario": "The ego vehicle is moving at a very high speed with deceleration and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 61, "scenario": "The ego vehicle is moving slowly along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 62, "scenario": "The ego vehicle is moving slowly along with the right curve.", "dataset": "covla", "source": "extracted"}
+{"id": 63, "scenario": "The ego vehicle is moving slowly and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 64, "scenario": "The ego vehicle is moving slowly and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 65, "scenario": "The ego vehicle is moving slowly following leading car and acceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 66, "scenario": "The ego vehicle is moving slowly following leading car with acceleration along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 67, "scenario": "The ego vehicle is moving slowly following leading car with acceleration along with the right curve.", "dataset": "covla", "source": "extracted"}
+{"id": 68, "scenario": "The ego vehicle is moving slowly following leading car with acceleration and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 69, "scenario": "The ego vehicle is moving slowly following leading car with acceleration and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 70, "scenario": "The ego vehicle is moving slowly following leading car with deceleration along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 71, "scenario": "The ego vehicle is moving slowly following leading car with deceleration along with the right curve.", "dataset": "covla", "source": "extracted"}
+{"id": 72, "scenario": "The ego vehicle is moving slowly following leading car with deceleration and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 73, "scenario": "The ego vehicle is moving slowly following leading car with deceleration and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 74, "scenario": "The ego vehicle is moving slowly with acceleration along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 75, "scenario": "The ego vehicle is moving slowly with acceleration along with the right curve.", "dataset": "covla", "source": "extracted"}
+{"id": 76, "scenario": "The ego vehicle is moving slowly with acceleration and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 77, "scenario": "The ego vehicle is moving slowly with acceleration and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 78, "scenario": "The ego vehicle is moving slowly with deceleration along with the left curve.", "dataset": "covla", "source": "extracted"}
+{"id": 79, "scenario": "The ego vehicle is moving slowly with deceleration along with the right curve.", "dataset": "covla", "source": "extracted"}
+{"id": 80, "scenario": "The ego vehicle is moving slowly with deceleration and turning left.", "dataset": "covla", "source": "extracted"}
+{"id": 81, "scenario": "The ego vehicle is moving slowly with deceleration and turning right.", "dataset": "covla", "source": "extracted"}
+{"id": 82, "scenario": "The ego vehicle is moving straight at a high speed following leading car with acceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 83, "scenario": "The ego vehicle is moving straight at a high speed following leading car with deceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 84, "scenario": "The ego vehicle is moving straight at a high speed with acceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 85, "scenario": "The ego vehicle is moving straight at a high speed with deceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 86, "scenario": "The ego vehicle is moving straight at a high speed.", "dataset": "covla", "source": "extracted"}
+{"id": 87, "scenario": "The ego vehicle is moving straight at a moderate speed following leading car with acceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 88, "scenario": "The ego vehicle is moving straight at a moderate speed following leading car with deceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 89, "scenario": "The ego vehicle is moving straight at a moderate speed with acceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 90, "scenario": "The ego vehicle is moving straight at a moderate speed with deceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 91, "scenario": "The ego vehicle is moving straight at a moderate speed.", "dataset": "covla", "source": "extracted"}
+{"id": 92, "scenario": "The ego vehicle is moving straight at a very high speed following leading car with acceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 93, "scenario": "The ego vehicle is moving straight at a very high speed following leading car with deceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 94, "scenario": "The ego vehicle is moving straight at a very high speed with acceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 95, "scenario": "The ego vehicle is moving straight at a very high speed with deceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 96, "scenario": "The ego vehicle is moving straight at a very high speed.", "dataset": "covla", "source": "extracted"}
+{"id": 97, "scenario": "The ego vehicle is moving straight slowly following leading car with acceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 98, "scenario": "The ego vehicle is moving straight slowly following leading car with deceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 99, "scenario": "The ego vehicle is moving straight slowly with acceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 100, "scenario": "The ego vehicle is moving straight slowly with deceleration.", "dataset": "covla", "source": "extracted"}
+{"id": 101, "scenario": "The ego vehicle is moving straight slowly.", "dataset": "covla", "source": "extracted"}
+{"id": 102, "scenario": "The ego vehicle is stopping because the traffic light is red.", "dataset": "covla", "source": "extracted"}
+{"id": 103, "scenario": "The ego vehicle is stopping.", "dataset": "covla", "source": "extracted"}
+{"id": 104, "scenario": "The ego vehicle is waiting to turn left because the traffic light is red.", "dataset": "covla", "source": "extracted"}
+{"id": 105, "scenario": "The ego vehicle is waiting to turn left.", "dataset": "covla", "source": "extracted"}
+{"id": 106, "scenario": "The ego vehicle is waiting to turn right because the traffic light is red.", "dataset": "covla", "source": "extracted"}
+{"id": 107, "scenario": "The ego vehicle is waiting to turn right.", "dataset": "covla", "source": "extracted"}
